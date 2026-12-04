@@ -1,6 +1,6 @@
 # Sound Tuner (BETA)
 
-**Sound Tuner** allows you to customize and replace the default propulsion and vehicle sounds in Cities: Skylines II using external .ogg audio files.
+**Sound Tuner** allows you to customize and replace the buildings, Train Arrival and vehicle sounds in Cities Skylines II with external .ogg audio files.
 
 Create your own soundpacks, replace individual sounds, and bring a richer audio experience to your city!
 
@@ -10,7 +10,10 @@ Sound Tuner is currently in **BETA (v0.9+)**.
 
 Core audio interception and custom audio clip loading have been implemented and tested. Some features may still have edge cases or unexpected audio behavior.
 
+Especially muted sounds can be found in some vehicle assets. Please try to allocate them manually in manifest.json. (You can refer to AssetOverrides.json)
+
 Feedback and bug reports are welcome, especially regarding missing sounds, incorrect mappings, or audio clipping.
+
 
 ## ⚙️ Features
 
@@ -27,19 +30,34 @@ Sound Tuner currently supports sound replacement in these three categories:
 
 *   **Subway**
 *   **Train**
+*   **Bullet Train**
+*   **Tram**
 *   **Car**
+*   **Effects**
 
-More vehicle types and sound categories may be added in future updates.
+Here, the Bullet Train main category works specifically only when user writes mapping codes in manifest.json by allocating specific assets to bullet train category. This is for realistic sound visualization as bullet trains in real world makes different wheel track sounds.
+
+
+Attention: Effects Category is not yet tested except Train Arrival Jingles.
+
+More vehicle types and sound categories could be added in future updates.
+
 
 ## 📁 How to Install Custom Audio
 
 Place your custom soundpacks in the following directory:
 
-%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\Sound Tuner\Sounds\Soundpacks\
+%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II.cache\\Mods\\pdx\_mods\\Sound Tuner\\Soundpacks\\
+
 
 ### Example Soundpack Folder Structure
 
-**A soundpack should be organized as follows**
+A soundpack should follow this folder structure:
+
+
+**Required File**
+
+*   manifest.json — Defines the sound mappings for the soundpack.
 
 Local Folder Structure:
 
@@ -53,11 +71,16 @@ Local Folder Structure:
 
 \---------------------------------------------------Train
 
+\---------------------------------------------------Bullet Train
+
+\---------------------------------------------------Tram
+
 \---------------------------------------------------manifest.json
+
 
 Modpack Subscription Structure:
 
-\-123456_1
+\-123456\_1
 
 \----------Soundpack Name
 
@@ -71,17 +94,17 @@ Modpack Subscription Structure:
 
 \---------------------------------------------------manifest.json
 
-**Soundpack Location**
+**Important** Each soundpack must contain a manifest.json file that defines its sound mappings.
 
-*   Main directory: Sound Tuner/Sounds/Soundpacks/
+You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
 
-*   Example soundpack: Realistic Train Soundpack/
+Each soundpack must contain a manifest.json file that defines its sound mappings.
 
+You can create multiple soundpacks and organize their audio files into the supported category folders.
 
-**Required File**
+Each soundpack should contain a manifest.json file that defines its sound mappings.
 
-*   manifest.json — Defines the sound mappings for the soundpack.
-
+You can create multiple soundpacks and organize their audio files into the supported category folders.
 
 ### Important
 
@@ -89,6 +112,30 @@ Modpack Subscription Structure:
 *   Missing or invalid audio files are skipped.
 *   When a custom sound is unavailable, the game keeps using the original vanilla sound.
 *   Custom audio files must use the .ogg format.
+
+## 🔧 Soundpack Creators
+
+Sound Tuner is designed to make custom audio content easier to create and share.
+
+The mod can identify audio-related prefabs and loaded AudioClip names, then generate a file named Available\_Sound\_Keys.txt after the required prefab data has been prepared.
+
+This file is saved in the mod installation directory and on your desktop, making it easier to identify available vanilla sound identifiers when creating soundpacks.
+
+The mod also includes demonstration audios including manifest mappings for specific assets:
+
+
+Use these samples as a starting point for creating your own custom audio packs!
+
+
+## manifest.json
+
+This mod reads manifest.json to apply sounds into game.
+
+Therefore, there's no any additional requirement to make code files except required file to upload on pdx mods platform.
+
+The example of manifest.json is like this, and this will keep change after update.
+
+So, Please check the mod files in "C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\
 
 Each soundpack must contain a manifest.json file that defines its sound mappings.
 
@@ -102,80 +149,50 @@ Each soundpack should contain a manifest.json file that defines its sound mappin
 
 You can create multiple soundpacks and organize their audio files into the supported category folders.
 
-## 🔧 Soundpack Creators
 
-Sound Tuner is designed to make custom audio content easier to create and share.
-
-The mod can identify audio-related prefabs and loaded AudioClip names, then generate a file named Available\_Sound\_Keys.txt after the required prefab data has been prepared.
-
-This file is saved in the mod installation directory and on your desktop, making it easier to identify available vanilla sound identifiers when creating soundpacks.
-
-The mod also includes demonstration audio:
-
-*   One train rolling sound.
-*   One subway motor sound.
-
-Use these samples as a starting point for creating your own custom audio packs!
-
-## manifest.json
-This mod reads manifest.json to apply sounds into game.
-Therefore, there's no any additional requirement to make code files except required file to upload on pdx mods platform.
-The example of manifest.json is like this, and this will keep change after update.
-So, Please check the mod files in "C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\166306_?"
-
-```{
+Here is short example of manifest.json code..
+```
+{
+  "name": "Realistic Train Soundpack No.2",
+  "version": "1",
   "mappings": [
     {
       "category": "Train",
-      "file": "train_passenger_engine.ogg",
-      "audioKey": "public_transportation_train_engine_loop1"
+      "audioKey": "public_transportation_train_engine_loop1",
+      "file": "Train/train-passenger-engine.ogg"
+},
+{
+      "enabled": false,
+      "category": "Siren",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "sirens/police-siren.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
     },
     {
-      "category": "Train",
-      "file": "train_freight_engine.ogg",
-      "audioKey": "public_transportation_train_engine_loop2"
+      "category": "TrainArrival",
+      "scope": "TrainStations",
+      "event": "Approaching",
+      "file": "jingles-train-approach.ogg"
     },
     {
-      "category": "Train",
-      "file": "train_carriage_rolling.ogg",
-      "audioKey": "public_transportation_train_car_loop"
+      "enabled": false,
+      "category": "Building",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "buildings/building-effect.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
     },
     {
-      "category": "Subway",
-      "file": "subway_motor.ogg",
-      "audioKey": "public_transportation_subway_engine_loop"
+      "enabled": false,
+      "category": "StationAmbient",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "stations/station-ambient.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
     },
-    {
-      "category": "Subway",
-      "file": "subway_carriage_rolling.ogg",
-      "audioKey": "public_transportation_subway_car_loop"
-    }
-  ],
-  "version": 1,
-  "name": "Realistic Train Soundpack No.1",
-  "sharedFiles": {
-    "Car/PassengerCar": "PassengerCar.ogg",
-    "Car/Bus": "Bus.ogg",
-    "Car/Truck": "Truck.ogg",
-    "Train/Electric": "Electric.ogg",
-    "Train/Diesel": "Diesel.ogg",
-    "Train/Freight": "Freight.ogg",
-    "Train/Passenger": "Passenger.ogg",
-    "Subway/Electric": "Electric.ogg",
-    "Subway/Diesel": "Diesel.ogg",
-    "Car/Motorbike": "Motorbike.ogg",
-    "Car/Scooter": "Scooter.ogg",
-    "Car/City Car": "City Car.ogg",
-    "Car/Hatchback": "Hatchback.ogg",
-    "Car/Minivan": "Minivan.ogg",
-    "Car/Sedan": "Sedan.ogg",
-    "Car/Sports Car": "Sports Car.ogg",
-    "Car/Pickup": "Pickup.ogg",
-    "Car/SUV": "SUV.ogg",
-    "Car/Muscle Car": "Muscle Car.ogg",
-    "Car/Van": "Van.ogg",
-    "Car/Bicycle": "Bicycle.ogg"
-  }
+],
+  "assetRules": [
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "6bb1bef08d9c485e428e0afc2720a91d", "prefabName": "DMU 2x2 Car", "audioCategory": "Subway" }
+],
+  "sharedFiles": {}
 }
 ```
 
