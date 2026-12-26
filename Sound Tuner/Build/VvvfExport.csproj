@@ -1,0 +1,26 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>VvvfExport</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>9.0</LangVersion>
+    <DefineConstants>VVVF_EXPORT</DefineConstants>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Newtonsoft.Json">
+      <!-- The Unity assembly is delay-signed. Use the build host's .NET Framework copy. -->
+      <HintPath Condition="'$(MSBuildRuntimeType)' == 'Full'">$(MSBuildToolsPath)\Newtonsoft.Json.dll</HintPath>
+      <HintPath Condition="'$(MSBuildRuntimeType)' != 'Full'">$(MSBuildToolsPath)\Sdks\Microsoft.NET.Sdk\tools\net472\Newtonsoft.Json.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <CustomAdditionalCompileInputs Include="$(OutputPath)inputs.sha256" />
+    <Compile Include="..\VvvfPatternCatalog.cs" />
+    <Compile Include="VvvfExport.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = Sound_Tuner
+build_property.ProjectDir = A:\Project\Sound Tuner\Sound Tuner\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

@@ -1,0 +1,316 @@
+MSBuild 서버를 사용할 수 없습니다. 제한 시간 내에 서버에 연결할 수 없었습니다. 서버가 시작되지 못했을 수 있습니다. 프로세스 내 빌드로 대체합니다.
+C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\VehicleInventory.cs(1947,51): warning CS0414: 'VehicleSoundSystem.pendingEffectTargets' 필드가 할당되었지만 사용되지 않았습니다. [C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeRegression.csproj]
+C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\VehicleInventory.cs(934,29): warning CS0414: 'VehicleSoundSystem.pendingClipChanges' 필드가 할당되었지만 사용되지 않았습니다. [C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeRegression.csproj]
+C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\VehicleInventory.cs(1677,22): warning CS0414: 'VehicleSoundSystem.effectInventoryPending' 필드가 할당되었지만 사용되지 않았습니다. [C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeRegression.csproj]
+C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\VehicleInventory.cs(1678,45): warning CS0414: 'VehicleSoundSystem.effectInventoryFrames' 필드가 할당되었지만 사용되지 않았습니다. [C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeRegression.csproj]
+C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\VehicleInventory.cs(1678,21): warning CS0414: 'VehicleSoundSystem.effectInventoryAttempts' 필드가 할당되었지만 사용되지 않았습니다. [C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeRegression.csproj]
+C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\VehicleInventory.cs(1675,40): warning CS0414: 'VehicleSoundSystem.discoveryFrames' 필드가 할당되었지만 사용되지 않았습니다. [C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeRegression.csproj]
+C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeStubs.cs(141,31): warning CS0414: 'VehicleSoundSystem.lastClassMetadataError' 필드가 할당되었지만 사용되지 않았습니다. [C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\verification\RuntimeRegression.csproj]
+PASS Siren dropdown discovers both packs
+PASS Siren default
+PASS Siren A applies to active loop
+PASS Siren shared clip does not leak to other owner
+PASS Siren B replaces active loop
+PASS Siren restores original
+PASS Siren rapid selection commits latest
+PASS Siren decode failure restores original
+PASS Siren one-shot finishes current snapshot
+PASS Siren next one-shot uses new pack
+PASS Siren removed OGG refresh restores default
+PASS TrainArrival dropdown discovers both packs
+PASS TrainArrival default
+PASS TrainArrival A applies to active loop
+PASS TrainArrival shared clip does not leak to other owner
+PASS TrainArrival B replaces active loop
+PASS TrainArrival restores original
+PASS TrainArrival rapid selection commits latest
+PASS TrainArrival decode failure restores original
+PASS TrainArrival one-shot finishes current snapshot
+PASS TrainArrival next one-shot uses new pack
+PASS TrainArrival removed OGG refresh restores default
+PASS Building dropdown discovers both packs
+PASS Building default
+PASS Building A applies to active loop
+PASS Building shared clip does not leak to other owner
+PASS Building B replaces active loop
+PASS Building restores original
+PASS Building rapid selection commits latest
+PASS Building decode failure restores original
+PASS Building one-shot finishes current snapshot
+PASS Building next one-shot uses new pack
+PASS Building removed OGG refresh restores default
+PASS StationAmbient dropdown discovers both packs
+PASS StationAmbient default
+PASS StationAmbient A applies to active loop
+PASS StationAmbient shared clip does not leak to other owner
+PASS StationAmbient B replaces active loop
+PASS StationAmbient restores original
+PASS StationAmbient rapid selection commits latest
+PASS StationAmbient decode failure restores original
+PASS StationAmbient one-shot finishes current snapshot
+PASS StationAmbient next one-shot uses new pack
+PASS StationAmbient removed OGG refresh restores default
+PASS Car private_vehicles_car1_loop custom mapping applies without changing playback state
+PASS Car private_vehicles_car1_loop default restores the original clip without stopping playback
+PASS Tram public_transportation_tram_car_loop custom mapping applies without changing playback state
+PASS Tram public_transportation_tram_car_loop default restores the original clip without stopping playback
+PASS Subway public_transportation_subway_car_loop custom mapping applies without changing playback state
+PASS Subway public_transportation_subway_car_loop default restores the original clip without stopping playback
+PASS Train public_transportation_train_engine_loop1 custom mapping applies without changing playback state
+PASS Train public_transportation_train_engine_loop1 default restores the original clip without stopping playback
+PASS Train public_transportation_train_engine_loop2 custom mapping applies without changing playback state
+PASS Train public_transportation_train_engine_loop2 default restores the original clip without stopping playback
+PASS Train public_transportation_train_car_loop custom mapping applies without changing playback state
+PASS Train public_transportation_train_car_loop default restores the original clip without stopping playback
+PASS wildcard owners rejected
+PASS ambiguous clip and event rejected
+PASS arrival event accepted
+PASS save load while boarding is silent
+PASS boarding edge plays once
+PASS boarding repeated frames silent
+PASS departure is silent
+PASS route or stop change does not replay old visit
+PASS real Harmony transpiler passes owner context for both playback branches
+PASS transpiler clears owner context after configuration
+PASS registered transpiler metadata is nongeneric
+PASS other owner unpatch reconstructs and preserves our nongeneric transpiler
+PASS reference inventory hidden from vehicle and effect dropdowns
+PASS legacy reference selections return to Default
+PASS version 2 preserves explicit arrival mapping and arbitrary relative filename
+PASS manifest arrival event reaches actual asynchronous loader
+PASS unsafe or non-OGG path excluded: ../outside.ogg
+PASS unsafe or non-OGG path excluded: /absolute.ogg
+PASS unsafe or non-OGG path excluded: jingles/../custom-name.ogg
+PASS unsafe or non-OGG path excluded: jingles/custom-name.wav
+PASS disabled template neither advertises support nor leaves an event mapping
+PASS unknown event rejected
+PASS reused refresh buffers preserve non-compounding volume and pitch
+PASS new game volume baseline survives refresh
+PASS pooled source reclassification survives snapshot reuse
+PASS destroyed source removed with reused cleanup buffer
+PASS common approach manifest loads without original clip or asset target
+PASS bare event filename loads from pack root without AssetOverrides
+PASS real event resolver uses common clip for unmapped station
+PASS failed individual event mapping blocks a valid common jingle
+PASS first observation while arriving is silent
+PASS next stop alone cannot announce
+PASS game Arriving edge opens bounded resolution
+PASS unresolved arrival retries current visit
+PASS same visit cannot replay even if arriving toggles
+PASS Boarding cancels unresolved approach
+PASS route replacement is silent
+PASS reload cancels approach
+PASS resolution retries bounded to eight attempts
+PASS scope cannot globalize building clips
+PASS ambiguous scope and target rejected
+PASS legacy Arrived remains an independent supported event
+PASS default arrival selection skips ECS scan
+PASS native-only or unavailable event mapping skips ECS scan
+PASS unloaded session skips arrival scan
+PASS loaded event mapping enables arrival scan
+PASS reactivation baseline does not replay boarded train
+PASS vanilla Train, Tram, and Subway track types retain their supported classifications
+PASS native tram clips belong only to the separate Tram category
+PASS Train and BulletTrain use the three native keys while native clip discovery remains Train
+PASS category catalog registers BulletTrain separately from Train and effects
+PASS Siren missing saved field defaults to 100%
+PASS Siren __DEFAULT_GAME_SOUNDS__ 0% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren __DEFAULT_GAME_SOUNDS__ 50% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren __DEFAULT_GAME_SOUNDS__ 100% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren __DEFAULT_GAME_SOUNDS__ 150% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren __DEFAULT_GAME_SOUNDS__ 200% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren UI Apply does not decode OGG for volume changes
+PASS Siren restore game base volume
+PASS Siren B 0% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren B 50% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren B 100% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren B 150% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren B 200% loop/shot noncompounding
+PASS Siren pitch and one-shot play count unchanged
+PASS Siren UI Apply does not decode OGG for volume changes
+PASS Siren restore game base volume
+PASS TrainArrival missing saved field defaults to 100%
+PASS TrainArrival __DEFAULT_GAME_SOUNDS__ 0% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival __DEFAULT_GAME_SOUNDS__ 50% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival __DEFAULT_GAME_SOUNDS__ 100% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival __DEFAULT_GAME_SOUNDS__ 150% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival __DEFAULT_GAME_SOUNDS__ 200% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival UI Apply does not decode OGG for volume changes
+PASS TrainArrival restore game base volume
+PASS TrainArrival B 0% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival B 50% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival B 100% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival B 150% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival B 200% loop/shot noncompounding
+PASS TrainArrival pitch and one-shot play count unchanged
+PASS TrainArrival UI Apply does not decode OGG for volume changes
+PASS TrainArrival restore game base volume
+PASS Building missing saved field defaults to 100%
+PASS Building __DEFAULT_GAME_SOUNDS__ 0% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building __DEFAULT_GAME_SOUNDS__ 50% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building __DEFAULT_GAME_SOUNDS__ 100% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building __DEFAULT_GAME_SOUNDS__ 150% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building __DEFAULT_GAME_SOUNDS__ 200% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building UI Apply does not decode OGG for volume changes
+PASS Building restore game base volume
+PASS Building B 0% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building B 50% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building B 100% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building B 150% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building B 200% loop/shot noncompounding
+PASS Building pitch and one-shot play count unchanged
+PASS Building UI Apply does not decode OGG for volume changes
+PASS Building restore game base volume
+PASS StationAmbient missing saved field defaults to 100%
+PASS StationAmbient __DEFAULT_GAME_SOUNDS__ 0% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient __DEFAULT_GAME_SOUNDS__ 50% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient __DEFAULT_GAME_SOUNDS__ 100% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient __DEFAULT_GAME_SOUNDS__ 150% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient __DEFAULT_GAME_SOUNDS__ 200% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient UI Apply does not decode OGG for volume changes
+PASS StationAmbient restore game base volume
+PASS StationAmbient B 0% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient B 50% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient B 100% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient B 150% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient B 200% loop/shot noncompounding
+PASS StationAmbient pitch and one-shot play count unchanged
+PASS StationAmbient UI Apply does not decode OGG for volume changes
+PASS StationAmbient restore game base volume
+PASS effect volume settings are independent
+PASS reset restores all effect volumes
+PASS VVVF beta is disabled by default
+PASS VVVF global pattern defaults to the requested Siemens GTO profile
+PASS VVVF engine eligibility is independent of whether the beta switch is currently enabled
+PASS assets without an individual VVVF rule inherit the global video profile
+PASS Train VVVF is limited to the electric engine slot
+PASS Tram VVVF is limited to its engine slot
+PASS Subway VVVF includes electric engines and excludes diesel engines
+PASS global VVVF pattern changes propagate to assets without individual overrides
+PASS VVVF acceleration and deceleration curves interpolate independently
+PASS VVVF fundamental frequency changes with speed between profile points
+PASS VVVF profile catalog loads a user-defined pattern
+PASS invalid duplicate-speed curve is rejected without discarding valid user profiles
+PASS loaded JSON profile uses speedKmh interpolation for both acceleration and deceleration
+PASS unknown saved pattern safely falls back to Generic PWM
+PASS VVVF profile saves and resolves through the existing AssetOverrides rule
+PASS VVVF processing LOD caps active synths at six closest playing sources
+PASS enabled VVVF DSP writes a speed-dependent PWM motor signal
+PASS disabling VVVF disables synthesis filters and leaves the source's original audio buffer untouched
+PASS reenabling VVVF rebinds previously registered sources and resumes synthesis
+PASS Harmony patch installation succeeds: 
+PASS OnUpdate only carries the small owner-context transpiler
+PASS SyncAudioSources has no Sound Tuner patch
+PASS SetAudioSourceData uses typed per-source prefix/postfix
+PASS UpdateAudioSource uses per-source baseline and owner binding
+PASS hot path Harmony wrappers avoid object-array argument allocation
+PASS isolated JSON fixture root under the workspace
+PASS migration and repeated writes create no backups
+PASS legacy original remains unchanged
+PASS unknown fields and migrated user path preserved
+PASS failed atomic replacement preserves prior document
+PASS failed and successful writes clean temporary files
+PASS first playback registers original with owner classification
+PASS later prefab registration preserves first-play originals
+PASS mixed common and exact-owner pack applies successfully
+PASS target mapping does not discard common subway engine
+PASS no vehicle key rejection during selection or restore
+PASS refresh retains common subway engine with target rows
+PASS fixture mapping is loaded before ordinary reload
+PASS active clip diagnostics retain the exact mapped OGG path
+PASS ordinary selection/rule reload reuses unchanged decoded OGG clips
+PASS explicit Refresh decodes a replaced OGG at the same path
+PASS selected global mapping is active before removed-file refresh
+PASS refresh removes a deleted OGG mapping and restores the original clip
+PASS common subway AudioSource changes despite exact-owner rows
+PASS known engine slot remains eligible without loop flags
+PASS mapped clip swap preserves active loop while applying only its selected category gain and pitch
+PASS configuration then owner binding then frame refresh retains engine replacement
+PASS subway engine A to B
+PASS pooled source restores original clip and does not carry prior Subway gain/pitch to another owner
+PASS subway engine default restores original
+PASS Default restores common and exact-owner sources together
+PASS Tram engine and rolling selectors remain independent
+PASS Subway electric-group selection applies to every discovered clip for that owner
+PASS Train soundpack selection follows each observed native clip key, not vehicle group metadata
+PASS only the exact manifest-designated asset receives BulletTrain routing
+PASS Tram engine and rolling selectors resolve their separate OGG files
+PASS all three BulletTrain mappings override only the designated owner and retain same-owner Train fallback
+PASS native-clip-free trains receive exact targets, including explicit category fallback for unknown prefabs
+PASS exact target rows create spatial loops, including vanilla-clip fallback when a target OGG is missing
+PASS VehicleSFX speed profile initializes fallback emitter gain and pitch at the train's current speed
+PASS no-profile and vanilla fallback emitters are silent at zero train speed
+PASS vehicle fallback sources follow their moving train entities
+PASS fallback emitter volume and pitch follow changes in actual Moving velocity
+PASS vanilla-clip fallback uses the cached SFX profile and actual Moving velocity, not TrainNavigation speed
+PASS default fallback pitch and volume rise with speed when prefab VehicleSFX data is unavailable
+PASS custom and vanilla fallback loops become silent when their trains stop
+PASS vehicle fallback sources are removed when their entities disappear
+PASS removing no-clip targets clears the synthetic fallback scan gate
+PASS disabling BulletTrain returns the designated owner to ordinary Train routing
+PASS designated BulletTrain custom audio applies with its own gain and preserves live playback state
+PASS missing/failed BulletTrain decoding falls back to the same owner's Train OGG without stopping playback
+PASS when neither BulletTrain nor same-owner Train OGG is available, vanilla playback continues
+PASS without a selected BulletTrain manifest rule the designated asset returns to its Train slot selection
+PASS Tram engine replacement preserves playback state and values
+PASS Tram rolling replacement preserves playback state and values
+ARRIVAL common-event active queries=1 candidate_entities=13
+PASS ECS initial observation silent
+PASS waypoint changes do not play distant station jingle
+PASS game arrival transition plays scheduled station jingle
+PASS active jingle volume 0
+PASS active jingle volume 50
+PASS active jingle volume 100
+PASS active jingle volume 150
+PASS active jingle volume 200
+PASS jingle volume neither replays nor reloads
+PASS emitter uses verified station position and mixer
+PASS finite linear attenuation configured for spatial audio
+PASS same visit and repeated Arriving transitions do not replay
+PASS later station revisit can replay
+PASS unresolved stop cannot emit
+PASS late connection resolves within current arrival
+PASS boarding cancels delayed pre-boarding announcement
+PASS orphan stop Transform is not sufficient for playback
+PASS failed exact station mapping blocks common jingle
+ARRIVAL default disabled queries=0 candidate_entities=0
+PASS default stops jingles and ECS searches
+PASS station owner failures are not synchronously logged per event
+PASS station owner failures are summarized with a count and sample context
+305 checks passed (VVVF-targeted Unity/game boundaries simulated).

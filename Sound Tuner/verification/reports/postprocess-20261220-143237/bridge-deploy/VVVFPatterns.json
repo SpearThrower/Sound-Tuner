@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "generic-pwm",
+      "displayName": "Generic PWM",
+      "carrierHz": 1250,
+      "acceleration": [
+        { "speedKmh": 0, "frequencyHz": 7 },
+        { "speedKmh": 120, "frequencyHz": 95 }
+      ],
+      "deceleration": [
+        { "speedKmh": 0, "frequencyHz": 5 },
+        { "speedKmh": 120, "frequencyHz": 80 }
+      ]
+    }
+  ]
+}

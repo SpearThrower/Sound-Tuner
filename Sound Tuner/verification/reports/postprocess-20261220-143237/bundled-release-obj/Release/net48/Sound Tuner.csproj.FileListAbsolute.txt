@@ -1,0 +1,20 @@
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\PublishConfiguration.xml
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Thumbnail.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot1.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot2.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot3.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot4.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot5.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot6.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot7.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Properties\Screenshot8.png
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\readme.txt
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Sound Tuner.dll
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release\Sound Tuner.pdb
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release-obj\Release\net48\Sound Tuner.csproj.AssemblyReference.cache
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release-obj\Release\net48\Sound Tuner.GeneratedMSBuildEditorConfig.editorconfig
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release-obj\Release\net48\Sound Tuner.AssemblyInfoInputs.cache
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release-obj\Release\net48\Sound Tuner.AssemblyInfo.cs
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release-obj\Release\net48\Sound Tuner.csproj.CoreCompileInputs.cache
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release-obj\Release\net48\Sound Tuner.dll
+A:\Project\Sound Tuner\Sound Tuner\verification\reports\postprocess-20261220-143237\bundled-release-obj\Release\net48\Sound Tuner.pdb

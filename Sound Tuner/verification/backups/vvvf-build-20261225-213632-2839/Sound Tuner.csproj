@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+	<PackageReference Include="Lib.Harmony" Version="[2.4.3]" GeneratePathProperty="true" ExcludeAssets="all" PrivateAssets="all" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <EmbeddedResource Include="VehicleClasses.json" LogicalName="SoundTuner.VehicleClasses.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="verification\**\*.cs;obj\**\*.cs;bin\**\*.cs;HarmonyBridge\**\*.cs;Build\**\*.cs" />
+  </ItemGroup>
+  <PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);verification\**;Library\**;HarmonyBridge\**;Build\**</DefaultItemExcludes>
+    <Configurations>Debug;Release</Configurations>
+    <PublishConfigurationPath>Properties\PublishConfiguration.xml</PublishConfigurationPath>
+  </PropertyGroup>
+  <!-- Optional machine-specific paths. Command-line ManagedPath still takes precedence. -->
+  <Import Project="SoundTuner.local.props" Condition="Exists('SoundTuner.local.props')" />
+  <PropertyGroup>
+    <ManagedPath Condition="'$(ManagedPath)' == '' and '$(SoundTunerManagedPath)' != '' and Exists('$(SoundTunerManagedPath)\Game.dll')">$(SoundTunerManagedPath)</ManagedPath>
+  </PropertyGroup>
+  <Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.props" />
+  <Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.targets" />
+  <!-- The shared Mod.props reads CSII_MSCORLIBPATH from the user environment.
+       Replace its stale reference when the selected game installation is valid. -->
+  <PropertyGroup Condition="'$(ManagedPath)' != '' and Exists('$(ManagedPath)\mscorlib.dll')">
+    <MSCORLIBPath>$(ManagedPath)\mscorlib.dll</MSCORLIBPath>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(ManagedPath)' != '' and Exists('$(ManagedPath)\mscorlib.dll')">
+    <Reference Remove="$([System.Environment]::GetEnvironmentVariable('CSII_MSCORLIBPATH', 'EnvironmentVariableTarget.User'))" />
+    <Reference Include="$(MSCORLIBPath)"><Private>false</Private></Reference>
+  </ItemGroup>
+  <PropertyGroup Condition="'$(SoundTunerToolchainPath)' != ''">
+    <ModPostProcessorPath Condition="Exists('$(SoundTunerToolchainPath)\ModPostProcessor\ModPostProcessor.exe')">$(SoundTunerToolchainPath)\ModPostProcessor\ModPostProcessor.exe</ModPostProcessorPath>
+    <ModPublisherPath Condition="Exists('$(SoundTunerToolchainPath)\ModPublisher\ModPublisher.exe')">$(SoundTunerToolchainPath)\ModPublisher\ModPublisher.exe</ModPublisherPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Game">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.Core">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.Localization">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.Logging">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.IO.AssetDatabase">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Entities">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="**\*.user" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+    <None Remove="Properties\PublishConfiguration.xml;Properties\Thumbnail.png;Properties\Screenshot1.png;Properties\Screenshot2.png;Properties\Screenshot3.png;Properties\Screenshot4.png;Properties\Screenshot5.png;Properties\Screenshot6.png;Properties\Screenshot7.png;Properties\Screenshot8.png" />
+    <Content Include="Properties\PublishConfiguration.xml;Properties\Thumbnail.png;Properties\Screenshot1.png;Properties\Screenshot2.png;Properties\Screenshot3.png;Properties\Screenshot4.png;Properties\Screenshot5.png;Properties\Screenshot6.png;Properties\Screenshot7.png;Properties\Screenshot8.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <TargetPath>Properties\%(Filename)%(Extension)</TargetPath>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="readme.txt" />
+    <None Remove="Thumbnail.png" />
+    <Content Include="readme.txt" Condition="Exists('readme.txt')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="Thumbnail.png" Condition="Exists('Thumbnail.png')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <None Update="verification\optimization-report.txt" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Update="System">
+      <Private>false</Private>
+    </Reference>
+    <Reference Update="System.Core">
+      <Private>false</Private>
+    </Reference>
+    <Reference Update="System.Data">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="$(ModPropsFile)" Link="Properties\Mod.props" />
+    <None Include="$(ModTargetsFile)" Link="Properties\Mod.targets" />
+    <None Include="verification\Directory.Build.props" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Soundpacks\**\*" />
+    <!-- Explicitly include the generated file even if absent during project evaluation. -->
+    <Content Include="Soundpacks\VVVFPatterns.json" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Soundpacks\**\*" Exclude="Soundpacks\VVVFPatterns.json;Soundpacks\Overrides\**\*;Soundpacks\**\*.bak;Soundpacks\**\*.tmp;Soundpacks\**\*.log;Soundpacks\**\AssetOverrides.json;Soundpacks\**\VehicleOverrides.json;Soundpacks\**\AssetAudioRules.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <Link>Soundpacks\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Sounds\**\*" />
+    <SoundpackFiles Include="$(MSBuildProjectDirectory)\Soundpacks\**\*" Exclude="$(MSBuildProjectDirectory)\Soundpacks\VVVFPatterns.json;$(MSBuildProjectDirectory)\Soundpacks\Overrides\**\*;$(MSBuildProjectDirectory)\Soundpacks\**\*.bak;$(MSBuildProjectDirectory)\Soundpacks\**\*.tmp;$(MSBuildProjectDirectory)\Soundpacks\**\*.log;$(MSBuildProjectDirectory)\Soundpacks\**\AssetOverrides.json;$(MSBuildProjectDirectory)\Soundpacks\**\VehicleOverrides.json;$(MSBuildProjectDirectory)\Soundpacks\**\AssetAudioRules.json" />
+  </ItemGroup>
+  
+  <PropertyGroup>
+    <VvvfCatalog>$(MSBuildProjectDirectory)\Soundpacks\VVVFPatterns.json</VvvfCatalog>
+    <VvvfToolDir>$(MSBuildProjectDirectory)\obj\VvvfExport\$(Configuration)\</VvvfToolDir>
+    <HarmonyBridgeOutput>$(MSBuildProjectDirectory)\obj\HarmonyBridge\$(Configuration)\</HarmonyBridgeOutput>
+  </PropertyGroup>
+  <Target Name="GenerateVvvfCatalog" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+    <MSBuild Projects="$(MSBuildProjectDirectory)\Build\VvvfExport.csproj" Targets="Build"
+      RemoveProperties="OutDir;BaseIntermediateOutputPath;CustomAfterMicrosoftCommonTargets"
+      Properties="Configuration=$(Configuration);OutputPath=$(VvvfToolDir);IntermediateOutputPath=$(VvvfToolDir)obj\" />
+    <Exec Command="&quot;$(VvvfToolDir)VvvfExport.exe&quot; &quot;$(VvvfCatalog)&quot;" />
+  </Target>
+  <Target Name="BuildHarmonyBridge">
+    <Error Condition="!Exists('$(PkgLib_Harmony)\lib\net48\0Harmony.dll')" Text="Restore Harmony 2.4.3 before building the bridge." />
+    <MSBuild Projects="$(MSBuildProjectDirectory)\HarmonyBridge\HarmonyBridge.csproj" Targets="Build"
+      RemoveProperties="OutDir;BaseIntermediateOutputPath;CustomAfterMicrosoftCommonTargets"
+      Properties="Configuration=$(Configuration);HarmonyReferencePath=$(PkgLib_Harmony)\lib\net48\0Harmony.dll;OutputPath=$(HarmonyBridgeOutput);IntermediateOutputPath=$(HarmonyBridgeOutput)obj\" />
+    <Error Condition="!Exists('$(HarmonyBridgeOutput)SoundTuner.HarmonyBridge.dll')" Text="Harmony bridge build did not produce its DLL." />
+  </Target>
+  <Target Name="CopySoundpackResources" BeforeTargets="DeployWIP" AfterTargets="Build" DependsOnTargets="GenerateVvvfCatalog;BuildHarmonyBridge">
+    <Copy SourceFiles="$(HarmonyBridgeOutput)SoundTuner.HarmonyBridge.dll" DestinationFolder="$(TargetDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(PkgLib_Harmony)\lib\net48\0Harmony.dll" DestinationFolder="$(TargetDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(PkgLib_Harmony)\LICENSE" DestinationFiles="$(TargetDir)Harmony.LICENSE.txt" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(SoundpackFiles)" DestinationFiles="@(SoundpackFiles->'$(TargetDir)Soundpacks\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(VvvfCatalog)" DestinationFiles="$(TargetDir)Soundpacks\VVVFPatterns.json" />
+    <Copy SourceFiles="$(VvvfCatalog)" DestinationFiles="$(TargetDir)Resources\SoundTuner.VVVFPatterns.json" />
+  </Target>
+
+  <Target Name="DeployWIP" AfterTargets="AfterBuild" DependsOnTargets="CopySoundpackResources" Condition="'$(NeedBuild)' == 'true' and '$(DeployDir)' != '' and '$(SoundTunerSkipDeploy)' != 'true'">
+    <ItemGroup>
+      <_DeployResources Include="$(OutDir)\**\*" Exclude="$(OutDir)\$(TargetName).zip;$(OutDir)\0Harmony.dll;$(OutDir)\**\*.user;$(OutDir)\Sounds\**\*;$(OutDir)\**\AssetOverrides.json;$(OutDir)\**\VehicleOverrides.json;$(OutDir)\Soundpacks\VVVFPatterns.json;$(OutDir)\**\*.bak;$(OutDir)\**\*.tmp;$(OutDir)\**\*.log" />
+    </ItemGroup>
+    <!-- Compare with the previous bundle before deploying the new Resources file. -->
+    <Exec Command="&quot;$(VvvfToolDir)VvvfExport.exe&quot; &quot;$(VvvfCatalog)&quot; &quot;$(DeployDir)\Soundpacks\VVVFPatterns.json&quot; &quot;$(DeployDir)\Resources\SoundTuner.VVVFPatterns.json&quot;" />
+    <Copy SourceFiles="@(_DeployResources)" DestinationFiles="@(_DeployResources->'$(DeployDir)\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(PkgLib_Harmony)\lib\net48\0Harmony.dll" DestinationFolder="$(DeployDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(PkgLib_Harmony)\LICENSE" DestinationFiles="$(DeployDir)\Harmony.LICENSE.txt" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="PrepareSoundTunerUpload" BeforeTargets="ModPublisherConfig" DependsOnTargets="GenerateVvvfCatalog;BuildHarmonyBridge">
+    <PropertyGroup>
+      <_SoundTunerUploadRoot>$(MSBuildProjectDirectory)\obj\SoundTunerUpload</_SoundTunerUploadRoot>
+    </PropertyGroup>
+    <ItemGroup>
+      <_UploadMetadata Include="Properties\PublishConfiguration.xml;Properties\Thumbnail.png;Properties\Screenshot1.png;Properties\Screenshot2.png;Properties\Screenshot3.png;Properties\Screenshot4.png;Properties\Screenshot5.png;Properties\Screenshot6.png;Properties\Screenshot7.png;Properties\Screenshot8.png" />
+    </ItemGroup>
+    <Error Condition="!Exists('$(TargetPath)')" Text="Build $(TargetPath) before packaging." />
+    <Error Condition="!Exists('%(_UploadMetadata.FullPath)')" Text="Missing publish metadata: %(_UploadMetadata.Identity)" />
+    <RemoveDir Directories="$(_SoundTunerUploadRoot)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(_SoundTunerUploadRoot)" />
+    <Copy SourceFiles="$(HarmonyBridgeOutput)SoundTuner.HarmonyBridge.dll" DestinationFolder="$(_SoundTunerUploadRoot)" />
+    <Copy SourceFiles="$(PkgLib_Harmony)\lib\net48\0Harmony.dll" DestinationFolder="$(_SoundTunerUploadRoot)" />
+    <Copy SourceFiles="$(PkgLib_Harmony)\LICENSE" DestinationFiles="$(_SoundTunerUploadRoot)\Harmony.LICENSE.txt" />
+    <Copy SourceFiles="@(_UploadMetadata)" DestinationFolder="$(_SoundTunerUploadRoot)\Properties" />
+    <Copy SourceFiles="@(SoundpackFiles)" DestinationFiles="@(SoundpackFiles->'$(_SoundTunerUploadRoot)\Soundpacks\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="$(VvvfCatalog)" DestinationFiles="$(_SoundTunerUploadRoot)\Soundpacks\VVVFPatterns.json" />
+    <Copy SourceFiles="$(VvvfCatalog)" DestinationFiles="$(_SoundTunerUploadRoot)\Resources\SoundTuner.VVVFPatterns.json" />
+    <PropertyGroup>
+      <ContentFullPath>$(_SoundTunerUploadRoot)</ContentFullPath>
+    </PropertyGroup>
+  </Target>
+  <Target Name="CreateSoundTunerArchive" DependsOnTargets="PrepareSoundTunerUpload">
+    <ZipDirectory SourceDirectory="$(ContentFullPath)" DestinationFile="$(TargetDir)$(TargetName).zip" Overwrite="true" />
+  </Target>
+</Project>

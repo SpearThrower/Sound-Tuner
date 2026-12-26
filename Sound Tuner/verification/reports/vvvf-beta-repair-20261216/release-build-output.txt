@@ -1,0 +1,430 @@
+  복원할 프로젝트를 확인하는 중...
+  복원할 모든 프로젝트가 최신 상태입니다.
+  Sound Tuner -> C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Sound Tuner.dll
+  Run post processor: "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Content\Game\.ModdingToolchain\ModPostProcessor\ModPostProcessor.exe" PostProcess "C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Sound Tuner.dll" -u "C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject" -r "C:\Users\Administrator\.nuget\packages\lib.harmony\2.2.2\lib\net48\0Harmony.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Core.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.IO.AssetDatabase.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Localization.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Logging.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Game.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\mscorlib.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Newtonsoft.Json.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Core.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Data.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Drawing.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.IO.Compression.FileSystem.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Numerics.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Runtime.Serialization.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Xml.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Xml.Linq.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Burst.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Collections.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Entities.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Mathematics.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.AudioModule.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.CoreModule.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll" -r "C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.UnityWebRequestModule.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\Microsoft.Win32.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\netstandard.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.AppContext.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.Concurrent.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.NonGeneric.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.Specialized.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.Annotations.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.EventBasedAsync.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.TypeConverter.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Console.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Data.Common.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Contracts.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Debug.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.FileVersionInfo.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Process.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.StackTrace.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.TextWriterTraceListener.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Tools.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.TraceSource.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Drawing.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Dynamic.Runtime.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Globalization.Calendars.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Globalization.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Globalization.Extensions.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.Compression.ZipFile.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.DriveInfo.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.Watcher.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.IsolatedStorage.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.MemoryMappedFiles.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.Pipes.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.UnmanagedMemoryStream.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.Expressions.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.Parallel.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.Queryable.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Http.Rtc.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.NameResolution.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.NetworkInformation.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Ping.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Requests.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Security.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Sockets.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.WebHeaderCollection.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.WebSockets.Client.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.WebSockets.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ObjectModel.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Emit.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Emit.ILGeneration.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Emit.Lightweight.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Extensions.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Resources.Reader.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Resources.ResourceManager.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Resources.Writer.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.CompilerServices.VisualC.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Extensions.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Handles.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.InteropServices.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.InteropServices.RuntimeInformation.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Numerics.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Formatters.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Json.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Xml.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Claims.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Algorithms.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Csp.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Encoding.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.X509Certificates.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Principal.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.SecureString.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Duplex.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Http.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.NetTcp.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Primitives.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Security.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Text.Encoding.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Text.Encoding.Extensions.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Text.RegularExpressions.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Overlapped.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Tasks.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Tasks.Parallel.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Thread.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.ThreadPool.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Timer.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ValueTuple.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.ReaderWriter.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XDocument.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XmlDocument.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XmlSerializer.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XPath.dll" -r "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XPath.XDocument.dll" -p Windows -p macOS -p Linux -d -v
+  Unity_Dir: C:\Program Files\Unity 2022.3.62f2\Editor
+  Unity_CoreEnginePath: C:\Program Files\Unity 2022.3.62f2\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll
+  UMP_ResourceDir: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject
+  UMP_AssembliesDir: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies
+  UMP_PackageCacheDir: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache
+  UMP_PackageLocalCacheDir: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Packages
+  ILPPPath: C:\Program Files\Unity 2022.3.62f2\Editor\Data\Tools\ilpp\Unity.ILPP.Runner\Unity.ILPP.Runner.exe
+  BCPPath: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.burst@1.8.23\.Runtime\bcl.exe
+  COrePackageDir: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Packages\fi.colossal.core
+  VersionCodeGenPath: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Packages\fi.colossal.core\Unity.Colossal.Core.CodeGen.dll
+  BurstPath: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Burst.dll
+  BurstCodeGenDependenciesDir: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.burst@1.8.23\Unity.Burst.CodeGen
+  BurstCodeGenPath: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Burst.CodeGen.dll
+  EntitiesCodeGenPath: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Entities.CodeGen.dll
+  MonoCecilPath: C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.nuget.mono-cecil@1.11.5\Mono.Cecil.dll
+  
+  Start post processing IL in Sound Tuner.dll
+  
+  Start ILPP runner
+  
+  Start process C:\Program Files\Unity 2022.3.62f2\Editor\Data\Tools\ilpp\Unity.ILPP.Runner\Unity.ILPP.Runner.exe ColossalOrder-2b43660b-e059-4805-ba9f-b40640f151ce
+  Named pipe: ColossalOrder-2b43660b-e059-4805-ba9f-b40640f151ce
+  
+  ILPP runner started
+  
+  Create ILPP runner client
+  
+  info: Microsoft.Hosting.Lifetime[14]
+        Now listening on: http://localhost:80
+  info: Microsoft.Hosting.Lifetime[0]
+        Application started. Press Ctrl+C to shut down.
+  info: Microsoft.Hosting.Lifetime[0]
+        Hosting environment: Production
+  info: Microsoft.Hosting.Lifetime[0]
+        Content root path: C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\
+  info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+        Request starting HTTP/2 POST http://localhost/UnityILPP.PostProcessing/Ping application/grpc -
+  info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+        Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+  info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+        Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+  info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+        Request finished HTTP/2 POST http://localhost/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 29.2057ms
+  
+  ILPP runner client created
+  
+  Configure ILPP runner
+  
+  Post processors:
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Entities.CodeGen.dll
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Burst.CodeGen.dll
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Collections.CodeGen.dll
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Packages\fi.colossal.core\Unity.Colossal.Core.CodeGen.dll
+  Reference hint paths:
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Burst.dll
+  	C:\Program Files\Unity 2022.3.62f2\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.nuget.mono-cecil@1.11.5\Mono.Cecil.dll
+  Reference assembly directories:
+  	C:\Users\Administrator\.nuget\packages\lib.harmony\2.2.2\lib\net48
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades
+  	C:\Program Files\Unity 2022.3.62f2\Editor\Data\Managed\UnityEngine
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.burst@1.8.23\Unity.Burst.CodeGen
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.nuget.mono-cecil@1.11.5
+  	C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.entities@1.3.10\Unity.Entities.CodeGen
+  	C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48
+  	C:\Program Files\Unity 2022.3.62f2\Editor\Data\Managed
+  info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+        Request starting HTTP/2 POST http://localhost/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc -
+  info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+        Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.nuget.mono-cecil@1.11.5\Mono.Cecil.dll
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Unity.Burst.Cecil, Version=0.11.4.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.burst@1.8.23\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Colossal.Mono.Cecil, Version=0.11.4.0, Culture=neutral, PublicKeyToken=null with C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Mono.Cecil.dll
+  info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+        Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+  info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+        Request finished HTTP/2 POST http://localhost/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc - - 200 - application/grpc 49.5601ms
+  
+  ILPP runner configured
+  
+  
+  Start post processing assembly
+  
+  InputPath: C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Sound Tuner.dll
+  OutputDir: C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Temp
+  References:
+  	C:\Users\Administrator\.nuget\packages\lib.harmony\2.2.2\lib\net48\0Harmony.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Core.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.IO.AssetDatabase.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Localization.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Logging.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Game.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\mscorlib.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Newtonsoft.Json.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Core.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Data.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Drawing.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.IO.Compression.FileSystem.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Numerics.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Runtime.Serialization.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Xml.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.Xml.Linq.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Burst.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Collections.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Entities.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Mathematics.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.AudioModule.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.CoreModule.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll
+  	C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\UnityEngine.UnityWebRequestModule.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\Microsoft.Win32.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\netstandard.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.AppContext.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.Concurrent.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.NonGeneric.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Collections.Specialized.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.Annotations.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.EventBasedAsync.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ComponentModel.TypeConverter.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Console.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Data.Common.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Contracts.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Debug.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.FileVersionInfo.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Process.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.StackTrace.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.TextWriterTraceListener.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.Tools.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Diagnostics.TraceSource.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Drawing.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Dynamic.Runtime.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Globalization.Calendars.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Globalization.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Globalization.Extensions.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.Compression.ZipFile.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.DriveInfo.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.FileSystem.Watcher.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.IsolatedStorage.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.MemoryMappedFiles.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.Pipes.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.IO.UnmanagedMemoryStream.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.Expressions.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.Parallel.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Linq.Queryable.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Http.Rtc.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.NameResolution.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.NetworkInformation.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Ping.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Requests.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Security.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.Sockets.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.WebHeaderCollection.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.WebSockets.Client.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Net.WebSockets.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ObjectModel.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Emit.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Emit.ILGeneration.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Emit.Lightweight.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Extensions.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Reflection.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Resources.Reader.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Resources.ResourceManager.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Resources.Writer.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.CompilerServices.VisualC.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Extensions.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Handles.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.InteropServices.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.InteropServices.RuntimeInformation.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.InteropServices.WindowsRuntime.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Numerics.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Formatters.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Json.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.Serialization.Xml.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Claims.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Algorithms.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Csp.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Encoding.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Cryptography.X509Certificates.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.Principal.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Security.SecureString.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Duplex.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Http.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.NetTcp.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Primitives.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ServiceModel.Security.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Text.Encoding.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Text.Encoding.Extensions.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Text.RegularExpressions.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Overlapped.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Tasks.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Tasks.Parallel.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Thread.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.ThreadPool.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Threading.Timer.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.ValueTuple.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.ReaderWriter.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XDocument.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XmlDocument.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XmlSerializer.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XPath.dll
+  	C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Xml.XPath.XDocument.dll
+  Defines:
+  	UNITY_2022_3_7
+  	UNITY_2022_3
+  	UNITY_2022
+  	UNITY_5_3_OR_NEWER
+  	UNITY_5_4_OR_NEWER
+  	UNITY_5_5_OR_NEWER
+  	UNITY_5_6_OR_NEWER
+  	UNITY_2017_1_OR_NEWER
+  	UNITY_2017_2_OR_NEWER
+  	UNITY_2017_3_OR_NEWER
+  	UNITY_2017_4_OR_NEWER
+  	UNITY_2018_1_OR_NEWER
+  	UNITY_2018_2_OR_NEWER
+  	UNITY_2018_3_OR_NEWER
+  	UNITY_2018_4_OR_NEWER
+  	UNITY_2019_1_OR_NEWER
+  	UNITY_2019_2_OR_NEWER
+  	UNITY_2019_3_OR_NEWER
+  	UNITY_2019_4_OR_NEWER
+  	UNITY_2020_1_OR_NEWER
+  	UNITY_2020_2_OR_NEWER
+  	UNITY_2020_3_OR_NEWER
+  	UNITY_2021_1_OR_NEWER
+  	UNITY_2021_2_OR_NEWER
+  	UNITY_2021_3_OR_NEWER
+  	UNITY_2022_1_OR_NEWER
+  	UNITY_2022_2_OR_NEWER
+  	UNITY_2022_3_OR_NEWER
+  	PLATFORM_ARCH_64
+  	UNITY_64
+  	UNITY_INCLUDE_TESTS
+  	ENABLE_AR
+  	ENABLE_AUDIO
+  	ENABLE_CACHING
+  	ENABLE_CLOTH
+  	ENABLE_EVENT_QUEUE
+  	ENABLE_MICROPHONE
+  	ENABLE_MULTIPLE_DISPLAYS
+  	ENABLE_PHYSICS
+  	ENABLE_TEXTURE_STREAMING
+  	ENABLE_VIRTUALTEXTURING
+  	ENABLE_LZMA
+  	ENABLE_UNITYEVENTS
+  	ENABLE_VR
+  	ENABLE_WEBCAM
+  	ENABLE_UNITYWEBREQUEST
+  	ENABLE_WWW
+  	ENABLE_CLOUD_SERVICES
+  	ENABLE_CLOUD_SERVICES_ADS
+  	ENABLE_CLOUD_SERVICES_USE_WEBREQUEST
+  	ENABLE_CLOUD_SERVICES_CRASH_REPORTING
+  	ENABLE_CLOUD_SERVICES_PURCHASING
+  	ENABLE_CLOUD_SERVICES_ANALYTICS
+  	ENABLE_CLOUD_SERVICES_BUILD
+  	ENABLE_EDITOR_GAME_SERVICES
+  	ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT
+  	ENABLE_CLOUD_LICENSE
+  	ENABLE_EDITOR_HUB_LICENSE
+  	ENABLE_WEBSOCKET_CLIENT
+  	ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API
+  	ENABLE_DIRECTOR_AUDIO
+  	ENABLE_DIRECTOR_TEXTURE
+  	ENABLE_MANAGED_JOBS
+  	ENABLE_MANAGED_TRANSFORM_JOBS
+  	ENABLE_MANAGED_ANIMATION_JOBS
+  	ENABLE_MANAGED_AUDIO_JOBS
+  	ENABLE_MANAGED_UNITYTLS
+  	INCLUDE_DYNAMIC_GI
+  	ENABLE_SCRIPTING_GC_WBARRIERS
+  	PLATFORM_SUPPORTS_MONO
+  	RENDER_SOFTWARE_CURSOR
+  	ENABLE_VIDEO
+  	ENABLE_ACCELERATOR_CLIENT_DEBUGGING
+  	ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION
+  	ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT
+  	ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE
+  	PLATFORM_STANDALONE
+  	TEXTCORE_1_0_OR_NEWER
+  	PLATFORM_STANDALONE_WIN
+  	UNITY_STANDALONE_WIN
+  	UNITY_STANDALONE
+  	ENABLE_RUNTIME_GI
+  	ENABLE_MOVIES
+  	ENABLE_NETWORK
+  	ENABLE_NVIDIA
+  	ENABLE_CRUNCH_TEXTURE_COMPRESSION
+  	ENABLE_OUT_OF_PROCESS_CRASH_HANDLER
+  	ENABLE_CLUSTER_SYNC
+  	ENABLE_CLUSTERINPUT
+  	PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP
+  	GFXDEVICE_WAITFOREVENT_MESSAGEPUMP
+  	PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY
+  	ENABLE_MONO
+  	NET_4_6
+  	NET_UNITY_4_8
+  	ENABLE_PROFILER
+  	DEBUG
+  	TRACE
+  	UNITY_ASSERTIONS
+  	ENABLE_UNITY_COLLECTIONS_CHECKS
+  	ENABLE_BURST_AOT
+  	UNITY_TEAM_LICENSE
+  	UNITY_PRO_LICENSE
+  	ENABLE_CUSTOM_RENDER_TEXTURE
+  	ENABLE_DIRECTOR
+  	ENABLE_LOCALIZATION
+  	ENABLE_SPRITES
+  	ENABLE_TERRAIN
+  	ENABLE_TILEMAP
+  	ENABLE_TIMELINE
+  	ENABLE_VIRTUALTEXTURES
+  	ENABLE_INPUT_SYSTEM
+  	ENABLE_LEGACY_INPUT_MANAGER
+  	TEXTCORE_FONT_ENGINE_1_5_OR_NEWER
+  	UNITY_DISABLE_AUTOMATIC_SYSTEM_BOOTSTRAP
+  	ENABLE_INPUT_SYSTEM
+  	USE_REFLECTION_FORMATTER
+  	PROCEDURAL_VT_IN_GRAPH
+  	NICEIO_PUBLIC
+  	COHERENT_RENDERING_PIPELINES
+  	ENABLE_INSTALOD
+  	ENABLE_DISCORD
+  	COHERENT_CPU_64
+  	ENABLE_PDXSDK
+  	ENABLE_AUTOMATION
+  	ENABLE_TESTS
+  	CSHARP_7_OR_LATER
+  	CSHARP_7_3_OR_NEWER
+  info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+        Request starting HTTP/2 POST http://localhost/UnityILPP.PostProcessing/PostProcessAssembly application/grpc -
+  info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+        Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+  info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+        Processing assembly C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Sound Tuner.dll, with 128 defines and 129 references
+  info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+        processors: Unity.Entities.CodeGen.EntitiesILPostProcessors, Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor, zzzzColossal.Core.CodeGen.VersioningILPostProcessor
+  Processing assembly C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Sound Tuner.dll, with 128 defines and 129 references
+  processors: Unity.Entities.CodeGen.EntitiesILPostProcessors, Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor, zzzzColossal.Core.CodeGen.VersioningILPostProcessor
+  info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+        running Unity.Entities.CodeGen.EntitiesILPostProcessors
+  running Unity.Entities.CodeGen.EntitiesILPostProcessors
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Mono.Cecil.Rocks, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.nuget.mono-cecil@1.11.5\Mono.Cecil.Rocks.dll
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Unity.Entities, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Entities.dll
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity 2022.3.62f2\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Unity.Collections.dll
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Unity.Burst, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\ScriptAssemblies\Unity.Burst.dll
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Unity.Cecil.Awesome, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.entities@1.3.10\Unity.Entities.CodeGen\Unity.Cecil.Awesome.dll
+    - EILPP : Sound Tuner : : 457ms (~189ms)
+      - EILPP : Sound Tuner : GetAllComponentTypes: 9ms 
+      - EILPP : Sound Tuner : Cloner: 3ms 
+      - EILPP : Sound Tuner : ComponentDataPP: 17ms 
+      - EILPP : Sound Tuner : StaticTypeRegistryPostProcessor: 78ms 
+      - EILPP : Sound Tuner : WriteAssembly: 161ms 
+  info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+        running Unity.Jobs.CodeGen.JobsILPostProcessor
+  running Unity.Jobs.CodeGen.JobsILPostProcessor
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity 2022.3.62f2\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll
+  info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+        running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+  running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Unity.Burst.Cecil.Rocks, Version=0.11.4.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Modding\UnityModsProject\Library\PackageCache\com.unity.burst@1.8.23\Unity.Burst.CodeGen\Unity.Burst.Cecil.Rocks.dll
+  info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+        running zzzzColossal.Core.CodeGen.VersioningILPostProcessor
+  running zzzzColossal.Core.CodeGen.VersioningILPostProcessor
+  info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+        Resolved Colossal.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files (x86)\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed\Colossal.Core.dll
+  info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+        Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+  info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+        Request finished HTTP/2 POST http://localhost/UnityILPP.PostProcessing/PostProcessAssembly application/grpc - - 200 - application/grpc 827.5339ms
+  
+  Assembly post processed
+  
+  Start Burst compiler
+  
+  Start Burst compiler for Windows
+  Compiled 1 library, containing 0 methods, in 4040ms using 12 threads: C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Temp\Sound Tuner_win_x86_64.dll,C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Temp\Sound Tuner_win_x86_64.pdb
+  
+  Burst dll compiled for Windows
+  
+  Start Burst compiler for macOS
+  Compiled 1 library, containing 0 methods, in 3549ms using 12 threads: C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Temp\Sound Tuner_mac_x86_64.bundle
+  
+  Burst dll compiled for macOS
+  
+  Start Burst compiler for Linux
+  Compiled 1 library, containing 0 methods, in 2906ms using 12 threads: C:\Users\Administrator\.codex\visualizations\2026\11\05\01a1aa6a-52f1-7061-a57a-b6c0ab93f614\soundtuner-vvvf-work\bin\Release\net48\Temp\Sound Tuner_linux_x86_64.so
+  
+  Burst dll compiled for Linux
+  
+  Sound Tuner.dll processing complete
+
+빌드했습니다.
+    경고 0개
+    오류 0개
+
+경과 시간: 00:00:14.06

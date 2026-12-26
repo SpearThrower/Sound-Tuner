@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ad7eydSDm3M=",
+  "success": true,
+  "projectFilePath": "A:\\Project\\Sound Tuner\\Sound Tuner\\Sound Tuner.csproj",
+  "expectedPackageFiles": [
+    "A:\\Project\\Sound Tuner\\Sound Tuner\\verification\\reports\\harmony-upgrade-20261220-142228\\packages\\lib.harmony\\2.4.3\\lib.harmony.2.4.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,86 @@
+{
+  "mappings": [
+    {
+      "category": "Train",
+      "file": "train_passenger_engine.ogg",
+      "audioKey": "public_transportation_train_engine_loop1",
+      "slot": "Engine"
+    },
+    {
+      "category": "Train",
+      "file": "freighttrainloop.ogg",
+      "audioKey": "public_transportation_train_engine_loop2",
+      "slot": "Engine"
+    },
+    {
+      "category": "Train",
+      "file": "train_carriage_rolling.ogg",
+      "audioKey": "public_transportation_train_car_loop",
+      "slot": "Rolling"
+    },
+    {
+      "category": "Subway",
+      "file": "subway_motor.ogg",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine"
+    },
+    {
+      "enabled": false,
+      "category": "Siren",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "sirens/police-siren.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "category": "TrainArrival",
+      "scope": "TrainStations",
+      "event": "Approaching",
+      "file": "jingles-train-approach.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Building",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "buildings/building-effect.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "enabled": false,
+      "category": "StationAmbient",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "stations/station-ambient.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "audioKey": "public_transportation_tram_engine_loop",
+      "slot": "Engine",
+      "group": "Engine",
+      "file": "Tram/tram-engine.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "audioKey": "public_transportation_tram_car_loop",
+      "slot": "Rolling",
+      "group": "Rolling",
+      "file": "Tram/tram-rolling.ogg"
+    },
+    {
+      "category": "Train",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "file": "Train/train_passenger_engine.ogg",
+      "slot": "Engine"
+    },
+    {
+      "category": "Train",
+      "audioKey": "public_transportation_subway_car_loop",
+      "file": "Train/train_carriage_rolling.ogg",
+      "slot": "Rolling"
+    }
+  ],
+  "version": "1",
+  "name": "Realistic Train Soundpack No.1",
+  "sharedFiles": {}
+}

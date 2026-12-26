@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <DefineConstants>RUNTIME</DefineConstants>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="A:\Project\Sound Tuner\Sound Tuner\verification\RuntimeStubs.cs;A:\Project\Sound Tuner\Sound Tuner\verification\RuntimeChecks.cs;A:\Project\Sound Tuner\Sound Tuner\verification\SoundTunerRegression.cs;A:\Project\Sound Tuner\Sound Tuner\verification\RefreshRegression.cs;A:\Project\Sound Tuner\Sound Tuner\verification\SubscriptionRegression.cs;A:\Project\Sound Tuner\Sound Tuner\TrainSoundRouting.cs;A:\Project\Sound Tuner\Sound Tuner\SoundTunerSystem.cs;A:\Project\Sound Tuner\Sound Tuner\VehicleInventory.cs;A:\Project\Sound Tuner\Sound Tuner\Setting.cs;A:\Project\Sound Tuner\Sound Tuner\SoundpackCatalog.cs;A:\Project\Sound Tuner\Sound Tuner\SoundpackMappingStore.cs;A:\Project\Sound Tuner\Sound Tuner\SoundPlaybackHarmonyPatches.cs;A:\Project\Sound Tuner\Sound Tuner\SoundVolumeHarmonyPatches.cs;A:\Project\Sound Tuner\Sound Tuner\VvvfAudioSynth.cs;A:\Project\Sound Tuner\Sound Tuner\VvvfPatternCatalog.cs" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>A:\Project\Sound Tuner\Sound Tuner\verification\bin\RuntimeRegression\Release\net48\Newtonsoft.Json.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <PackageReference Include="Lib.Harmony" Version="[2.4.3]" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

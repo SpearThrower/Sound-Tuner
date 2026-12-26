@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "hyundai-rotem-igbt",
+      "displayName": "Hyundai Rotem IGBT",
+      "pitchBands": [
+        {
+          "startKmh": 0,
+          "endKmh": 40,
+          "startMultiplier": 0.75,
+          "endMultiplier": 0.8
+        },
+        {
+          "startKmh": 40,
+          "endKmh": 100,
+          "startMultiplier": 0.5,
+          "endMultiplier": 1.2
+        },
+        {
+          "startKmh": 100,
+          "endKmh": 200,
+          "startMultiplier": 1.0,
+          "endMultiplier": 1.7
+        },
+        {
+          "startKmh": 200,
+          "startMultiplier": 1.7,
+          "endMultiplier": 1.7
+        }
+      ]
+    },
+    {
+      "id": "toshiba-igbt",
+      "displayName": "Toshiba IGBT",
+      "pitchBands": [
+        {
+          "startKmh": 0,
+          "endKmh": 50,
+          "startMultiplier": 0.7,
+          "endMultiplier": 0.8
+        },
+        {
+          "startKmh": 50,
+          "endKmh": 80,
+          "startMultiplier": 0.3,
+          "endMultiplier": 1.0
+        },
+        {
+          "startKmh": 80,
+          "endKmh": 20,
+          "startMultiplier": 1.0,
+          "endMultiplier": 1.8
+        },
+        {
+          "startKmh": 200,
+          "startMultiplier": 1.8,
+          "endMultiplier": 1.8
+        }
+      ]
+    }
+  ]
+}

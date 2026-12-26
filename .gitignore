@@ -1,0 +1,22 @@
+# Visual Studio / C# 빌드 산출물
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# 임시 백업 / 로그
+*.bak
+*.log
+
+# 대용량 오디오(.ogg)를 제외하려면 아래 줄의 #을 지우세요
+*.ogg
+
+# Large / decompiled files
+game-localization.il
+*.il
+*.il
+game-localization.il
+*.il
+game-localization.il

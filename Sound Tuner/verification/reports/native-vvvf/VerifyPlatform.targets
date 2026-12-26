@@ -1,0 +1,8 @@
+<Project>
+  <Target Name="VerifyPlatform" BeforeTargets="RunModPostProcessor" DependsOnTargets="ModPostProcessorConfig" Condition="'$(MSBuildProjectName)' == 'Sound Tuner'">
+    <PropertyGroup>
+      <ModPostProcessorArgs>$(ModPostProcessorArgs.Replace('-p Windows -p macOS -p Linux', '-p $(VerifyPlatformName)'))</ModPostProcessorArgs>
+    </PropertyGroup>
+    <Error Condition="$(ModPostProcessorArgs.Contains('-p Windows -p macOS'))" Text="Cannot isolate requested verification platform."/>
+  </Target>
+</Project>

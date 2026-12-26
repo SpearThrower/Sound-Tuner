@@ -1,0 +1,22 @@
+Sound Tuner VVVF beta repair — 2026-12-16
+
+Changes
+- Added an explicit global VVVF profile selector and opt-in diagnostic logging on the main settings tab.
+- Added startup settings summary logging so the loaded beta flag/profile can be confirmed in Player.log.
+- Decoupled electric-engine eligibility from the beta toggle and recorded rejection reasons for owner/category/slot mismatches.
+- Made assets without a per-asset profile inherit the selected global pattern.
+- Rebound already tracked vehicle sources when beta is toggled so sources created while disabled can start synthesis immediately.
+- Added AudioListener lookup with Camera.main fallback for spatial LOD. The previous camera-only path could leave every filter disabled when Camera.main was absent.
+- Smoothed acceleration sampling and added deceleration hysteresis to avoid curve branch flicker from render-frame velocity noise.
+- Disabled the MonoBehaviour filter itself and skipped VVVF LOD work when the beta is off.
+- Added targeted VVVF regression coverage and shortened the temporary fixture root to stay under Windows path limits.
+
+Validation
+- Full runtime regression: 359 checks passed; Unity/ECS boundaries simulated.
+- Targeted VVVF regression: 305 checks passed; Unity/ECS boundaries simulated.
+- Release compile and game ModPostProcessor/Burst postprocessing: succeeded, 0 warnings, 0 errors.
+- Postprocessed outputs are retained in postprocessed-artifacts. Sound Tuner.dll SHA-256: 661193BCDA60076F1DE126CAE397F035A3210F56A8B8D1DB1F6C64D70E7E1372.
+- No in-game audio session was run; audible synthesis remains unverified in-game.
+- Installed mod folder was not replaced. Its DLL remains SHA-256 CF5EB440E65C4017D7DAB0739EE63DF88408C2FED64E932B0F258458F9621E4A.
+
+Files were backed up before applying source changes in verification/backups/vvvf-beta-repair-20261216.

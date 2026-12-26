@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "generic-pwm",
+      "displayName": "Generic PWM",
+      "carrierHz": 1250,
+      "acceleration": [
+        { "speedKmh": 0, "frequencyHz": 7 },
+        { "speedKmh": 120, "frequencyHz": 95 }
+      ],
+      "deceleration": [
+        { "speedKmh": 0, "frequencyHz": 5 },
+        { "speedKmh": 120, "frequencyHz": 80 }
+      ]
+    },
+    {
+      "id": "hyundai-rotem-igbt",
+      "displayName": "Hyundai Rotem IGBT",
+      "pitchBands": [
+        { "startKmh": 0, "endKmh": 15, "startMultiplier": 0.8, "endMultiplier": 0.8 },
+        { "startKmh": 15, "endKmh": 35, "startMultiplier": 0.5, "endMultiplier": 1.2 },
+        { "startKmh": 35, "endKmh": 100, "startMultiplier": 1.0, "endMultiplier": 1.5 },
+        { "startKmh": 100, "startMultiplier": 1.5, "endMultiplier": 1.5 }
+      ]
+    }
+  ]
+}

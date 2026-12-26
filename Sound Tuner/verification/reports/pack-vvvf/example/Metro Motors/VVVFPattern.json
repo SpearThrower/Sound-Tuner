@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "metro-igbt",
+      "displayName": "Metro IGBT",
+      "pitchBands": [
+        {"startKmh": 0, "endKmh": 35, "startMultiplier": 0.7, "endMultiplier": 1.0},
+        {"startKmh": 35, "endKmh": 100, "startMultiplier": 1.0, "endMultiplier": 1.5},
+        {"startKmh": 100, "startMultiplier": 1.5, "endMultiplier": 1.5}
+      ]
+    }
+  ]
+}

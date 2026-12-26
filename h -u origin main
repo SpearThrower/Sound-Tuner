@@ -1,0 +1,926 @@
+ .gitignore                                         |      14 [32m+[m
+ Sound Tuner.slnx                                   |       3 [32m+[m
+ Sound Tuner/.gitignore                             |       4 [32m+[m
+ Sound Tuner/Build/VvvfExport.cs                    |     100 [32m+[m
+ Sound Tuner/Build/VvvfExport.csproj                |      26 [32m+[m
+ Sound Tuner/HarmonyBridge/HarmonyBridge.cs         |      28 [32m+[m
+ Sound Tuner/HarmonyBridge/HarmonyBridge.csproj     |      27 [32m+[m
+ Sound Tuner/Library/ilpp.pid                       |       1 [32m+[m
+ Sound Tuner/Mod.cs                                 |     323 [32m+[m
+ Sound Tuner/Properties/PublishConfiguration.xml    |     142 [32m+[m
+ .../PublishProfiles/PublishNewMod.pubxml           |      12 [32m+[m
+ .../PublishProfiles/PublishNewVersion.pubxml       |      12 [32m+[m
+ .../UpdatePublishedConfiguration.pubxml            |      12 [32m+[m
+ Sound Tuner/Properties/Screenshot1.png             |     Bin [31m0[m -> [32m378391[m bytes
+ Sound Tuner/Properties/Screenshot2.png             |     Bin [31m0[m -> [32m431207[m bytes
+ Sound Tuner/Properties/Screenshot3.png             |     Bin [31m0[m -> [32m441274[m bytes
+ Sound Tuner/Properties/Screenshot4.png             |     Bin [31m0[m -> [32m401577[m bytes
+ Sound Tuner/Properties/Screenshot5.png             |     Bin [31m0[m -> [32m423563[m bytes
+ Sound Tuner/Properties/Screenshot6.png             |     Bin [31m0[m -> [32m364872[m bytes
+ Sound Tuner/Properties/Screenshot7.png             |     Bin [31m0[m -> [32m566296[m bytes
+ Sound Tuner/Properties/Screenshot8.png             |     Bin [31m0[m -> [32m477491[m bytes
+ Sound Tuner/Properties/Thumbnail.png               |     Bin [31m0[m -> [32m2044698[m bytes
+ Sound Tuner/Setting.cs                             |    1727 [32m+[m
+ Sound Tuner/SettingLocaleSource.cs                 |     258 [32m+[m
+ Sound Tuner/Sound                                  |       0
+ Sound Tuner/Sound Tuner.csproj                     |     208 [32m+[m
+ Sound Tuner/Sound Tuner.zip                        |     Bin [31m0[m -> [32m109948[m bytes
+ Sound Tuner/SoundPlaybackHarmonyPatches.cs         |     775 [32m+[m
+ Sound Tuner/SoundTunerSystem.cs                    |    1274 [32m+[m
+ Sound Tuner/SoundVolumeHarmonyPatches.cs           |     519 [32m+[m
+ Sound Tuner/SoundpackCatalog.cs                    |    1680 [32m+[m
+ Sound Tuner/SoundpackMappingStore.cs               |     535 [32m+[m
+ Sound Tuner/Soundpacks/AssetOverrides.json         |   84532 [32m+[m
+ .../Bullet Train Soundpack/Car/Motorbike.ogg       |     Bin [31m0[m -> [32m299896[m bytes
+ .../Soundpacks/Bullet Train Soundpack/README.txt   |      39 [32m+[m
+ .../Bullet Train Soundpack/Subway/ICELoop.ogg      |     Bin [31m0[m -> [32m93158[m bytes
+ .../Bullet Train Soundpack/Subway/keikyu_loop.ogg  |     Bin [31m0[m -> [32m104831[m bytes
+ .../Subway/keikyu_loop.ogg.reapeaks                |     Bin [31m0[m -> [32m11914[m bytes
+ .../Bullet Train Soundpack/Subway/subway_motor.ogg |     Bin [31m0[m -> [32m81528[m bytes
+ .../Train/bullet-rolling.ogg                       |     Bin [31m0[m -> [32m258372[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m55629[m bytes
+ .../Bullet Train Soundpack/manifest.json           |     135 [32m+[m
+ .../Realistic Train Soundpack No.2/README.txt      |      78 [32m+[m
+ .../Subway/subway_carriage_rolling.ogg             |     Bin [31m0[m -> [32m158254[m bytes
+ .../Subway/subway_motor.ogg                        |     Bin [31m0[m -> [32m120650[m bytes
+ .../Train/train-carriage-rolling.ogg               |     Bin [31m0[m -> [32m156867[m bytes
+ .../Train/train-freight-rolling.ogg                |     Bin [31m0[m -> [32m257005[m bytes
+ .../Train/train-passenger-engine.ogg               |     Bin [31m0[m -> [32m152054[m bytes
+ .../Realistic Train Soundpack No.2/Tram/README.txt |      13 [32m+[m
+ .../Tram/tram-engine.ogg                           |     Bin [31m0[m -> [32m81528[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m169823[m bytes
+ .../Realistic Train Soundpack No.2/manifest.json   |     231 [32m+[m
+ Sound Tuner/Soundpacks/Test Soundpack/README.txt   |      78 [32m+[m
+ .../Subway/subway_carriage_rolling.ogg             |     Bin [31m0[m -> [32m158254[m bytes
+ .../Test Soundpack/Subway/subway_motor.ogg         |     Bin [31m0[m -> [32m183005[m bytes
+ .../Soundpacks/Test Soundpack/Tram/README.txt      |      13 [32m+[m
+ .../Test Soundpack/jingles-train-approach.ogg      |     Bin [31m0[m -> [32m169823[m bytes
+ .../Soundpacks/Test Soundpack/manifest.json        |     231 [32m+[m
+ Sound Tuner/Soundpacks/VVVFPatterns.json           |      75 [32m+[m
+ Sound Tuner/TrainSoundRouting.cs                   |      57 [32m+[m
+ Sound Tuner/VehicleClasses.json                    |      77 [32m+[m
+ Sound Tuner/VehicleInventory.cs                    |    2535 [32m+[m
+ Sound Tuner/VehicleSoundSystem.cs                  |     877 [32m+[m
+ Sound Tuner/VvvfAudioSynth.cs                      |     505 [32m+[m
+ Sound Tuner/VvvfPatternCatalog.cs                  |     378 [32m+[m
+ Sound Tuner/cd                                     |       0
+ Sound Tuner/dotnet                                 |       0
+ Sound Tuner/readme.txt                             |     311 [32m+[m
+ ...292b-060b2a544612479bade4401017727723-85504.dll |     Bin [31m0[m -> [32m85504[m bytes
+ ...9d76-e90dd4919f224a59b62a679bef10347c-43008.dll |     Bin [31m0[m -> [32m43008[m bytes
+ ...d70c-0488cca17d5e4e15af4b0a7601175ecb-80384.dll |     Bin [31m0[m -> [32m80384[m bytes
+ ...662d-4d19caa241b2413faeadd119eb05b351-19968.dll |     Bin [31m0[m -> [32m19968[m bytes
+ ...c780-5a55dccf2e714c21b1f73e3295cfdbfa-55296.dll |     Bin [31m0[m -> [32m55296[m bytes
+ ...de9e-880436adcf85448dbc008a7709da9e62-15360.dll |     Bin [31m0[m -> [32m15360[m bytes
+ ...ad8-6b3648edb81a49c98638da0bb6c5b1f3-149504.dll |     Bin [31m0[m -> [32m149504[m bytes
+ ...66d3-fb57c17a724d4c1989f54d01abd0a2a9-32256.dll |     Bin [31m0[m -> [32m32256[m bytes
+ ...32dd-e9aab97e54034304996152a526217c69-67584.dll |     Bin [31m0[m -> [32m67584[m bytes
+ ...777b-931ea529db714cf68109239ba8b840d0-25088.dll |     Bin [31m0[m -> [32m25088[m bytes
+ ...2e60-3d16adc2a68e47a496891cdd15f72d19-30208.dll |     Bin [31m0[m -> [32m30208[m bytes
+ ...e885-d64300e3bc634608b65ded350a7f364a-18944.dll |     Bin [31m0[m -> [32m18944[m bytes
+ .../1/AspectGenerator.dll                          |     Bin [31m0[m -> [32m85504[m bytes
+ .../6c0da755df264f868ca7d4b6ff8d7bff/1/Common.dll  |     Bin [31m0[m -> [32m43008[m bytes
+ .../1/JobEntityGenerator.dll                       |     Bin [31m0[m -> [32m80384[m bytes
+ .../1/SystemGenerator.Common.dll                   |     Bin [31m0[m -> [32m55296[m bytes
+ .../SystemGenerator.EntityQueryBulkOperations.dll  |     Bin [31m0[m -> [32m15360[m bytes
+ .../1/SystemGenerator.LambdaJobs.dll               |     Bin [31m0[m -> [32m149504[m bytes
+ .../1/SystemGenerator.SystemAPI.Query.dll          |     Bin [31m0[m -> [32m67584[m bytes
+ .../1/SystemGenerator.SystemAPI.QueryBuilder.dll   |     Bin [31m0[m -> [32m25088[m bytes
+ .../1/SystemGenerator.SystemAPI.dll                |     Bin [31m0[m -> [32m32256[m bytes
+ .../1/SystemGenerator.dll                          |     Bin [31m0[m -> [32m19968[m bytes
+ .../1/Unity.Entities.Analyzer.CodeFixes.dll        |     Bin [31m0[m -> [32m18944[m bytes
+ .../1/Unity.Entities.Analyzer.dll                  |     Bin [31m0[m -> [32m30208[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ Sound Tuner/verification/Compile.csproj            |      18 [32m+[m
+ Sound Tuner/verification/Directory.Build.props     |       6 [32m+[m
+ Sound Tuner/verification/NuGet.Config              |       1 [32m+[m
+ Sound Tuner/verification/RefreshRegression.cs      |     338 [32m+[m
+ Sound Tuner/verification/RuntimeChecks.cs          |    1422 [32m+[m
+ Sound Tuner/verification/RuntimeRegression.csproj  |       1 [32m+[m
+ Sound Tuner/verification/RuntimeStubs.cs           |     302 [32m+[m
+ Sound Tuner/verification/SoundTunerRegression.cs   |     289 [32m+[m
+ Sound Tuner/verification/SubscriptionRegression.cs |     209 [32m+[m
+ .../backup-vvvf-review-20261215/Sound Tuner.csproj |     150 [32m+[m
+ .../VehicleSoundSystem.cs                          |     524 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     398 [32m+[m
+ .../verification_RuntimeChecks.cs                  |     609 [32m+[m
+ .../Sound Tuner.dll                                |     Bin [31m0[m -> [32m329728[m bytes
+ .../Sound Tuner_linux_x86_64.so                    |     Bin [31m0[m -> [32m2152[m bytes
+ .../Sound Tuner_mac_x86_64.bundle                  |     Bin [31m0[m -> [32m8328[m bytes
+ .../Sound Tuner_win_x86_64.dll                     |     Bin [31m0[m -> [32m2048[m bytes
+ .../SoundTuner.HarmonyBridge.dll                   |     Bin [31m0[m -> [32m4096[m bytes
+ .../hashes.csv                                     |       0
+ .../installed-hashes.csv                           |       9 [32m+[m
+ .../readme.txt                                     |     282 [32m+[m
+ .../bridge243-20261220-144855/Sound Tuner.csproj   |     168 [32m+[m
+ .../SoundTunerRegression.cs                        |     273 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     441 [32m+[m
+ .../backups/build-paths-20261220-141413/.gitignore |       2 [32m+[m
+ .../build-paths-20261220-141413/Sound Tuner.csproj |     150 [32m+[m
+ .../Sound Tuner.csproj                             |     183 [32m+[m
+ .../Soundpacks/VVVFPatterns.json                   |      63 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     286 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     865 [32m+[m
+ .../Sound Tuner.csproj                             |     183 [32m+[m
+ .../Soundpacks/VVVFPatterns.json                   |      63 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     286 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     865 [32m+[m
+ .../Sound Tuner.csproj                             |     177 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     457 [32m+[m
+ .../bundled-runtime-fix-20261220-151843/readme.txt |     282 [32m+[m
+ .../category-vvvf-20261222-164212/Setting.cs       |    1667 [32m+[m
+ .../SettingLocaleSource.cs                         |     267 [32m+[m
+ .../VehicleInventory.cs                            |    2178 [32m+[m
+ .../VvvfAudioSynth.cs                              |     333 [32m+[m
+ .../SoundTunerSystem.cs                            |     954 [32m+[m
+ .../VehicleInventory.cs                            |    2195 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     865 [32m+[m
+ .../category-vvvf-tests-20261222-164351/Setting.cs |    1742 [32m+[m
+ .../SettingLocaleSource.cs                         |     271 [32m+[m
+ .../VehicleInventory.cs                            |    2183 [32m+[m
+ .../VvvfAudioSynth.cs                              |     334 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     829 [32m+[m
+ .../diagnostic-gates-20261220-173917/Setting.cs    |    1663 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     711 [32m+[m
+ .../SoundTunerSystem.cs                            |     954 [32m+[m
+ .../SoundpackCatalog.cs                            |    1668 [32m+[m
+ .../diagnostic-gates-20261220-173938/Setting.cs    |    1663 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     711 [32m+[m
+ .../SoundTunerSystem.cs                            |     954 [32m+[m
+ .../SoundpackCatalog.cs                            |    1668 [32m+[m
+ .../diagnostic-gates-20261220-174000/Setting.cs    |    1663 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     711 [32m+[m
+ .../SoundTunerSystem.cs                            |     954 [32m+[m
+ .../SoundpackCatalog.cs                            |    1668 [32m+[m
+ .../diagnostics-car-review-20261220-133821/Mod.cs  |     317 [32m+[m
+ .../RefreshRegression.cs                           |     295 [32m+[m
+ .../RuntimeChecks.cs                               |     691 [32m+[m
+ .../Setting.cs                                     |    1560 [32m+[m
+ .../SettingLocaleSource.cs                         |     256 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     688 [32m+[m
+ .../SoundTunerSystem.cs                            |     954 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     441 [32m+[m
+ .../SoundpackCatalog.cs                            |    1664 [32m+[m
+ .../SoundpackMappingStore.cs                       |     507 [32m+[m
+ .../VehicleInventory.cs                            |    2165 [32m+[m
+ .../VehicleSoundSystem.cs                          |     528 [32m+[m
+ .../VvvfAudioSynth.cs                              |     529 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     473 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     663 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     273 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1249 [32m+[m
+ .../dmuroute-20261225-203106-4801/Setting.cs       |    1727 [32m+[m
+ .../SettingLocaleSource.cs                         |     258 [32m+[m
+ .../VehicleInventory.cs                            |    2509 [32m+[m
+ .../VehicleSoundSystem.cs                          |     876 [32m+[m
+ .../VvvfAudioSynth.cs                              |     505 [32m+[m
+ .../dmuroute-20261225-203235-8754/readme.txt       |     281 [32m+[m
+ .../verification/RefreshRegression.cs              |     321 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1311 [32m+[m
+ .../verification/RefreshRegression.cs              |     334 [32m+[m
+ .../VehicleInventory.cs                            |    2383 [32m+[m
+ .../VehicleSoundSystem.cs                          |    1022 [32m+[m
+ .../backups/flight-20261220-135058/Setting.cs      |    1560 [32m+[m
+ .../flight-20261220-135058/SettingLocaleSource.cs  |     256 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     688 [32m+[m
+ .../flight-20261220-135058/SoundpackCatalog.cs     |    1664 [32m+[m
+ .../flight-20261220-135058/VehicleInventory.cs     |    2165 [32m+[m
+ .../flight-20261220-135058/VehicleSoundSystem.cs   |     528 [32m+[m
+ .../backups/flight-20261220-135058/readme.txt      |     238 [32m+[m
+ .../verification_RefreshRegression.cs              |     297 [32m+[m
+ .../verification_RuntimeChecks.cs                  |     702 [32m+[m
+ .../verification_SoundTunerRegression.cs           |     273 [32m+[m
+ .../verification_SubscriptionRegression.cs         |     176 [32m+[m
+ .../harmony-20261220-142609/Sound Tuner.csproj     |     168 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     441 [32m+[m
+ .../hyundai-rotem-20261220-170646/RuntimeChecks.cs |     761 [32m+[m
+ .../VVVFPatterns.json                              |      18 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     486 [32m+[m
+ .../backups/log-performance-20261220-154909/Mod.cs |     322 [32m+[m
+ .../log-performance-20261220-154909/Setting.cs     |    1664 [32m+[m
+ .../SoundTunerSystem.cs                            |     954 [32m+[m
+ .../SoundpackCatalog.cs                            |    1666 [32m+[m
+ .../SoundpackMappingStore.cs                       |     507 [32m+[m
+ .../VehicleInventory.cs                            |    2170 [32m+[m
+ .../RuntimeRegression.csproj                       |       1 [32m+[m
+ .../VehicleInventory.cs                            |    2200 [32m+[m
+ .../VehicleSoundSystem.cs                          |     551 [32m+[m
+ .../SoundTunerSystem.cs                            |    1162 [32m+[m
+ .../VehicleSoundSystem.cs                          |     598 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     726 [32m+[m
+ .../SoundTunerSystem.cs                            |    1298 [32m+[m
+ .../VehicleInventory.cs                            |    2203 [32m+[m
+ .../VehicleSoundSystem.cs                          |     603 [32m+[m
+ .../native-motor-20261223-145921/VvvfAudioSynth.cs |     330 [32m+[m
+ .../verification/RuntimeRegression.csproj          |       1 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     289 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1090 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     294 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     763 [32m+[m
+ .../VehicleInventory.cs                            |    2525 [32m+[m
+ .../VvvfAudioSynth.cs                              |     517 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     769 [32m+[m
+ .../VehicleSoundSystem.cs                          |     882 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     509 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1151 [32m+[m
+ .../verification/RefreshRegression.cs              |     312 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     769 [32m+[m
+ .../SoundTunerSystem.cs                            |    1275 [32m+[m
+ .../VehicleSoundSystem.cs                          |     839 [32m+[m
+ .../VvvfAudioSynth.cs                              |     504 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1151 [32m+[m
+ .../VehicleSoundSystem.cs                          |     854 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1218 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     294 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1227 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     294 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1249 [32m+[m
+ .../ogg-pitch-20261220-164217/RuntimeChecks.cs     |     756 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     689 [32m+[m
+ .../ogg-pitch-20261220-164217/SoundTunerSystem.cs  |     954 [32m+[m
+ .../ogg-pitch-20261220-164217/VvvfAudioSynth.cs    |     598 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     476 [32m+[m
+ .../SettingLocaleSource.cs                         |     258 [32m+[m
+ .../SoundpackCatalog.cs                            |    1661 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     345 [32m+[m
+ .../pack-vvvf-20261226-142357-1202/readme.txt      |     267 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1337 [32m+[m
+ .../Sound Tuner.dll                                |     Bin [31m0[m -> [32m337408[m bytes
+ .../Sound Tuner_linux_x86_64.so                    |     Bin [31m0[m -> [32m2152[m bytes
+ .../Sound Tuner_mac_x86_64.bundle                  |     Bin [31m0[m -> [32m8328[m bytes
+ .../Sound Tuner_win_x86_64.dll                     |     Bin [31m0[m -> [32m2048[m bytes
+ .../VVVFPatterns.json                              |      75 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     320 [32m+[m
+ .../backups/pitch-only-20261222-205346/Setting.cs  |    1749 [32m+[m
+ .../SettingLocaleSource.cs                         |     271 [32m+[m
+ .../pitch-only-20261222-205346/VehicleInventory.cs |    2200 [32m+[m
+ .../pitch-only-20261222-205346/VvvfAudioSynth.cs   |     335 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     513 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     868 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     286 [32m+[m
+ .../verification/RefreshRegression.cs              |     297 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     858 [32m+[m
+ .../VvvfAudioSynth.cs                              |     331 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     868 [32m+[m
+ .../Sound Tuner.csproj                             |     171 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     447 [32m+[m
+ .../rail-buffer-20261223-105302/RuntimeChecks.cs   |     991 [32m+[m
+ .../SoundTunerSystem.cs                            |    1294 [32m+[m
+ .../rail-tests-20261223-105054/RuntimeChecks.cs    |     966 [32m+[m
+ .../rail-tests-20261223-105054/RuntimeStubs.cs     |     280 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     724 [32m+[m
+ .../rail-trace-20261223-104858/SoundTunerSystem.cs |    1169 [32m+[m
+ .../VehicleSoundSystem.cs                          |     600 [32m+[m
+ .../SoundTunerSystem.cs                            |    1281 [32m+[m
+ .../VehicleSoundSystem.cs                          |     602 [32m+[m
+ .../Setting.cs                                     |    1667 [32m+[m
+ .../SettingLocaleSource.cs                         |     267 [32m+[m
+ .../Soundpacks/VVVFPatterns.json                   |      39 [32m+[m
+ .../VehicleInventory.cs                            |    2178 [32m+[m
+ .../VvvfAudioSynth.cs                              |     224 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     626 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     846 [32m+[m
+ .../RuntimeChecks.cs                               |     803 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     693 [32m+[m
+ .../VVVFPatterns.json                              |      39 [32m+[m
+ .../VvvfAudioSynth.cs                              |     188 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     585 [32m+[m
+ .../siemens-pitch-20261220-171919/RuntimeChecks.cs |     779 [32m+[m
+ .../VVVFPatterns.json                              |      28 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     576 [32m+[m
+ .../slider-diagnostics-20261220-173730/Mod.cs      |     322 [32m+[m
+ .../slider-diagnostics-20261220-173730/Setting.cs  |    1663 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     702 [32m+[m
+ .../VvvfAudioSynth.cs                              |     222 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     620 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     829 [32m+[m
+ .../subway-rolling-20261224-181934/Setting.cs      |    1687 [32m+[m
+ .../SettingLocaleSource.cs                         |     255 [32m+[m
+ .../SoundpackCatalog.cs                            |    1668 [32m+[m
+ .../Realistic Train Soundpack No.2/manifest.json   |     231 [32m+[m
+ .../Soundpacks/Test Soundpack/manifest.json        |     231 [32m+[m
+ .../VehicleInventory.cs                            |    2203 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     992 [32m+[m
+ .../VehicleInventory.cs                            |    2325 [32m+[m
+ .../VehicleSoundSystem.cs                          |    1028 [32m+[m
+ .../traction-fix-20261225-115806-4475/Setting.cs   |    1707 [32m+[m
+ .../SettingLocaleSource.cs                         |     256 [32m+[m
+ .../SoundTunerSystem.cs                            |    1274 [32m+[m
+ .../VehicleInventory.cs                            |    2348 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1070 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     285 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1070 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1072 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1073 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1073 [32m+[m
+ .../Sound Tuner.csproj                             |     169 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     689 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     473 [32m+[m
+ .../Sound Tuner.csproj                             |     183 [32m+[m
+ .../VVVFPatterns.json                              |      75 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     333 [32m+[m
+ .../backups/vvvf-beta-repair-20261216/Mod.cs       |     313 [32m+[m
+ .../backups/vvvf-beta-repair-20261216/Setting.cs   |    1532 [32m+[m
+ .../SettingLocaleSource.cs                         |     254 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     665 [32m+[m
+ .../vvvf-beta-repair-20261216/VehicleInventory.cs  |    2154 [32m+[m
+ .../vvvf-beta-repair-20261216/VvvfAudioSynth.cs    |     352 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     622 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     270 [32m+[m
+ .../verification/SoundTunerRegression.cs           |     265 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     333 [32m+[m
+ .../Build/VvvfExport.cs                            |     100 [32m+[m
+ .../Sound Tuner.csproj                             |     183 [32m+[m
+ .../Build/VvvfExport.csproj                        |      23 [32m+[m
+ .../Sound Tuner.csproj                             |     197 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     345 [32m+[m
+ .../vvvf-build-20261225-213216-6520/readme.txt     |     261 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1335 [32m+[m
+ .../Build/VvvfExport.csproj                        |      25 [32m+[m
+ .../Sound Tuner.csproj                             |     197 [32m+[m
+ .../backups/vvvf-followup-20261219-105122/Mod.cs   |     315 [32m+[m
+ .../vvvf-followup-20261219-105122/RuntimeChecks.cs |     634 [32m+[m
+ .../vvvf-followup-20261219-105122/RuntimeStubs.cs  |     273 [32m+[m
+ .../SoundTunerSystem.cs                            |     952 [32m+[m
+ .../VvvfAudioSynth.cs                              |     500 [32m+[m
+ .../vvvf-motion-20261220-161538/RuntimeChecks.cs   |     733 [32m+[m
+ .../VehicleInventory.cs                            |    2175 [32m+[m
+ .../VehicleSoundSystem.cs                          |     535 [32m+[m
+ .../vvvf-motion-20261220-161538/VvvfAudioSynth.cs  |     529 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     473 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     732 [32m+[m
+ .../VehicleInventory.cs                            |    2206 [32m+[m
+ .../VvvfAudioSynth.cs                              |     331 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     740 [32m+[m
+ .../VehicleSoundSystem.cs                          |     618 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     464 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     740 [32m+[m
+ .../SoundTunerSystem.cs                            |    1213 [32m+[m
+ .../VehicleSoundSystem.cs                          |     614 [32m+[m
+ .../VvvfAudioSynth.cs                              |     338 [32m+[m
+ .../SoundTunerSystem.cs                            |    1218 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     354 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     280 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     495 [32m+[m
+ .../VvvfAudioSynth.cs                              |     341 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     996 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     281 [32m+[m
+ .../verification/SoundTunerRegression.cs           |     289 [32m+[m
+ .../verification/RuntimeChecks.cs                  |     993 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     284 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1003 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     740 [32m+[m
+ .../VvvfAudioSynth.cs                              |     341 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1002 [32m+[m
+ .../VehicleSoundSystem.cs                          |     614 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     742 [32m+[m
+ .../SoundTunerSystem.cs                            |    1218 [32m+[m
+ .../VehicleSoundSystem.cs                          |     620 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     762 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     495 [32m+[m
+ .../VvvfAudioSynth.cs                              |     347 [32m+[m
+ .../VvvfPatternCatalog.cs                          |     330 [32m+[m
+ .../SoundpackCatalog.cs                            |    1669 [32m+[m
+ .../VehicleInventory.cs                            |    2205 [32m+[m
+ .../VehicleSoundSystem.cs                          |     622 [32m+[m
+ .../vvvf-repair-20261225-102602-6409/Setting.cs    |    1695 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     762 [32m+[m
+ .../VehicleInventory.cs                            |    2205 [32m+[m
+ .../VvvfAudioSynth.cs                              |     352 [32m+[m
+ .../vvvf-repair-20261225-102912-1034/Setting.cs    |    1706 [32m+[m
+ .../SoundpackMappingStore.cs                       |     512 [32m+[m
+ .../SettingLocaleSource.cs                         |     256 [32m+[m
+ .../Sound Tuner.csproj                             |     185 [32m+[m
+ .../SoundTunerSystem.cs                            |    1252 [32m+[m
+ .../vvvf-repair-20261225-103107-0230/Setting.cs    |    1706 [32m+[m
+ .../SoundpackMappingStore.cs                       |     531 [32m+[m
+ .../verification/RuntimeStubs.cs                   |     284 [32m+[m
+ .../verification/SubscriptionRegression.cs         |     176 [32m+[m
+ .../verification/SoundTunerRegression.cs           |     289 [32m+[m
+ .../verification/SoundTunerRegression.cs           |     289 [32m+[m
+ .../SoundpackMappingStore.cs                       |     531 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1011 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1011 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1015 [32m+[m
+ .../SoundTunerSystem.cs                            |    1252 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1015 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1018 [32m+[m
+ .../vvvf-repair-20261225-104032-6135/Setting.cs    |    1706 [32m+[m
+ .../Sound Tuner.csproj                             |     183 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     767 [32m+[m
+ .../vvvf-repair-20261225-104059-6969/Setting.cs    |    1706 [32m+[m
+ .../verification/RefreshRegression.cs              |     298 [32m+[m
+ .../vvvf-repair-20261225-104901-8985/Mod.cs        |     323 [32m+[m
+ .../SoundTunerSystem.cs                            |    1259 [32m+[m
+ .../VehicleInventory.cs                            |    2204 [32m+[m
+ .../VvvfAudioSynth.cs                              |     352 [32m+[m
+ .../vvvf-repair-20261225-104935-9999/Mod.cs        |     323 [32m+[m
+ .../vvvf-repair-20261225-104935-9999/Setting.cs    |    1706 [32m+[m
+ .../VehicleInventory.cs                            |    2204 [32m+[m
+ .../VvvfAudioSynth.cs                              |     335 [32m+[m
+ .../vvvf-repair-20261225-105004-7854/Setting.cs    |    1706 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     767 [32m+[m
+ .../VehicleSoundSystem.cs                          |     622 [32m+[m
+ .../SoundTunerSystem.cs                            |    1260 [32m+[m
+ .../VehicleInventory.cs                            |    2204 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1038 [32m+[m
+ .../SoundTunerSystem.cs                            |    1274 [32m+[m
+ .../VehicleInventory.cs                            |    2201 [32m+[m
+ .../vvvf-repair-20261225-105330-8502/Mod.cs        |     322 [32m+[m
+ .../VehicleInventory.cs                            |    2284 [32m+[m
+ .../VehicleInventory.cs                            |    2297 [32m+[m
+ .../verification/SubscriptionRegression.cs         |     176 [32m+[m
+ .../VehicleInventory.cs                            |    2310 [32m+[m
+ .../verification/SubscriptionRegression.cs         |     185 [32m+[m
+ .../VehicleSoundSystem.cs                          |     621 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1037 [32m+[m
+ .../verification/SubscriptionRegression.cs         |     188 [32m+[m
+ .../verification/SubscriptionRegression.cs         |     188 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1052 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1052 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1053 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1053 [32m+[m
+ .../VehicleInventory.cs                            |    2324 [32m+[m
+ .../verification/SubscriptionRegression.cs         |     188 [32m+[m
+ .../verification/SubscriptionRegression.cs         |     203 [32m+[m
+ .../SoundTunerSystem.cs                            |    1274 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     496 [32m+[m
+ .../SoundpackCatalog.cs                            |    1661 [32m+[m
+ .../SoundpackMappingStore.cs                       |     535 [32m+[m
+ .../VehicleInventory.cs                            |    2325 [32m+[m
+ .../VehicleSoundSystem.cs                          |     621 [32m+[m
+ .../vvvf-repair-20261225-110652-7593/Setting.cs    |    1707 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     763 [32m+[m
+ .../SoundTunerSystem.cs                            |    1274 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1055 [32m+[m
+ .../verification/RuntimeChecks.cs                  |    1064 [32m+[m
+ .../verification/RefreshRegression.cs              |     311 [32m+[m
+ .../RuntimeChecks.cs                               |     656 [32m+[m
+ .../RuntimeStubs.cs                                |     273 [32m+[m
+ .../VvvfAudioSynth.cs                              |     519 [32m+[m
+ Sound Tuner/verification/optimization-report.txt   |      97 [32m+[m
+ .../RuntimeRegression.DiagnosticsCar.csproj        |      18 [32m+[m
+ .../compiled/0Harmony.dll                          |     Bin [31m0[m -> [32m931840[m bytes
+ .../compiled/Newtonsoft.Json.dll                   |     Bin [31m0[m -> [32m691712[m bytes
+ .../compiled/RuntimeRegression.DiagnosticsCar.exe  |     Bin [31m0[m -> [32m368128[m bytes
+ .../RuntimeRegression.DiagnosticsCar.exe.config    |       6 [32m+[m
+ .../reports/dmuroute-vvvf/Linux/Sound Tuner.dll    |     Bin [31m0[m -> [32m339456[m bytes
+ .../Linux/Sound Tuner_linux_x86_64.so              |     Bin [31m0[m -> [32m2152[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/dmuroute-vvvf/Windows/Sound Tuner.dll  |     Bin [31m0[m -> [32m339456[m bytes
+ .../Windows/Sound Tuner_win_x86_64.dll             |     Bin [31m0[m -> [32m2048[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/dmuroute-vvvf/macOS/Sound Tuner.dll    |     Bin [31m0[m -> [32m339456[m bytes
+ .../macOS/Sound Tuner_mac_x86_64.bundle            |     Bin [31m0[m -> [32m8328[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/effects-audit/EffectsAudit.cs          |      93 [32m+[m
+ .../reports/effects-audit/audit.targets            |       1 [32m+[m
+ .../flight-20261220-134840/FlightCompile.csproj    |       1 [32m+[m
+ .../flight-20261220-134840/FlightRegression.csproj |      18 [32m+[m
+ .../flight-20261220-134840/Inspector.csproj        |       1 [32m+[m
+ .../reports/flight-20261220-134840/Program.cs      |      12 [32m+[m
+ .../game-compile/FlightCompile.dll                 |     Bin [31m0[m -> [32m329216[m bytes
+ .../mock-compile/0Harmony.dll                      |     Bin [31m0[m -> [32m931840[m bytes
+ .../mock-compile/FlightRegression.exe              |     Bin [31m0[m -> [32m371712[m bytes
+ .../mock-compile/FlightRegression.exe.config       |       6 [32m+[m
+ .../mock-compile/Newtonsoft.Json.dll               |     Bin [31m0[m -> [32m691712[m bytes
+ .../HarmonyRegression.csproj                       |      18 [32m+[m
+ .../compiled/0Harmony.dll                          |     Bin [31m0[m -> [32m2485248[m bytes
+ .../compiled/HarmonyRegression.exe                 |     Bin [31m0[m -> [32m371712[m bytes
+ .../compiled/HarmonyRegression.exe.config          |       6 [32m+[m
+ .../compiled/Newtonsoft.Json.dll                   |     Bin [31m0[m -> [32m691712[m bytes
+ .../packages/lib.harmony/2.4.3/.nupkg.metadata     |       5 [32m+[m
+ .../packages/lib.harmony/2.4.3/.signature.p7s      |     Bin [31m0[m -> [32m12983[m bytes
+ .../packages/lib.harmony/2.4.3/HarmonyLogo.png     |     Bin [31m0[m -> [32m21437[m bytes
+ .../packages/lib.harmony/2.4.3/LICENSE             |      21 [32m+[m
+ .../packages/lib.harmony/2.4.3/README.md           |      84 [32m+[m
+ .../lib.harmony/2.4.3/lib.harmony.2.4.3.nupkg      |     Bin [31m0[m -> [32m14454843[m bytes
+ .../2.4.3/lib.harmony.2.4.3.nupkg.sha512           |       1 [32m+[m
+ .../packages/lib.harmony/2.4.3/lib.harmony.nuspec  |      37 [32m+[m
+ .../lib.harmony/2.4.3/lib/net10.0/0Harmony.dll     |     Bin [31m0[m -> [32m2356224[m bytes
+ .../lib.harmony/2.4.3/lib/net10.0/0Harmony.xml     |    4184 [32m+[m
+ .../lib.harmony/2.4.3/lib/net35/0Harmony.dll       |     Bin [31m0[m -> [32m2575872[m bytes
+ .../lib.harmony/2.4.3/lib/net35/0Harmony.xml       |    4182 [32m+[m
+ .../lib.harmony/2.4.3/lib/net452/0Harmony.dll      |     Bin [31m0[m -> [32m2549248[m bytes
+ .../lib.harmony/2.4.3/lib/net452/0Harmony.xml      |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/net472/0Harmony.dll      |     Bin [31m0[m -> [32m2485248[m bytes
+ .../lib.harmony/2.4.3/lib/net472/0Harmony.xml      |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/net48/0Harmony.dll       |     Bin [31m0[m -> [32m2485248[m bytes
+ .../lib.harmony/2.4.3/lib/net48/0Harmony.xml       |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/net5.0/0Harmony.dll      |     Bin [31m0[m -> [32m2388480[m bytes
+ .../lib.harmony/2.4.3/lib/net5.0/0Harmony.xml      |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/net6.0/0Harmony.dll      |     Bin [31m0[m -> [32m2378752[m bytes
+ .../lib.harmony/2.4.3/lib/net6.0/0Harmony.xml      |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/net7.0/0Harmony.dll      |     Bin [31m0[m -> [32m3006464[m bytes
+ .../lib.harmony/2.4.3/lib/net7.0/0Harmony.xml      |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/net8.0/0Harmony.dll      |     Bin [31m0[m -> [32m2353152[m bytes
+ .../lib.harmony/2.4.3/lib/net8.0/0Harmony.xml      |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/net9.0/0Harmony.dll      |     Bin [31m0[m -> [32m2356224[m bytes
+ .../lib.harmony/2.4.3/lib/net9.0/0Harmony.xml      |    4184 [32m+[m
+ .../2.4.3/lib/netcoreapp3.0/0Harmony.dll           |     Bin [31m0[m -> [32m2393088[m bytes
+ .../2.4.3/lib/netcoreapp3.0/0Harmony.xml           |    4190 [32m+[m
+ .../2.4.3/lib/netcoreapp3.1/0Harmony.dll           |     Bin [31m0[m -> [32m2393088[m bytes
+ .../2.4.3/lib/netcoreapp3.1/0Harmony.xml           |    4190 [32m+[m
+ .../lib.harmony/2.4.3/lib/netstandard2.0/_._       |       0
+ .../packaging-check/PackagingCheck.proj            |       1 [32m+[m
+ ...NETFramework,Version=v4.8.AssemblyAttributes.cs |       4 [32m+[m
+ .../Release/net48/Sound Tuner.AssemblyInfo.cs      |      22 [32m+[m
+ .../net48/Sound Tuner.AssemblyInfoInputs.cache     |       1 [32m+[m
+ ...Tuner.GeneratedMSBuildEditorConfig.editorconfig |       8 [32m+[m
+ .../Release/net48/Sound Tuner.assets.cache         |     Bin [31m0[m -> [32m529[m bytes
+ .../Sound Tuner.csproj.AssemblyReference.cache     |     Bin [31m0[m -> [32m22276[m bytes
+ .../project-obj/Release/net48/Sound Tuner.dll      |     Bin [31m0[m -> [32m327168[m bytes
+ .../Sound Tuner.csproj.nuget.dgspec.json           |      67 [32m+[m
+ .../project-obj/Sound Tuner.csproj.nuget.g.props   |      19 [32m+[m
+ .../project-obj/Sound Tuner.csproj.nuget.g.targets |       2 [32m+[m
+ .../project-obj/project.assets.json                |     141 [32m+[m
+ .../project-obj/project.nuget.cache                |      10 [32m+[m
+ .../regression/HarmonyRegression.csproj            |      18 [32m+[m
+ .../regression/PerformanceChecks.cs                |      31 [32m+[m
+ .../regression/PerformanceChecks.csproj            |      24 [32m+[m
+ .../regression/Soundpacks/VVVFPatterns.json        |      93 [32m+[m
+ .../reports/native-vvvf/Linux/Sound Tuner.dll      |     Bin [31m0[m -> [32m338944[m bytes
+ .../native-vvvf/Linux/Sound Tuner_linux_x86_64.so  |     Bin [31m0[m -> [32m2152[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/native-vvvf/VerifyPlatform.targets     |       8 [32m+[m
+ .../reports/native-vvvf/Windows/Sound Tuner.dll    |     Bin [31m0[m -> [32m338944[m bytes
+ .../native-vvvf/Windows/Sound Tuner_win_x86_64.dll |     Bin [31m0[m -> [32m2048[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/native-vvvf/macOS/Sound Tuner.dll      |     Bin [31m0[m -> [32m338944[m bytes
+ .../macOS/Sound Tuner_mac_x86_64.bundle            |     Bin [31m0[m -> [32m8328[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/pack-vvvf/Linux/Sound Tuner.dll        |     Bin [31m0[m -> [32m338944[m bytes
+ .../pack-vvvf/Linux/Sound Tuner_linux_x86_64.so    |     Bin [31m0[m -> [32m2152[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/pack-vvvf/Metro Motors.zip             |     Bin [31m0[m -> [32m501[m bytes
+ .../reports/pack-vvvf/Windows/Sound Tuner.dll      |     Bin [31m0[m -> [32m338944[m bytes
+ .../pack-vvvf/Windows/Sound Tuner_win_x86_64.dll   |     Bin [31m0[m -> [32m2048[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../example/Metro Motors/VVVFPattern.json          |      14 [32m+[m
+ .../pack-vvvf/example/Metro Motors/manifest.json   |       1 [32m+[m
+ .../reports/pack-vvvf/macOS/Sound Tuner.dll        |     Bin [31m0[m -> [32m338944[m bytes
+ .../pack-vvvf/macOS/Sound Tuner_mac_x86_64.bundle  |     Bin [31m0[m -> [32m8328[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../postprocess-20261220-143237/Sound Tuner.dll    |     Bin [31m0[m -> [32m327168[m bytes
+ .../Sound Tuner.csproj.nuget.dgspec.json           |      68 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.props               |      19 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.targets             |       2 [32m+[m
+ .../bridge-check-obj/project.assets.json           |     142 [32m+[m
+ .../bridge-check-obj/project.nuget.cache           |      10 [32m+[m
+ .../Properties/PublishConfiguration.xml            |     128 [32m+[m
+ .../bridge-deploy/Properties/Screenshot1.png       |     Bin [31m0[m -> [32m378391[m bytes
+ .../bridge-deploy/Properties/Screenshot2.png       |     Bin [31m0[m -> [32m431207[m bytes
+ .../bridge-deploy/Properties/Screenshot3.png       |     Bin [31m0[m -> [32m441274[m bytes
+ .../bridge-deploy/Properties/Screenshot4.png       |     Bin [31m0[m -> [32m401577[m bytes
+ .../bridge-deploy/Properties/Screenshot5.png       |     Bin [31m0[m -> [32m423563[m bytes
+ .../bridge-deploy/Properties/Screenshot6.png       |     Bin [31m0[m -> [32m364872[m bytes
+ .../bridge-deploy/Properties/Screenshot7.png       |     Bin [31m0[m -> [32m566296[m bytes
+ .../bridge-deploy/Properties/Screenshot8.png       |     Bin [31m0[m -> [32m477491[m bytes
+ .../bridge-deploy/Properties/Thumbnail.png         |     Bin [31m0[m -> [32m2044698[m bytes
+ .../bridge-deploy/Sound Tuner.dll                  |     Bin [31m0[m -> [32m329728[m bytes
+ .../bridge-deploy/Sound Tuner_linux_x86_64.so      |     Bin [31m0[m -> [32m2152[m bytes
+ .../bridge-deploy/Sound Tuner_mac_x86_64.bundle    |     Bin [31m0[m -> [32m8328[m bytes
+ .../bridge-deploy/Sound Tuner_win_x86_64.dll       |     Bin [31m0[m -> [32m2048[m bytes
+ .../bridge-deploy/SoundTuner.HarmonyBridge.dll     |     Bin [31m0[m -> [32m4096[m bytes
+ .../bridge-deploy/Soundpacks/AssetOverrides.json   |   84532 [32m+[m
+ .../Bullet Train Soundpack/Car/Motorbike.ogg       |     Bin [31m0[m -> [32m299896[m bytes
+ .../Soundpacks/Bullet Train Soundpack/README.txt   |      39 [32m+[m
+ .../Bullet Train Soundpack/Subway/ICELoop.ogg      |     Bin [31m0[m -> [32m93158[m bytes
+ .../Bullet Train Soundpack/Subway/keikyu_loop.ogg  |     Bin [31m0[m -> [32m104831[m bytes
+ .../Subway/keikyu_loop.ogg.reapeaks                |     Bin [31m0[m -> [32m11914[m bytes
+ .../Bullet Train Soundpack/Subway/subway_motor.ogg |     Bin [31m0[m -> [32m81528[m bytes
+ .../Train/bullet-rolling.ogg                       |     Bin [31m0[m -> [32m258372[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m55629[m bytes
+ .../Bullet Train Soundpack/manifest.json           |     135 [32m+[m
+ .../Realistic Train Soundpack No.2/README.txt      |      78 [32m+[m
+ .../Subway/subway_carriage_rolling.ogg             |     Bin [31m0[m -> [32m158254[m bytes
+ .../Subway/subway_motor.ogg                        |     Bin [31m0[m -> [32m110033[m bytes
+ .../Train/train-carriage-rolling.ogg               |     Bin [31m0[m -> [32m156867[m bytes
+ .../Train/train-freight-rolling.ogg                |     Bin [31m0[m -> [32m257005[m bytes
+ .../Train/train-passenger-engine.ogg               |     Bin [31m0[m -> [32m152054[m bytes
+ .../Realistic Train Soundpack No.2/Tram/README.txt |      13 [32m+[m
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m169823[m bytes
+ .../Realistic Train Soundpack No.2/manifest.json   |     231 [32m+[m
+ .../bridge-deploy/VVVFPatterns.json                |      18 [32m+[m
+ .../bridge-deploy/readme.txt                       |     276 [32m+[m
+ ...NETFramework,Version=v4.8.AssemblyAttributes.cs |       4 [32m+[m
+ .../Release/net48/Sound Tuner.AssemblyInfo.cs      |      22 [32m+[m
+ .../net48/Sound Tuner.AssemblyInfoInputs.cache     |       1 [32m+[m
+ ...Tuner.GeneratedMSBuildEditorConfig.editorconfig |       8 [32m+[m
+ .../Release/net48/Sound Tuner.assets.cache         |     Bin [31m0[m -> [32m529[m bytes
+ .../Sound Tuner.csproj.AssemblyReference.cache     |     Bin [31m0[m -> [32m21717[m bytes
+ .../bridge-main-obj/Release/net48/Sound Tuner.dll  |     Bin [31m0[m -> [32m327168[m bytes
+ .../Sound Tuner.csproj.nuget.dgspec.json           |      68 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.props               |      19 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.targets             |       2 [32m+[m
+ .../bridge-main-obj/project.assets.json            |     142 [32m+[m
+ .../bridge-main-obj/project.nuget.cache            |      10 [32m+[m
+ .../bridge-package-check/Check.proj                |       1 [32m+[m
+ ...NETFramework,Version=v4.8.AssemblyAttributes.cs |       4 [32m+[m
+ .../Release/net48/Sound Tuner.AssemblyInfo.cs      |      22 [32m+[m
+ .../net48/Sound Tuner.AssemblyInfoInputs.cache     |       1 [32m+[m
+ ...Tuner.GeneratedMSBuildEditorConfig.editorconfig |       8 [32m+[m
+ .../Release/net48/Sound Tuner.assets.cache         |     Bin [31m0[m -> [32m529[m bytes
+ .../Sound Tuner.csproj.AssemblyReference.cache     |     Bin [31m0[m -> [32m80752[m bytes
+ .../Sound Tuner.csproj.CoreCompileInputs.cache     |       1 [32m+[m
+ .../net48/Sound Tuner.csproj.FileListAbsolute.txt  |      20 [32m+[m
+ .../Release/net48/Sound Tuner.dll                  |     Bin [31m0[m -> [32m329216[m bytes
+ .../Sound Tuner.csproj.nuget.dgspec.json           |      68 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.props               |      19 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.targets             |       2 [32m+[m
+ .../bridge-release-obj/project.assets.json         |     142 [32m+[m
+ .../bridge-release-obj/project.nuget.cache         |      10 [32m+[m
+ .../Properties/PublishConfiguration.xml            |     128 [32m+[m
+ .../bridge-release/Properties/Screenshot1.png      |     Bin [31m0[m -> [32m378391[m bytes
+ .../bridge-release/Properties/Screenshot2.png      |     Bin [31m0[m -> [32m431207[m bytes
+ .../bridge-release/Properties/Screenshot3.png      |     Bin [31m0[m -> [32m441274[m bytes
+ .../bridge-release/Properties/Screenshot4.png      |     Bin [31m0[m -> [32m401577[m bytes
+ .../bridge-release/Properties/Screenshot5.png      |     Bin [31m0[m -> [32m423563[m bytes
+ .../bridge-release/Properties/Screenshot6.png      |     Bin [31m0[m -> [32m364872[m bytes
+ .../bridge-release/Properties/Screenshot7.png      |     Bin [31m0[m -> [32m566296[m bytes
+ .../bridge-release/Properties/Screenshot8.png      |     Bin [31m0[m -> [32m477491[m bytes
+ .../bridge-release/Properties/Thumbnail.png        |     Bin [31m0[m -> [32m2044698[m bytes
+ .../bridge-release/Sound Tuner.dll                 |     Bin [31m0[m -> [32m329728[m bytes
+ .../bridge-release/Sound Tuner_linux_x86_64.so     |     Bin [31m0[m -> [32m2152[m bytes
+ .../bridge-release/Sound Tuner_mac_x86_64.bundle   |     Bin [31m0[m -> [32m8328[m bytes
+ .../bridge-release/Sound Tuner_win_x86_64.dll      |     Bin [31m0[m -> [32m2048[m bytes
+ .../bridge-release/SoundTuner.HarmonyBridge.dll    |     Bin [31m0[m -> [32m4096[m bytes
+ .../bridge-release/readme.txt                      |     282 [32m+[m
+ ...NETFramework,Version=v4.8.AssemblyAttributes.cs |       4 [32m+[m
+ .../Release/net48/Sound Tuner.AssemblyInfo.cs      |      22 [32m+[m
+ .../net48/Sound Tuner.AssemblyInfoInputs.cache     |       1 [32m+[m
+ ...Tuner.GeneratedMSBuildEditorConfig.editorconfig |       8 [32m+[m
+ .../Release/net48/Sound Tuner.assets.cache         |     Bin [31m0[m -> [32m467[m bytes
+ .../Sound Tuner.csproj.AssemblyReference.cache     |     Bin [31m0[m -> [32m81252[m bytes
+ .../Sound Tuner.csproj.CoreCompileInputs.cache     |       1 [32m+[m
+ .../net48/Sound Tuner.csproj.FileListAbsolute.txt  |      20 [32m+[m
+ .../build-obj/Release/net48/Sound Tuner.dll        |     Bin [31m0[m -> [32m328192[m bytes
+ .../build-obj/Sound Tuner.csproj.nuget.dgspec.json |      68 [32m+[m
+ .../build-obj/Sound Tuner.csproj.nuget.g.props     |      19 [32m+[m
+ .../build-obj/Sound Tuner.csproj.nuget.g.targets   |       2 [32m+[m
+ .../build-obj/project.assets.json                  |     120 [32m+[m
+ .../build-obj/project.nuget.cache                  |      10 [32m+[m
+ .../build/Properties/PublishConfiguration.xml      |     128 [32m+[m
+ .../build/Properties/Screenshot1.png               |     Bin [31m0[m -> [32m378391[m bytes
+ .../build/Properties/Screenshot2.png               |     Bin [31m0[m -> [32m431207[m bytes
+ .../build/Properties/Screenshot3.png               |     Bin [31m0[m -> [32m441274[m bytes
+ .../build/Properties/Screenshot4.png               |     Bin [31m0[m -> [32m401577[m bytes
+ .../build/Properties/Screenshot5.png               |     Bin [31m0[m -> [32m423563[m bytes
+ .../build/Properties/Screenshot6.png               |     Bin [31m0[m -> [32m364872[m bytes
+ .../build/Properties/Screenshot7.png               |     Bin [31m0[m -> [32m566296[m bytes
+ .../build/Properties/Screenshot8.png               |     Bin [31m0[m -> [32m477491[m bytes
+ .../build/Properties/Thumbnail.png                 |     Bin [31m0[m -> [32m2044698[m bytes
+ .../build/Sound Tuner.dll                          |     Bin [31m0[m -> [32m328704[m bytes
+ .../build/Sound Tuner_linux_x86_64.so              |     Bin [31m0[m -> [32m2152[m bytes
+ .../build/Sound Tuner_mac_x86_64.bundle            |     Bin [31m0[m -> [32m8328[m bytes
+ .../build/Sound Tuner_win_x86_64.dll               |     Bin [31m0[m -> [32m2048[m bytes
+ .../postprocess-20261220-143237/build/readme.txt   |     276 [32m+[m
+ .../bundled-package-check/Check.proj               |       1 [32m+[m
+ ...NETFramework,Version=v4.8.AssemblyAttributes.cs |       4 [32m+[m
+ .../Release/net48/Sound Tuner.AssemblyInfo.cs      |      22 [32m+[m
+ .../net48/Sound Tuner.AssemblyInfoInputs.cache     |       1 [32m+[m
+ ...Tuner.GeneratedMSBuildEditorConfig.editorconfig |       8 [32m+[m
+ .../Release/net48/Sound Tuner.assets.cache         |     Bin [31m0[m -> [32m562[m bytes
+ .../Sound Tuner.csproj.AssemblyReference.cache     |     Bin [31m0[m -> [32m77494[m bytes
+ .../Sound Tuner.csproj.CoreCompileInputs.cache     |       1 [32m+[m
+ .../net48/Sound Tuner.csproj.FileListAbsolute.txt  |      20 [32m+[m
+ .../Release/net48/Sound Tuner.dll                  |     Bin [31m0[m -> [32m329216[m bytes
+ .../Sound Tuner.csproj.nuget.dgspec.json           |      68 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.props               |      19 [32m+[m
+ .../Sound Tuner.csproj.nuget.g.targets             |       2 [32m+[m
+ .../bundled-release-obj/project.assets.json        |     142 [32m+[m
+ .../bundled-release-obj/project.nuget.cache        |      10 [32m+[m
+ .../bundled-release/0Harmony.dll                   |     Bin [31m0[m -> [32m2485248[m bytes
+ .../bundled-release/Harmony.LICENSE.txt            |      21 [32m+[m
+ .../Properties/PublishConfiguration.xml            |     128 [32m+[m
+ .../bundled-release/Properties/Screenshot1.png     |     Bin [31m0[m -> [32m378391[m bytes
+ .../bundled-release/Properties/Screenshot2.png     |     Bin [31m0[m -> [32m431207[m bytes
+ .../bundled-release/Properties/Screenshot3.png     |     Bin [31m0[m -> [32m441274[m bytes
+ .../bundled-release/Properties/Screenshot4.png     |     Bin [31m0[m -> [32m401577[m bytes
+ .../bundled-release/Properties/Screenshot5.png     |     Bin [31m0[m -> [32m423563[m bytes
+ .../bundled-release/Properties/Screenshot6.png     |     Bin [31m0[m -> [32m364872[m bytes
+ .../bundled-release/Properties/Screenshot7.png     |     Bin [31m0[m -> [32m566296[m bytes
+ .../bundled-release/Properties/Screenshot8.png     |     Bin [31m0[m -> [32m477491[m bytes
+ .../bundled-release/Properties/Thumbnail.png       |     Bin [31m0[m -> [32m2044698[m bytes
+ .../bundled-release/Sound Tuner.dll                |     Bin [31m0[m -> [32m329728[m bytes
+ .../bundled-release/Sound Tuner_linux_x86_64.so    |     Bin [31m0[m -> [32m2152[m bytes
+ .../bundled-release/Sound Tuner_mac_x86_64.bundle  |     Bin [31m0[m -> [32m8328[m bytes
+ .../bundled-release/Sound Tuner_win_x86_64.dll     |     Bin [31m0[m -> [32m2048[m bytes
+ .../bundled-release/SoundTuner.HarmonyBridge.dll   |     Bin [31m0[m -> [32m4096[m bytes
+ .../bundled-release/readme.txt                     |     281 [32m+[m
+ .../cold-check/ColdCheck.cs                        |      39 [32m+[m
+ .../cold-check/ColdCheck.exe                       |     Bin [31m0[m -> [32m6144[m bytes
+ .../cold-check/missing/HarmonyRegression.exe       |     Bin [31m0[m -> [32m373248[m bytes
+ .../cold-check/missing/Newtonsoft.Json.dll         |     Bin [31m0[m -> [32m691712[m bytes
+ .../missing/SoundTuner.HarmonyBridge.dll           |     Bin [31m0[m -> [32m4096[m bytes
+ .../cold-check/with/0Harmony.dll                   |     Bin [31m0[m -> [32m2485248[m bytes
+ .../cold-check/with/HarmonyRegression.exe          |     Bin [31m0[m -> [32m373248[m bytes
+ .../cold-check/with/Newtonsoft.Json.dll            |     Bin [31m0[m -> [32m691712[m bytes
+ .../cold-check/with/SoundTuner.HarmonyBridge.dll   |     Bin [31m0[m -> [32m4096[m bytes
+ .../mock222/HarmonyRegression222.csproj            |      18 [32m+[m
+ .../mock222/Soundpacks/VVVFPatterns.json           |      93 [32m+[m
+ ...NETFramework,Version=v4.8.AssemblyAttributes.cs |       4 [32m+[m
+ .../Release/net48/Sound Tuner.AssemblyInfo.cs      |      22 [32m+[m
+ .../net48/Sound Tuner.AssemblyInfoInputs.cache     |       1 [32m+[m
+ ...Tuner.GeneratedMSBuildEditorConfig.editorconfig |       8 [32m+[m
+ .../Release/net48/Sound Tuner.assets.cache         |     Bin [31m0[m -> [32m529[m bytes
+ .../Sound Tuner.csproj.AssemblyReference.cache     |     Bin [31m0[m -> [32m21717[m bytes
+ .../project-obj/Release/net48/Sound Tuner.dll      |     Bin [31m0[m -> [32m327168[m bytes
+ .../Sound Tuner.csproj.nuget.dgspec.json           |      67 [32m+[m
+ .../project-obj/Sound Tuner.csproj.nuget.g.props   |      19 [32m+[m
+ .../project-obj/Sound Tuner.csproj.nuget.g.targets |       2 [32m+[m
+ .../project-obj/project.assets.json                |     141 [32m+[m
+ .../project-obj/project.nuget.cache                |      10 [32m+[m
+ .../postprocess-20261220-143237/test.targets       |       1 [32m+[m
+ .../full-regression-output.txt                     |     439 [32m+[m
+ .../postprocessed-artifacts/Sound Tuner.dll        |     Bin [31m0[m -> [32m323072[m bytes
+ .../Sound Tuner_linux_x86_64.so                    |     Bin [31m0[m -> [32m2152[m bytes
+ .../Sound Tuner_mac_x86_64.bundle                  |     Bin [31m0[m -> [32m8328[m bytes
+ .../Sound Tuner_win_x86_64.dll                     |     Bin [31m0[m -> [32m2048[m bytes
+ .../release-build-output.txt                       |     430 [32m+[m
+ .../vvvf-beta-repair-report.txt                    |      22 [32m+[m
+ .../vvvf-regression-output.txt                     |     316 [32m+[m
+ .../reports/vvvf-catalog/Linux/Sound Tuner.dll     |     Bin [31m0[m -> [32m337408[m bytes
+ .../vvvf-catalog/Linux/Sound Tuner_linux_x86_64.so |     Bin [31m0[m -> [32m2152[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../reports/vvvf-catalog/Windows/Sound Tuner.dll   |     Bin [31m0[m -> [32m337408[m bytes
+ .../Windows/Sound Tuner_win_x86_64.dll             |     Bin [31m0[m -> [32m2048[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../verification/reports/vvvf-catalog/from-vs.json |      75 [32m+[m
+ .../reports/vvvf-catalog/macOS/Sound Tuner.dll     |     Bin [31m0[m -> [32m337408[m bytes
+ .../macOS/Sound Tuner_mac_x86_64.bundle            |     Bin [31m0[m -> [32m8328[m bytes
+ ...n=1.0.0.0, Culture=neutral, PublicKeyToken=null |       6 [32m+[m
+ .../RuntimeRegression.VvvfFollowup.csproj          |      18 [32m+[m
+ .../repair-report.txt                              |      20 [32m+[m
+ .../Properties/PublishConfiguration.xml            |     274 [32m+[m
+ .../Sound Tuner/Properties/Screenshot1.png         |     Bin [31m0[m -> [32m1118974[m bytes
+ .../Sound Tuner/Properties/Thumbnail.png           |     Bin [31m0[m -> [32m2044698[m bytes
+ .../Sound Tuner/Sound Tuner.dll                    |     Bin [31m0[m -> [32m226304[m bytes
+ .../Sound Tuner/Sound Tuner_linux_x86_64.so        |     Bin [31m0[m -> [32m2152[m bytes
+ .../Sound Tuner/Sound Tuner_mac_x86_64.bundle      |     Bin [31m0[m -> [32m8328[m bytes
+ .../Sound Tuner/Sound Tuner_win_x86_64.dll         |     Bin [31m0[m -> [32m2048[m bytes
+ .../Sound Tuner/Soundpacks/AssetOverrides.json     |   84532 [32m+[m
+ .../Car/Motorbike.ogg                              |     Bin [31m0[m -> [32m299896[m bytes
+ .../Realistic Train Soundpack No.1/README.txt      |      71 [32m+[m
+ .../Subway/ICELoop.ogg                             |     Bin [31m0[m -> [32m93158[m bytes
+ .../Subway/keikyu_loop.ogg                         |     Bin [31m0[m -> [32m104831[m bytes
+ .../Subway/keikyu_loop.ogg.reapeaks                |     Bin [31m0[m -> [32m11914[m bytes
+ .../Subway/subway_motor.ogg                        |     Bin [31m0[m -> [32m81528[m bytes
+ .../Train/Trainrolling_track.ogg                   |     Bin [31m0[m -> [32m93261[m bytes
+ .../Train/freighttrainloop.ogg                     |     Bin [31m0[m -> [32m262160[m bytes
+ .../Train/train_carriage_rolling.ogg               |     Bin [31m0[m -> [32m1045459[m bytes
+ .../Train/train_passenger_engine.ogg               |     Bin [31m0[m -> [32m101251[m bytes
+ .../Train/train_rolling.ogg                        |     Bin [31m0[m -> [32m262160[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m55629[m bytes
+ .../Realistic Train Soundpack No.1/manifest.json   |      86 [32m+[m
+ .../Realistic Train Soundpack No.2/README.txt      |      67 [32m+[m
+ .../Subway/ICELoop.ogg                             |     Bin [31m0[m -> [32m93158[m bytes
+ .../Subway/subway_motor.ogg                        |     Bin [31m0[m -> [32m104831[m bytes
+ .../Train/Trainrolling_track.ogg                   |     Bin [31m0[m -> [32m93261[m bytes
+ .../Train/train-carriage-rolling.ogg               |     Bin [31m0[m -> [32m158254[m bytes
+ .../Train/train-freight-rolling.ogg                |     Bin [31m0[m -> [32m262160[m bytes
+ .../Train/train-passenger-engine.ogg               |     Bin [31m0[m -> [32m91891[m bytes
+ .../Train/train_carriage_rolling.ogg               |     Bin [31m0[m -> [32m262160[m bytes
+ .../Train/train_passenger_engine.ogg               |     Bin [31m0[m -> [32m101251[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m169823[m bytes
+ .../Realistic Train Soundpack No.2/manifest.json   |      82 [32m+[m
+ .../staging-asset-picker/Sound Tuner/readme.txt    |     134 [32m+[m
+ .../Properties/PublishConfiguration.xml            |     273 [32m+[m
+ .../Sound Tuner/Properties/Screenshot1.png         |     Bin [31m0[m -> [32m1118974[m bytes
+ build-staging/Sound Tuner/Properties/Thumbnail.png |     Bin [31m0[m -> [32m2044698[m bytes
+ build-staging/Sound Tuner/Sound Tuner.dll          |     Bin [31m0[m -> [32m253440[m bytes
+ .../Sound Tuner/Sound Tuner_linux_x86_64.so        |     Bin [31m0[m -> [32m2152[m bytes
+ .../Sound Tuner/Sound Tuner_mac_x86_64.bundle      |     Bin [31m0[m -> [32m8328[m bytes
+ .../Sound Tuner/Sound Tuner_win_x86_64.dll         |     Bin [31m0[m -> [32m2048[m bytes
+ .../Sound Tuner/Soundpacks/AssetOverrides.json     |   84532 [32m+[m
+ .../Car/Motorbike.ogg                              |     Bin [31m0[m -> [32m299896[m bytes
+ .../Realistic Train Soundpack No.1/README.txt      |      76 [32m+[m
+ .../Subway/ICELoop.ogg                             |     Bin [31m0[m -> [32m93158[m bytes
+ .../Subway/keikyu_loop.ogg                         |     Bin [31m0[m -> [32m104831[m bytes
+ .../Subway/keikyu_loop.ogg.reapeaks                |     Bin [31m0[m -> [32m11914[m bytes
+ .../Subway/subway_motor.ogg                        |     Bin [31m0[m -> [32m81528[m bytes
+ .../Train/Trainrolling_track.ogg                   |     Bin [31m0[m -> [32m93261[m bytes
+ .../Train/freighttrainloop.ogg                     |     Bin [31m0[m -> [32m262160[m bytes
+ .../Train/train_carriage_rolling.ogg               |     Bin [31m0[m -> [32m1045459[m bytes
+ .../Train/train_passenger_engine.ogg               |     Bin [31m0[m -> [32m101251[m bytes
+ .../Train/train_rolling.ogg                        |     Bin [31m0[m -> [32m262160[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m55629[m bytes
+ .../Realistic Train Soundpack No.1/manifest.json   |     158 [32m+[m
+ .../Realistic Train Soundpack No.2/README.txt      |      72 [32m+[m
+ .../Subway/ICELoop.ogg                             |     Bin [31m0[m -> [32m93158[m bytes
+ .../Subway/subway_motor.ogg                        |     Bin [31m0[m -> [32m104831[m bytes
+ .../Train/Trainrolling_track.ogg                   |     Bin [31m0[m -> [32m93261[m bytes
+ .../Train/train_carriage_rolling.ogg               |     Bin [31m0[m -> [32m262160[m bytes
+ .../Train/train_passenger_engine.ogg               |     Bin [31m0[m -> [32m101251[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m169823[m bytes
+ .../Realistic Train Soundpack No.2/manifest.json   |     140 [32m+[m
+ build-staging/Sound Tuner/readme.txt               |     151 [32m+[m
+ extension-work/audio-hotpath-before/Setting.cs     |    1532 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     634 [32m+[m
+ .../audio-hotpath-before/SoundTunerSystem.cs       |     951 [32m+[m
+ .../SoundVolumeHarmonyPatches.cs                   |     426 [32m+[m
+ .../audio-hotpath-before/VehicleInventory.cs       |    2125 [32m+[m
+ .../audio-hotpath-before/VehicleSoundSystem.cs     |     447 [32m+[m
+ .../audio-hotpath-before/VvvfAudioSynth.cs         |     276 [32m+[m
+ .../audio-hotpath-before/VvvfPatternCatalog.cs     |     162 [32m+[m
+ extension-work/audio-hotpath-before/readme.txt     |     237 [32m+[m
+ .../SoundpackMappings.json                         |       1 [32m+[m
+ .../Soundpacks/A/custom/Car/custom.ogg             |       1 [32m+[m
+ .../Soundpacks/A/custom/Subway/custom.ogg          |       1 [32m+[m
+ .../Soundpacks/A/custom/Train/custom.ogg           |       1 [32m+[m
+ .../Soundpacks/A/manifest.json                     |       1 [32m+[m
+ .../Soundpacks/AssetOverrides.json                 |      49 [32m+[m
+ .../Soundpacks/B/custom/Building/custom.ogg        |       1 [32m+[m
+ .../Soundpacks/B/custom/Car/custom.ogg             |       1 [32m+[m
+ .../Soundpacks/B/custom/Siren/custom.ogg           |       1 [32m+[m
+ .../Soundpacks/B/custom/StationAmbient/custom.ogg  |       1 [32m+[m
+ .../Soundpacks/B/custom/Subway/custom.ogg          |       1 [32m+[m
+ .../Soundpacks/B/custom/Train/custom.ogg           |       1 [32m+[m
+ .../Soundpacks/B/custom/TrainArrival/custom.ogg    |       1 [32m+[m
+ .../Soundpacks/B/manifest.json                     |       1 [32m+[m
+ .../SchemaChecks/jingles-train-approach.ogg        |       1 [32m+[m
+ .../SchemaChecks/jingles/my-custom-name.ogg        |       1 [32m+[m
+ .../Soundpacks/SchemaChecks/manifest.json          |       1 [32m+[m
+ .../Soundpacks/VehicleOverrides.json               |       1 [32m+[m
+ .../subscription-tests/AssetOverrides.json         |     138 [32m+[m
+ ...mbient_station_custom_loop_7dc7c6db17259ce4.ogg |       1 [32m+[m
+ .../CustomTrain_634afc7a43cef8c1.ogg               |       1 [32m+[m
+ .../subscription-tests/VehicleOverrides.json       |       1 [32m+[m
+ .../SoundpackMappings.json                         |       1 [32m+[m
+ .../Soundpacks/A/Train/Diesel.ogg                  |       1 [32m+[m
+ .../Soundpacks/A/Train/Passenger.ogg               |       1 [32m+[m
+ .../Soundpacks/A/custom/Car/custom.ogg             |       1 [32m+[m
+ .../Soundpacks/A/custom/Subway/custom.ogg          |       1 [32m+[m
+ .../Soundpacks/A/custom/Train/custom.ogg           |       1 [32m+[m
+ .../Soundpacks/A/manifest.json                     |      60 [32m+[m
+ .../Soundpacks/AssetOverrides.json                 |      27 [32m+[m
+ .../Soundpacks/B/Train/Diesel.ogg                  |       1 [32m+[m
+ .../Soundpacks/B/Train/Passenger.ogg               |       1 [32m+[m
+ .../Soundpacks/B/custom/Building/custom.ogg        |       1 [32m+[m
+ .../Soundpacks/B/custom/Car/custom.ogg             |       1 [32m+[m
+ .../Soundpacks/B/custom/Siren/custom.ogg           |       1 [32m+[m
+ .../Soundpacks/B/custom/StationAmbient/custom.ogg  |       1 [32m+[m
+ .../Soundpacks/B/custom/Subway/custom.ogg          |       1 [32m+[m
+ .../Soundpacks/B/custom/Train/custom.ogg           |       1 [32m+[m
+ .../Soundpacks/B/custom/TrainArrival/custom.ogg    |       1 [32m+[m
+ .../Soundpacks/B/manifest.json                     |      60 [32m+[m
+ .../Soundpacks/CrossScoped/audio/subway-engine.ogg |       1 [32m+[m
+ .../Soundpacks/CrossScoped/audio/train-engine.ogg  |       1 [32m+[m
+ .../Soundpacks/CrossScoped/audio/train-rolling.ogg |       1 [32m+[m
+ .../Soundpacks/CrossScoped/audio/unfamiliar.ogg    |       1 [32m+[m
+ .../Soundpacks/CrossScoped/manifest.json           |      26 [32m+[m
+ .../SchemaChecks/jingles-train-approach.ogg        |       1 [32m+[m
+ .../SchemaChecks/jingles/my-custom-name.ogg        |       1 [32m+[m
+ .../Soundpacks/SchemaChecks/manifest.json          |       1 [32m+[m
+ .../Soundpacks/VehicleOverrides.json               |       1 [32m+[m
+ .../Properties/PublishConfiguration.xml            |     128 [32m+[m
+ .../Sound Tuner/Properties/Screenshot1.png         |     Bin [31m0[m -> [32m378391[m bytes
+ .../Sound Tuner/Properties/Screenshot2.png         |     Bin [31m0[m -> [32m431207[m bytes
+ .../Sound Tuner/Properties/Screenshot3.png         |     Bin [31m0[m -> [32m441274[m bytes
+ .../Sound Tuner/Properties/Screenshot4.png         |     Bin [31m0[m -> [32m401577[m bytes
+ .../Sound Tuner/Properties/Screenshot5.png         |     Bin [31m0[m -> [32m423563[m bytes
+ .../Sound Tuner/Properties/Screenshot6.png         |     Bin [31m0[m -> [32m364872[m bytes
+ .../Sound Tuner/Properties/Screenshot7.png         |     Bin [31m0[m -> [32m566296[m bytes
+ .../Sound Tuner/Properties/Screenshot8.png         |     Bin [31m0[m -> [32m477491[m bytes
+ .../Sound Tuner/Properties/Thumbnail.png           |     Bin [31m0[m -> [32m2044698[m bytes
+ .../safe-stage/Sound Tuner/Sound Tuner.dll         |     Bin [31m0[m -> [32m284672[m bytes
+ .../Sound Tuner/Sound Tuner_linux_x86_64.so        |     Bin [31m0[m -> [32m2152[m bytes
+ .../Sound Tuner/Sound Tuner_mac_x86_64.bundle      |     Bin [31m0[m -> [32m8328[m bytes
+ .../Sound Tuner/Sound Tuner_win_x86_64.dll         |     Bin [31m0[m -> [32m2048[m bytes
+ .../Sound Tuner/Soundpacks/AssetOverrides.json     |   84532 [32m+[m
+ .../Bullet Train Soundpack/Car/Motorbike.ogg       |     Bin [31m0[m -> [32m299896[m bytes
+ .../Soundpacks/Bullet Train Soundpack/README.txt   |      39 [32m+[m
+ .../Bullet Train Soundpack/Subway/ICELoop.ogg      |     Bin [31m0[m -> [32m93158[m bytes
+ .../Bullet Train Soundpack/Subway/keikyu_loop.ogg  |     Bin [31m0[m -> [32m104831[m bytes
+ .../Subway/keikyu_loop.ogg.reapeaks                |     Bin [31m0[m -> [32m11914[m bytes
+ .../Bullet Train Soundpack/Subway/subway_motor.ogg |     Bin [31m0[m -> [32m81528[m bytes
+ .../Train/bullet-rolling.ogg                       |     Bin [31m0[m -> [32m258372[m bytes
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m55629[m bytes
+ .../Bullet Train Soundpack/manifest.json           |     135 [32m+[m
+ .../Realistic Train Soundpack No.2/README.txt      |      78 [32m+[m
+ .../Subway/subway-carriage-rolling.ogg             |     Bin [31m0[m -> [32m158254[m bytes
+ .../Subway/subway_motor.ogg                        |     Bin [31m0[m -> [32m110033[m bytes
+ .../Train/train-carriage-rolling.ogg               |     Bin [31m0[m -> [32m158254[m bytes
+ .../Train/train-freight-rolling.ogg                |     Bin [31m0[m -> [32m257005[m bytes
+ .../Train/train-passenger-engine.ogg               |     Bin [31m0[m -> [32m152054[m bytes
+ .../Realistic Train Soundpack No.2/Tram/README.txt |      13 [32m+[m
+ .../jingles-train-approach.ogg                     |     Bin [31m0[m -> [32m169823[m bytes
+ .../Realistic Train Soundpack No.2/manifest.json   |     231 [32m+[m
+ .../Sound Tuner/Soundpacks/VVVFPatterns.json       |      18 [32m+[m
+ extension-work/safe-stage/Sound Tuner/readme.txt   |     238 [32m+[m
+ extension-work/vvvf-before/Setting.cs              |    1498 [32m+[m
+ extension-work/vvvf-before/SettingLocaleSource.cs  |     251 [32m+[m
+ extension-work/vvvf-before/Sound Tuner.csproj      |     150 [32m+[m
+ extension-work/vvvf-before/SoundTunerSystem.cs     |     950 [32m+[m
+ extension-work/vvvf-before/VehicleInventory.cs     |    2084 [32m+[m
+ extension-work/vvvf-continue-backup/README.txt     |     189 [32m+[m
+ extension-work/vvvf-continue-backup/Setting.cs     |    1521 [32m+[m
+ .../vvvf-continue-backup/SettingLocaleSource.cs    |     254 [32m+[m
+ .../SoundPlaybackHarmonyPatches.cs                 |     633 [32m+[m
+ .../vvvf-continue-backup/SoundTunerSystem.cs       |     952 [32m+[m
+ .../vvvf-continue-backup/VehicleInventory.cs       |    2121 [32m+[m
+ .../vvvf-continue-backup/VvvfAudioSynth.cs         |     138 [32m+[m
+ .../vvvf-continue-backup/VvvfPatternCatalog.cs     |     154 [32m+[m
+ game-localization.il                               | 2919220 [32m+++++++++++++++++[m
+ game-localization.res                              |     Bin [31m0[m -> [32m636[m bytes
+ 925 files changed, 3721150 insertions(+)

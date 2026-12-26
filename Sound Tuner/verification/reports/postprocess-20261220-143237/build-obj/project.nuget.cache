@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "86ERKmyipCY=",
+  "success": true,
+  "projectFilePath": "A:\\Project\\Sound Tuner\\Sound Tuner\\Sound Tuner.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\lib.harmony\\2.2.2\\lib.harmony.2.2.2.nupkg.sha512"
+  ],
+  "logs": []
+}

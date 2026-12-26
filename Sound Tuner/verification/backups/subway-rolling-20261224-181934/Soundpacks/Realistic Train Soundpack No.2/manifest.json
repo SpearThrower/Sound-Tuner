@@ -1,0 +1,231 @@
+{
+  "name": "Realistic Train Soundpack No.2",
+  "version": "1",
+  "mappings": [
+    {
+      "category": "Train",
+      "audioKey": "public_transportation_train_engine_loop1",
+      "file": "Train/train-passenger-engine.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Train",
+      "audioKey": "public_transportation_train_engine_loop2",
+      "file": "Train/train-diesel-engine.ogg"
+    },
+    {
+      "category": "Train",
+      "audioKey": "public_transportation_train_car_loop",
+      "file": "Train/train-carriage-rolling.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "audioKey": "public_transportation_tram_engine_loop",
+      "slot": "Engine",
+      "group": "Engine",
+      "file": "Tram/tram-engine.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "audioKey": "public_transportation_tram_car_loop",
+      "slot": "Rolling",
+      "group": "Rolling",
+      "file": "Tram/tram-rolling.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Siren",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "sirens/police-siren.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "category": "TrainArrival",
+      "scope": "TrainStations",
+      "event": "Approaching",
+      "file": "jingles-train-approach.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Building",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "buildings/building-effect.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "enabled": false,
+      "category": "StationAmbient",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "stations/station-ambient.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "category": "Subway",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 2x2 Car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 2x3-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 2x4-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 3-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 4-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 6-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 8-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU Engine",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "SeoulLine56S",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Train",
+      "target": "SeoulLine56T",
+      "audioKey": "public_transportation_train_engine_loop1",
+      "slot": "EngineLoop1",
+      "file": "Train/train-passenger-engine.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "SeoulLine58S",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Train",
+      "target": "SeoulLine58T",
+      "audioKey": "public_transportation_train_engine_loop1",
+      "slot": "EngineLoop1",
+      "file": "Train/train-passenger-engine.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "SeoulLine5Carriage4th",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "SeoulLine5Pantograph4th",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Train",
+      "target": "SeoulLine56T",
+      "audioKey": "public_transportation_train_car_loop",
+      "file": "Train/train-carriage-rolling.ogg"
+    },
+    {
+      "category": "Train",
+      "target": "SeoulLine58T",
+      "audioKey": "public_transportation_train_car_loop",
+      "file": "Train/train-carriage-rolling.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "target": "TOLightSubwayEngine00",
+      "audioKey": "public_transportation_tram_engine_loop",
+      "slot": "Engine",
+      "file": "Tram/tram-engine.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "target": "TOLightSubwayEngine01",
+      "audioKey": "public_transportation_tram_engine_loop",
+      "slot": "Engine",
+      "file": "Tram/tram-engine.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "target": "TOLightSubwayEngine02",
+      "audioKey": "public_transportation_tram_engine_loop",
+      "slot": "Engine",
+      "file": "Tram/tram-engine.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Tram",
+      "target": "TOLightSubwayCar01",
+      "audioKey": "public_transportation_tram_car_loop",
+      "slot": "Rolling",
+      "file": "Tram/tram-rolling.ogg"
+    }
+  ],
+  "assetRules": [
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "6bb1bef08d9c485e428e0afc2720a91d", "prefabName": "DMU 2x2 Car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "5cfab834b8d4953106f1a1087c5f71f9", "prefabName": "DMU 2x3-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "cf96f1f584ba2085b75cf66052e14f6c", "prefabName": "DMU 2x4-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "3ca3b4c153194d5e6f97f4a24fbc5d53", "prefabName": "DMU 3-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "0cdbaa1a3e4bd85cff47dc391cdc0782", "prefabName": "DMU 4-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "4deb6871e77fa484efa6be33aaff98e1", "prefabName": "DMU 6-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "d0ca30748b6a52f1b6b825035eb192a6", "prefabName": "DMU 8-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "0174143ba0b2245020ecdaa5b8748f43", "prefabName": "DMU Engine", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "18310aee61b18e68780142593a175988", "prefabName": "DMU Car", "audioCategory": "Subway" },
+{ "sourceKind": "Subscribed", "subscriptionId": "158975", "assetId": "850f95874caf76fe7d47468f0ed28237", "prefabName": "SeoulLine56S", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "158975", "assetId": "4b796b70c7aaa98de363e03730885f80", "prefabName": "SeoulLine56T", "audioCategory": "Train" },
+    { "sourceKind": "Subscribed", "subscriptionId": "158975", "assetId": "09945447ddc365a66782bc99bb0c0fcc", "prefabName": "SeoulLine58S", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "158975", "assetId": "ff39e01865a404091ba91fcfbb6c3f56", "prefabName": "SeoulLine58T", "audioCategory": "Train" },
+    { "sourceKind": "Subscribed", "subscriptionId": "158975", "assetId": "0c2a12ea9a70daf35284ddb8f3064f4d", "prefabName": "SeoulLine5Carriage4th", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "158975", "assetId": "f091c2102b96507b1f8e96e0cbfa2f89", "prefabName": "SeoulLine5Pantograph4th", "audioCategory": "Subway" }
+  ],
+  "sharedFiles": {}
+}

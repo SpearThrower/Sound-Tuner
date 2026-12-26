@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup><PackageReference Include="Lib.Harmony" Version="[2.2.2]" PrivateAssets="all" /></ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyName>Sound Tuner</AssemblyName>
+    <ManagedPath>$([System.Environment]::GetEnvironmentVariable('CSII_MANAGEDPATH', 'EnvironmentVariableTarget.User'))</ManagedPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../*.cs" />
+    <EmbeddedResource Include="..\VehicleClasses.json" LogicalName="SoundTuner.VehicleClasses.json" />
+    
+    <Reference Include="$(ManagedPath)\*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

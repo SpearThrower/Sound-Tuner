@@ -1,0 +1,20 @@
+VVVF follow-up repair
+
+Changes
+- VvvfAudioSynth.cs computes LOD candidates before applying final states, preventing intermediate disables and repeated LOD messages.
+- Speed publication is deduplicated by frame. Audio callback diagnostics report completed processing, speed, target frequency and amplitude at most once every five seconds per selected source.
+- SoundTunerSystem.cs publishes Moving velocity to the existing synthesizer for spatial fallback sources.
+- Mod.cs logs the loaded assembly path and module version ID at startup.
+- RuntimeChecks.cs and RuntimeStubs.cs add regression coverage for stable LOD, callback telemetry, repeated speed samples and fallback velocity.
+
+Verification
+- Release build of the Unity/ECS boundary simulation succeeded.
+- 363 regression checks and 60 refresh checks passed. These use simulated Unity and game boundaries.
+- The game DLL compile attempt failed because the configured Cities2_Data\Managed directory and Game.dll are absent. The configured ModPostProcessor executable is also absent. No production Release DLL or postprocessing was produced.
+- In-game listening and actual Unity audio callback behavior remain unverified. The installed mod was not replaced.
+
+Diagnostics
+Enable VVVF Diagnostics and inspect Logs\Sound_Tuner.Mod.log. [Sound Tuner build] identifies the loaded assembly. [VVVF callback] reports callback count, speedKmh, targetHz and amplitude for selected sources. Compare the same source while accelerating and braking. Sources outside the six-source LOD budget retain original audio.
+
+Logs
+build-final.log and regression-final.log contain the final simulated verification.

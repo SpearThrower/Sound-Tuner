@@ -1,0 +1,135 @@
+{
+  "mappings": [
+    {
+      "enabled": false,
+      "category": "BulletTrain",
+      "file": "Train/bullet-engine.ogg",
+      "audioKey": "public_transportation_train_engine_loop1"
+    },
+    {
+      "category": "BulletTrain",
+      "file": "Train/freighttrainloop.ogg",
+      "audioKey": "public_transportation_train_engine_loop2"
+    },
+    {
+      "category": "BulletTrain",
+      "file": "Train/bullet-rolling.ogg",
+      "audioKey": "public_transportation_train_car_loop"
+    },
+    {
+      "category": "Subway",
+      "file": "Subway/subway_motor.ogg",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 2x2 Car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 2x3-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 2x4-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 3-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 4-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 6-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU 8-car",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "category": "Subway",
+      "target": "DMU Engine",
+      "audioKey": "public_transportation_subway_engine_loop",
+      "slot": "Engine",
+      "file": "Subway/subway_motor.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Siren",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "sirens/police-siren.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "category": "TrainArrival",
+      "scope": "TrainStations",
+      "event": "Approaching",
+      "file": "jingles-train-approach.ogg"
+    },
+    {
+      "enabled": false,
+      "category": "Building",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "buildings/building-effect.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    },
+    {
+      "enabled": false,
+      "category": "StationAmbient",
+      "target": "COPY_EXACT_TARGET_FROM_AssetOverrides_Effects",
+      "file": "stations/station-ambient.ogg",
+      "audioKey": "COPY_EXACT_audioKey_FROM_AssetOverrides_Effects"
+    }
+  ],
+  "assetRules": [
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "ac83061d63451da6cd1325ae890ed2d3", "prefabName": "N700SEngine01", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "513db44dfc8551432014538437826555", "prefabName": "N700SEngine02", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "e5df4484c40caa4017a8c004cb6976f0", "prefabName": "N700SEngine03", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "69e3a3d90e8baf8e4572dfd8439fae81", "prefabName": "N700SPassengerCar01", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "1510564c812e05f40442b629800626b5", "prefabName": "N700SPassengerCar02", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "e797aa32d633e22e1c004c1d2e49fdfb", "prefabName": "N700SPassengerCar03", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "3c8a7955dcdcc2b1dc52b230b7bad853", "prefabName": "N700SPassengerCar04", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "1d5ac993f2847563ea75354eb8bf1241", "prefabName": "N700SPassengerCar05", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "008ea8e9797f84e97cbadf93e687eb43", "prefabName": "N700SPassengerCar06", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "c541ce16069fd3794f145972442ae316", "prefabName": "N700SPassengerCar07", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "54a4789207ad9514ed0a4accdaeae9d5", "prefabName": "N700SPassengerCar08", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "157039", "assetId": "19c6ec21610365200dc6929df0387e8e", "prefabName": "N700SPassengerCar09", "audioCategory": "BulletTrain" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "6bb1bef08d9c485e428e0afc2720a91d", "prefabName": "DMU 2x2 Car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "5cfab834b8d4953106f1a1087c5f71f9", "prefabName": "DMU 2x3-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "cf96f1f584ba2085b75cf66052e14f6c", "prefabName": "DMU 2x4-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "3ca3b4c153194d5e6f97f4a24fbc5d53", "prefabName": "DMU 3-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "0cdbaa1a3e4bd85cff47dc391cdc0782", "prefabName": "DMU 4-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "4deb6871e77fa484efa6be33aaff98e1", "prefabName": "DMU 6-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "d0ca30748b6a52f1b6b825035eb192a6", "prefabName": "DMU 8-car", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "0174143ba0b2245020ecdaa5b8748f43", "prefabName": "DMU Engine", "audioCategory": "Subway" },
+    { "sourceKind": "Subscribed", "subscriptionId": "133250", "assetId": "18310aee61b18e68780142593a175988", "prefabName": "DMU Car", "audioCategory": "Subway" }
+  ],
+  "version": 1,
+  "name": "Bullet Train Soundpack",
+  "sharedFiles": {}
+}

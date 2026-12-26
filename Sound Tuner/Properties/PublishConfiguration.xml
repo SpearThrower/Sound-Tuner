@@ -1,0 +1,142 @@
+﻿<Publish>
+	<!-- 최초 등록 시 비워두면 패러독스 서버가 고유 ID를 자동 발급합니다 -->
+	<ModId Value="170687" />
+
+	<!-- 창작마당 표시 이름 -->
+	<DisplayName Value="Sound Tuner (BETA)" />
+
+	<!-- 한 줄 요약 설명 -->
+	<ShortDescription Value="[BETA] Replace vehicle sounds including subway, train, tram, car and asset audios with custom external .ogg files." />
+
+	<!-- 상세 설명 (패러독스 모드 마크다운 서식 지원) -->
+	<LongDescription>
+		# Sound Tuner (BETA)
+
+		\*\*Sound Tuner\*\* allows you to customize and replace building, train arrival, and vehicle sounds in Cities: Skylines II with external \`.ogg\` audio files.
+
+		Create your own soundpacks, replace individual sounds, and bring a richer audio experience to your city.
+
+		## BETA Version Notice
+
+		Sound Tuner is currently in \*\*BETA (v0.9+)\*\*.
+
+		Core audio interception and custom audio clip loading have been implemented and tested, though some features may still have edge cases or unexpected audio behavior.
+
+		\*\*Note:\*\* Muted sounds may occur on certain vehicle assets. Please allocate them manually in \`manifest.json\` (refer to \`AssetOverrides.json\`).
+
+		Feedback and bug reports are welcome, especially regarding missing sounds, incorrect mappings, or audio clipping.
+
+		## What's New?
+
+		*   Added Flight Category including plane and helicopter.
+
+		*   Added electric motor pattern so that user can customize vehicle's motor effects. Two patterns are included in this mod.
+
+		*   Updated basic customized vehicle sounds: electric train, subway, bullet train motor and rolling sounds.
+
+
+		## Features
+
+		*   \*\*Runtime Audio Interception:\*\* Hooks into the game's \`AudioManager\` to replace selected vanilla audio clips without modifying savegames.
+		*   \*\*Custom Soundpacks:\*\* Load external soundpacks through manifest-based audio mapping.
+		*   \*\*In-Game Settings:\*\* Adjust volume and pitch multipliers for supported sound categories in \*\*Options > Mod Settings > Sound Tuner\*\*.
+		*   \*\*Automatic Soundpack Discovery:\*\* Detect and load available soundpacks from the designated directory.
+		*   \*\*Soundpack Framework:\*\* Other creators can develop and distribute their own soundpacks using Sound Tuner as a framework.
+		*   \*\*Vanilla Sound Fallback:\*\* Missing custom audio files are ignored, allowing original game sounds to remain in use.
+		*   \*\*Electric Motor Patterns Customization\*\*: User can customize vehicle's motor effects (pitch change by vehicle speed)
+
+		### Supported Sound Categories
+
+		Sound Tuner currently supports sound replacement in the following six categories:
+
+		*   \*\*Subway\*\*
+		*   \*\*Train\*\*
+		*   \*\*Bullet Train\*\*
+		*   \*\*Tram\*\*
+		*   \*\*Car\*\*
+		*   \*\*Flight\*\*
+		*   \*\*Effects\*\*
+		*   \*\*Esset Audio\*\* (Buildings)
+
+		The \*\*Bullet Train\*\* category works specifically when you write mapping rules in \`manifest.json\` that assign specific assets to the Bullet Train category, reflecting distinct wheel-track sounds.
+
+		\*\*Attention:\*\* The \`Effects\` category has not yet been fully tested except for Train Arrival Jingles. Additional vehicle types and sound categories will be added in future updates.
+
+		## How to Apply Custom Audio
+
+		Place your custom soundpacks in the following directory:
+
+		\`%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\.cache\\Mods\\pdx\_mods\\Sound Tuner\\Soundpacks\\\`
+
+		### Example Soundpack Folder Structure
+
+		Each soundpack must contain a \`manifest.json\` file that defines its sound mappings. You can create multiple soundpacks and organize their \`.ogg\` audio files into the supported category folders; each soundpack is discovered and loaded separately.
+
+		## How to Apply Custom Motor Patterns
+
+		*   Find subscribed mod in \`C:\\Users\\Administrator\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\.cache\\Mods\\pdx\_mods\`
+
+		*   Now, find VVVFPatterns.json file in Soundpacks Folder or create your own pattern in Folder of each Soundpack.
+
+
+		\*\*Local Folder Structure\*\*
+
+		*   \`Soundpacks/\` - \`Soundpack Name/\` - \`Car/\` - \`Subway/\` - \`Train/\` - \`Bullet Train/\` - \`Tram/\` - \`Flight/\` - \`manifest.json\`s
+	</LongDescription>
+
+	<!-- 썸네일 이미지 경로 -->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+
+	<!-- 스크린샷 (추가 스크린샷이 있을 경우 파일 경로 입력) -->
+	<Screenshot Value="Properties/Screenshot1.png" />
+	<Screenshot Value="Properties/Screenshot2.png" />
+	<Screenshot Value="Properties/Screenshot3.png" />
+	<Screenshot Value="Properties/Screenshot4.png" />
+	<Screenshot Value="Properties/Screenshot5.png" />
+	<Screenshot Value="Properties/Screenshot6.png" />
+	<Screenshot Value="Properties/Screenshot7.png" />
+	<Screenshot Value="Properties/Screenshot8.png" />
+
+	<!-- 모드 태그 분류 -->
+	<Tag Value="Code Mod" />
+
+	<!-- 토론/피드백 포럼 링크 -->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/sound-tuner.1953318/" />
+
+	<!-- 오픈 베타 버전 번호 -->
+	<ModVersion Value="0.9.91" />
+
+	<!-- 권장 게임 버전 -->
+	<GameVersion Value="1.7.*" />
+
+	<!-- CS2는 0Harmony를 자체 번들하므로 외부 의존성(75804)은 비워둡니다 -->
+
+	<!-- 필수 DLC (해당 없음) -->
+	<RequiredDLC Value="" />
+
+	<!-- 버전 변경 이력 (Changelog) -->
+	<ChangeLog>
+		You can change sounds of buildings in asset audio tab.
+		
+		How to change the sound for an individual building:
+		1. In the "Asset Audio" tab, click "Open Private OGG Folder."
+		2. Place the OGG file(s) you wish to use into the folder.
+		3. Click "Refresh Private OGG List."
+		4. Select the desired building from the "Asset" list.
+		5. Under "Sound Slot," select the original sound you want to replace.
+		6. Change the "Slot Rule" to "Use private OGG."
+		7. Select the audio file under "Private OGG," then click "Save and Apply."
+		
+		Yet, you can't reduce the volume of specific buildings.
+		
+		Hyundai Rotem IGBT Pattern and subway motor sound are improved.
+		
+		You can now place Vvvfpattern.json in each own soundpacks so that user can include patterns in their soundpacks to publish. 
+	</ChangeLog>
+
+	<!-- 외부 링크 (필요 시 URL 지정) -->
+	<ExternalLink Type="github" Url="https://github.com/SpearThrower/Sound-Tuner" />
+
+	<!-- 공개 범위: Public(전체 공개), Unlisted(링크 공개), Private(비공개) -->
+	<AccessLevel Value="Unlisted" />
+</Publish>

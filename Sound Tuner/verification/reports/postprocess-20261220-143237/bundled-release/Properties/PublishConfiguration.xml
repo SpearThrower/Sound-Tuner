@@ -1,0 +1,128 @@
+﻿<Publish>
+	<!-- 최초 등록 시 비워두면 패러독스 서버가 고유 ID를 자동 발급합니다 -->
+	<ModId Value="170687" />
+
+	<!-- 창작마당 표시 이름 -->
+	<DisplayName Value="Sound Tuner (BETA)" />
+
+	<!-- 한 줄 요약 설명 -->
+	<ShortDescription Value="[BETA] Replace vehicle sounds including subway, train, tram, and car with custom external .ogg files." />
+
+	<!-- 상세 설명 (패러독스 모드 마크다운 서식 지원) -->
+	<LongDescription xml:space="preserve">
+		# Sound Tuner (BETA)
+
+		**Sound Tuner** allows you to customize and replace building, train arrival, and vehicle sounds in Cities: Skylines II with external `.ogg` audio files.
+
+		Create your own soundpacks, replace individual sounds, and bring a richer audio experience to your city.
+
+		---
+
+		## BETA Version Notice
+
+		Sound Tuner is currently in **BETA (v0.9+)**.
+
+		Core audio interception and custom audio clip loading have been implemented and tested, though some features may still have edge cases or unexpected audio behavior.
+
+		> **Note:** Muted sounds may occur on certain vehicle assets. Please allocate them manually in `manifest.json` (refer to `AssetOverrides.json`).
+
+		Feedback and bug reports are welcome, especially regarding missing sounds, incorrect mappings, or audio clipping.
+
+		---
+
+		## Features
+
+		- **Runtime Audio Interception:** Hooks into the game's `AudioManager` to replace selected vanilla audio clips without modifying savegames.
+		- **Custom Soundpacks:** Load external soundpacks through manifest-based audio mapping.
+		- **In-Game Settings:** Adjust volume and pitch multipliers for supported sound categories in **Options > Mod Settings > Sound Tuner**.
+		- **Automatic Soundpack Discovery:** Detect and load available soundpacks from the designated directory.
+		- **Soundpack Framework:** Other creators can develop and distribute their own soundpacks using Sound Tuner as a framework.
+		- **Vanilla Sound Fallback:** Missing custom audio files are ignored, allowing original game sounds to remain in use.
+
+		### Supported Sound Categories
+
+		Sound Tuner currently supports sound replacement in the following six categories:
+
+		- **Subway**
+		- **Train**
+		- **Bullet Train**
+		- **Tram**
+		- **Car**
+		- **Effects**
+
+		The **Bullet Train** category works specifically when you write mapping rules in `manifest.json` that assign specific assets to the Bullet Train category, reflecting distinct wheel-track sounds.
+
+		> **Attention:** The `Effects` category has not yet been fully tested except for Train Arrival Jingles. Additional vehicle types and sound categories will be added in future updates.
+
+		---
+
+		## How to Install Custom Audio
+
+		Place your custom soundpacks in the following directory:
+
+		`%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\Sound Tuner\Soundpacks\`
+
+		### Example Soundpack Folder Structure
+
+		Each soundpack must contain a `manifest.json` file that defines its sound mappings. You can create multiple soundpacks and organize their `.ogg` audio files into the supported category folders; each soundpack is discovered and loaded separately.
+
+		**Local Folder Structure**
+
+		- `Soundpacks/`
+		  - `Soundpack Name/`
+		    - `Car/`
+		    - `Subway/`
+		    - `Train/`
+		    - `Bullet Train/`
+		    - `Tram/`
+		    - `manifest.json`
+	</LongDescription>
+
+	<!-- 썸네일 이미지 경로 -->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+
+	<!-- 스크린샷 (추가 스크린샷이 있을 경우 파일 경로 입력) -->
+	<Screenshot Value="Properties/Screenshot1.png" />
+	<Screenshot Value="Properties/Screenshot2.png" />
+	<Screenshot Value="Properties/Screenshot3.png" />
+	<Screenshot Value="Properties/Screenshot4.png" />
+	<Screenshot Value="Properties/Screenshot5.png" />
+	<Screenshot Value="Properties/Screenshot6.png" />
+	<Screenshot Value="Properties/Screenshot7.png" />
+	<Screenshot Value="Properties/Screenshot8.png" />
+
+	<!-- 모드 태그 분류 -->
+	<Tag Value="Code Mod" />
+
+	<!-- 토론/피드백 포럼 링크 -->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/sound-tuner.1953318/" />
+
+	<!-- 오픈 베타 버전 번호 -->
+	<ModVersion Value="0.9.83" />
+
+	<!-- 권장 게임 버전 -->
+	<GameVersion Value="1.7.0f1" />
+
+	<!-- CS2는 0Harmony를 자체 번들하므로 외부 의존성(75804)은 비워둡니다 -->
+
+	<!-- 필수 DLC (해당 없음) -->
+	<RequiredDLC Value="" />
+
+	<!-- 버전 변경 이력 (Changelog) -->
+	<ChangeLog>
+		Now asset scan works only once.
+
+		Added Sub-Category system. User can select which part of sound want to use.
+
+		Added 3 Categories: Tram, Bullet Train, Effects(Vehicle Sirens, Train Arrival Jingles, Building Effects, Statio Ambience)
+		Effects Category is not yet tested except Train Arrival Jingles.
+
+		Here the Bullet Train main category works specifically only when user writes mapping codes in manifest.json by allocating specific assets to bullet train category. This is for realistic sound visualization as bullet trains in real world makes different wheel track sounds.
+	</ChangeLog>
+
+	<!-- 외부 링크 (필요 시 URL 지정) -->
+	<ExternalLink Type="github" Url="https://github.com/SpearThrower/Sound-Tuner" />
+
+	<!-- 공개 범위: Public(전체 공개), Unlisted(링크 공개), Private(비공개) -->
+	<AccessLevel Value="Unlisted" />
+</Publish>

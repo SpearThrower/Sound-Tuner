@@ -1,0 +1,1 @@
+<Project><Target Name="ExcludePackCopiesForVerification" BeforeTargets="PrepareForBuild"><ItemGroup><Content Remove="Soundpacks\**\*" /><SoundpackFiles Remove="@(SoundpackFiles)" /></ItemGroup></Target></Project>

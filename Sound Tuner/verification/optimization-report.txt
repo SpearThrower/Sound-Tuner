@@ -1,0 +1,97 @@
+Sound Tuner optimization validation
+
+Environment
+- Windows; .NET SDK 11.0.100; Release; production target .NET Framework 4.8.
+- Runtime harness simulates Unity, AudioSource, ECS, and file/decode boundaries.
+- Baseline: 631 simulated checks. Final: 635 checks passed.
+- No Git revision was available. The original source-hash output was not persisted; current changed-source SHA-256 values are recorded below.
+- Final runtime log: verification\runtime-regression-final.log
+- Game-DLL compile log: verification\game-dll-compile.log
+- Release/post-processing log: verification\release-postprocess-build.log
+
+Steady playback benchmark
+Each cell is one timed sample of 200 calls to RefreshTrackedAudioSources(discover=false), tracing off, with an alternating idle/playing source mix. Elapsed time is for the 200 calls; allocation is managed bytes per call. Harness only; not an in-game FPS measurement.
+
+Sources | Elapsed before (ms/200 calls) | Elapsed after (ms/200 calls) | Alloc before (bytes/call) | Alloc after (bytes/call) | Allocation reduction
+1       | 0.692                        | 0.153                       | 4,032.2                  | 96.2                    | 97.6%
+100     | 65.346                       | 13.449                      | 403,200.2                | 9,600.2                 | 97.6%
+500     | 315.252                      | 108.097                     | 2,016,000.2              | 48,000.2                | 97.6%
+1,000   | 828.398                      | 398.864                     | 4,032,000.2              | 96,000.2                | 97.6%
+
+Timing varied between runs (for example, the 1,000-source post-change sample was 376-401 ms in recorded runs); allocations were stable. The measured workload does not separately time idle-only, playing-only, pooled, or destroyed-source cases. Pool reuse and owner isolation are covered by simulated regressions, not by these timing samples. About 96 bytes per tracked source per frame remain in the harness.
+
+Arrival scan measurements
+- Common arrival event active: 1 ECS query, 8 candidate entities visited.
+- Arrival selection Default: 0 ECS queries, 0 candidates.
+- Station-specific jingle query cost was not separately timed. These are fixture ECS counts, not a live game measurement.
+
+Evidence-backed changes
+- Playback: cached owner-scoped mapping keys and reduced repeated selection/diagnostic resolution; replaced repeated LINQ work in clip-category and advanced-pack lookups; reused tracking buffers.
+- Catalog/mapping rebuild: selected manifests are no longer reread/reparsed per mapping rebuild. The catalog now builds indexes for mappings, explicit owner declarations, and validated shared files at refresh. Per-clip lookups use indexes; File.Exists checks remain so deleted files do not silently keep being selected. A catalog refresh rebuilds/invalidate these values.
+- Reload: unchanged decoded clips are reused on ordinary selection/rule reloads. Explicit Refresh still decodes same-path replacements. Regression checks cover both.
+- Arrival: unnecessary ECS scans are skipped when no usable arrival event is active; the session-end candidate cache is cleared.
+- Verification cleanup: removed seven zero-byte legacy placeholders and their project references: EffectsRegression.cs, EffectsStubs.cs, Regression.cs, EffectsRegression.csproj, ReferenceRegression.csproj, RefreshRegression.csproj, Regression.csproj. Retained active regression/compile projects and their required source/configuration files.
+
+Unmeasured or not claimed
+- No controlled Unity Profiler or in-game listening session was run; no FPS improvement is claimed.
+- Inventory scan, JSON read/write, editor search, burst-new-clip discovery, station-specific ECS, and active/pending/retired/destroyed clip counts were not numerically instrumented. Volume-only UI Apply is regression-checked to issue no OGG decode requests. Ordinary reload reuse and explicit Refresh replacement decoding are also regression-checked.
+- Long-running one-shot and arrival-jingle lifetime across a live reload remains Needs Verification in game.
+
+Build and staging
+- Game-DLL compile: verification\Compile.csproj, Release, succeeded with 0 warnings and 0 errors.
+- Main Release build and ModPostProcessor/Burst post-processing succeeded with 0 warnings and 0 errors. Post-processor reported successful assembly processing for Windows, macOS, and Linux; each Burst invocation compiled 0 methods.
+- Staging path: A:\Project\Sound Tuner\staging\ReleaseVerification\Sound Tuner. The build target was redirected there; no deployment targeted the installed mod.
+- Before Release, A: had approximately 378 MB free and project Soundpacks contained 6,278,595 bytes.
+
+Current changed-source SHA-256
+SoundPlaybackHarmonyPatches.cs  28909DDC164A1FD75DE1C211D952FD0E149967683F939EA54331DF1E95A8F7B4
+VehicleInventory.cs             92A14DF4B90744D55ADF7D0806A5B9800D9A630A951E9844AFA3AB674256FFF4
+SoundpackCatalog.cs             7B26B3F6521C3147E22AE90313F3859EDFD9562506CAEEA1FD79FC2112BEB02F
+Setting.cs                      60EF3C1BD4B578FE6A29129A44839701CC64B631F8E0ADA722D1FD7364B51904
+SoundTunerSystem.cs             731BDD38D001324109A52C556BFD1B111B3A399021833D40461B21F59E06F5F8
+VehicleSoundSystem.cs           7ACF376B7DC2396E1C69EC932A0216C2011B8809E17BCA8C1981593B8F696B77
+Sound Tuner.csproj              06DA8BA6A6E2499EB428E05B6CC50B28E20956BA2F09334CDD7BF0AF67705C8E
+
+Follow-up validation (2026-11-15)
+- The active manifest-rule resolver previously scanned every assetRules entry for each source lookup. SoundpackCatalog now indexes rules by exact prefab name at manifest load and retains all same-name identity candidates; subscription/asset identity checks remain unchanged. Pack ID resolution also uses the existing ID dictionary instead of scanning the pack list. Index lifetime matches the catalog snapshot and is rebuilt on Refresh.
+- Controlled harness workload: one matching rule last among 258 manifest rules (including a same-prefab wrong-subscription candidate); 20,000 active lookups after warmup and GC. Unindexed: 37.611 ms total (1,880.6 ns/lookup), 0.00 allocated bytes/lookup. Indexed: 2.943 ms total (147.1 ns/lookup), 0.00 allocated bytes/lookup. One sample per build; approximately 92.2% less elapsed time. This is a rule-lookup microbenchmark, not a game-frame or FPS measurement.
+- Regression log: verification\manifest-rule-index-before.log and verification\manifest-rule-index-final.log. Final harness: 724 PASS, 0 FAIL, including exact owner-target routing, explicit manifest category precedence, category-specific gain, Default restoration, and no cross-clip route leakage.
+- The same work also routes unique exact owner-target mappings in another audio category consistently through clip selection and gain while preserving the game's detected track/AI category. Exact DMU engine mappings were added to the No.2 pack for the eight DMU prefab names present in AssetOverrides.json; no unverified rolling mapping was added.
+- Final game-DLL build succeeded. Release output and Unity ModPostProcessor/Burst post-processing succeeded with 0 warnings and 0 errors for Windows, macOS, and Linux. Logs: verification\release-postprocess-manifest-route.log. Output remains under A:\Project\Sound Tuner\staging; installed mod files were not changed.
+- In-game playback and listening remain Needs Verification; no FPS gain is claimed.
+
+Follow-up validation (2026-11-26)
+- Source revision: no Git repository is present. Baseline log: ..\RuntimeRegression-Baseline-20261126.log. Final harness log: runtime-regression-final-current.log. Windows, .NET SDK 11.0.100, net48 runtime harness, Debug; Unity, ECS, and audio boundaries simulated. One 20,000-call sample per benchmark after warmup; no live-game or FPS claim.
+- The tracked-source application hot path fell from 824 B/call to 0 B/call (20,000 calls). Direct active asset-rule lookup fell from 600 B/call to 0; UsesGameSounds and SelectedVehiclePack helpers fell from 472 B/call to 0. These are harness allocation measurements, not per-frame game measurements.
+- Active manifest-rule lookup (one hit among 258 rules, 20,000 lookups) measured 3.251 ms before and 3.448 ms after, with 0 B/lookup in both runs. No repeatable time benefit is claimed for this lookup. Added rule indexes support safe identity fallback; indexes are invalidated with catalog refresh. Unique source/subscription/asset identity permits prefab renames; duplicate live identities fail closed. Personal-rule rename, clear, and ambiguity cases are covered.
+- Final harness: 680 checks passed, 0 failures; 59 refresh checks passed. It verifies arrival owner-failure aggregation (two failures produce one summary with sample context), but does not exercise a live station chain or the game audio loop. Source-binding warning aggregation is compiled but not exercised in this harness.
+- No.1 manifest paths Train/train_passenger_engine.ogg, Train/freighttrainloop.ogg, Train/train_carriage_rolling.ogg, and Subway/subway_motor.ogg all exist in the project pack. This validates path existence only, not OGG decode or audible playback.
+- Final Debug game-DLL build and Unity ModPostProcessor succeeded with 0 warnings and 0 errors; Windows/macOS/Linux Burst steps each compiled 0 methods. Build log: game-dll-debug-final.log. Output: A:\Project\Sound Tuner\staging\debug-build-final-20261126\Sound Tuner. The final build used LocalModsPath as the staging root and confirmed the installed DLL hash did not change during that build.
+- Important deployment note: an earlier Debug build using only -p:DeployDir was not redirected because the imported target recomputed DeployDir from LocalModsPath; it copied the Debug DLL into the installed mod directory. The installed DLL currently matches that Debug build. No pre-build installed-DLL hash or backup was captured, so this session cannot restore the exact prior installed binary. No subsequent build modified the installed DLL. Release was not attempted; A: had approximately 0.34 GB free after Debug outputs.
+- Current source SHA-256: SoundpackCatalog.cs E07E0763F5AC04DE1309E66E5838BD52827EDF4578EF09FF5B569076FFE9B9D4; VehicleInventory.cs FE649A6B4366001D1596B3306217932940DA7B85F35F691079E727B6566DDDC3; SoundPlaybackHarmonyPatches.cs 9D7454694D84A6E7DB6410CE0C2C038406C17A26F52DA34D4F40C1A3FACD5E2F; SoundTunerSystem.cs 3DFC42C64FE5416D734388C0457946613E1B29568E69B691AC0E7C9398EC908A; VehicleSoundSystem.cs ED2D11DFDD9484087762FD6E210835884304B066DAAE4ABB2519822C872AF; verification/RuntimeChecks.cs 618B7C48F6B05597D5CA92A83E14EAA73264B21B51043B47C3C6B7DB21B20C11; No.1 manifest A31F80EDCFFACBB7E060615DECFEC03A9B156FC2B191C99BB41A3365BEC82933.
+- In-game listening, live AudioSource verification, and Unity Profiler measurements remain unexecuted; no audible-playback success or FPS improvement is claimed.
+
+Follow-up validation (Subway category isolation)
+- Fixed canonical global AudioClip lookup so a known clip key is accepted only when persisted category metadata attributes it to that clip's canonical category. Stale Train mappings for Subway clips, and legacy mappings with no category provenance, now fail closed; owner-specific mappings remain isolated by owner and category.
+- Expanded the runtime regression coverage for different rolling owners sharing an original clip, explicit Subway overrides with no Subway rolling replacement, stale Train global mappings, and legacy mappings lacking category metadata.
+- Final runtime harness: 687 checks passed, 0 failed; 59 refresh checks passed. Log: verification\runtime-regression-subway-category.log. Unity/game audio boundaries are simulated; no in-game playback is claimed.
+- Production Debug build and Unity ModPostProcessor/Burst post-processing succeeded with 0 warnings and 0 errors. Output was staged under A:\Project\Sound Tuner\build-staging\Sound Tuner using LocalModsPath; installed mod deployment was not targeted.
+- Live DMU/E235 owner-to-AudioSource tracing and in-game listening remain Needs Verification.
+
+Follow-up validation (AudioManager hot-path and VVVF review, 2026-12-14)
+- Rechecked the production Harmony installer against the actual AudioManager layout already reflected from the installed Game.dll: OnUpdate receives only the SourceInfo-context transpiler; SyncAudioSources has no Sound Tuner patch; SetAudioSourceData and UpdateAudioSource use typed per-source prefix/postfix hooks. The regression harness asserts the Harmony owner and patch shapes, and confirms wrappers do not use object[] arguments.
+- The hot path no longer performs whole-scene FindObjectsOfType<AudioSource> discovery or copies/iterates the tracked-source dictionary once per AudioManager frame. `RefreshTrackedAudioSources(false)` remains for explicit settings/reload and cleanup requests. Initial owner resolution records a source/SFX/entity-version binding; stable frames reuse it and refresh only the existing source state. UpdateAudioSource remains per source because the game rewrites its base gain and owner identity must be retained; the patch does not re-run the Owner/Prefab chain on stable cached sources.
+- Controlled .NET harness comparison (one Release sample each, 200 simulated frames, trace off, Unity/ECS boundary simulated; source gain boundaries only, not a full live AudioManager or FPS measurement):
+  Sources | Per-source boundary ms | Former whole-set refresh ms | Per-source allocated bytes/frame | Whole-set allocated bytes/frame
+  1       | 0.009                 | 0.067                      | 0.20                            | 0.20
+  100     | 0.812                 | 4.844                      | 0.20                            | 0.20
+  500     | 4.123                 | 22.107                     | 0.20                            | 0.20
+  1000    | 8.225                 | 44.567                     | 0.20                            | 0.20
+  At 1,000 tracked sources the former whole-set pass took about 5.4 times as long in this harness. This is a synthetic source-state comparison and does not establish an in-game FPS gain or include the ECS cached-owner check.
+- Reviewed the existing VVVF beta: it remains off by default, profiles Train/BulletTrain electronic engine loop 1, Tram engine, and Subway Electric engine only; diesel and rolling slots are excluded. `Soundpacks/VVVFPatterns.json` was empty, causing a parse warning and fallback to the built-in generic profile. It now contains the valid generic profile so the shipped file can be edited as documented. Per-asset profile save/load uses the existing AssetOverrides rule; the DSP callback uses only published scalar/profile state, and the main-thread LOD enables at most six nearest playing sources.
+- Added production-code harness checks for train/tram/subway slot gating, acceleration/deceleration curve interpolation, user profile parsing, per-asset persistence, six-source LOD, non-zero synthesized output, disabling back to untouched input, AudioManager patch registration, no SyncAudioSources patch, and no wrapper object-array arguments. Final harness: 350 checks passed; refresh suite: 60 passed. These simulate Unity/ECS/audio boundaries; no in-game sound or profiler session was run.
+- Release build with current Game.dll references, Unity ILPP and Burst post-processing succeeded with 0 warnings and 0 errors for Windows, macOS, and Linux (each Burst step compiled 0 methods). Safe staging output: `A:\Project\Sound Tuner\extension-work\safe-stage\Sound Tuner`. Staged package contains the Soundpacks README files and valid VVVFPatterns.json; it contains no 0Harmony.dll and no *.user files. `0Harmony` Copy Local is false, `.gitignore` contains `*.user` and `bin/`, and no project-root duplicate `0Harmony.dll` exists.
+- Deployment incident: an earlier Release build in this turn used `-p:DeployDir` only; the imported Mod.targets recomputed DeployDir from the user LocalModsPath and copied Release artifacts to `C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods\Sound Tuner`. Current installed Sound Tuner.dll SHA-256 is `68494B497A2EDD3A01BF1DF7CB79E3FC88FA1C02DD7617B9E0B73B536D0072CA`; the prior Debug output recorded as the installed version in the previous verification report has SHA-256 `C2CF2FA883DFE89945467BB1ADEB89906933AC8973DC6ABFE0E6CDEE7EF10363`. The safe staging build did not modify the install. An attempt to restore the earlier Debug binaries was rejected by automatic approval review because the install directory was explicitly designated read-only; no alternate write path was attempted. User approval is needed before restoring that exact prior Debug output.
+- Actual in-game listening and Unity Profiler measurements remain unverified; no gameplay or FPS improvement is claimed.
+- Captured final rerun: `verification\audio-hotpath-runtime-regression.log` records 350 checks and 60 refresh checks passing. Its single 1,000-source/200-frame sample measured 12.944 ms for per-source boundaries and 55.839 ms for the removed whole-set refresh path (about 4.3x); 40 managed bytes total were observed in each path. The earlier sample in this report was 8.225 ms versus 44.567 ms. The variance confirms this is a directional synthetic benchmark only; no FPS claim is made.
+- Approved restoration (2026-12-14): copied the five previously identified Release-overwritten binaries from `A:\Project\Sound Tuner\Sound Tuner\bin\Debug\net48` back to `C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods\Sound Tuner`: Sound Tuner.dll, Sound Tuner.pdb, Sound Tuner_win_x86_64.dll, Sound Tuner_win_x86_64.pdb, and Sound Tuner_mac_x86_64.bundle. SHA-256 matched each Debug source. The Linux binary already matched Debug and was left untouched. Soundpacks, AssetOverrides.json, and readme.txt were not copied or modified by the restoration.
