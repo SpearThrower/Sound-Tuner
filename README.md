@@ -52,88 +52,7 @@ The **Bullet Train** category works specifically when you write mapping rules in
 
 **Attention:** The `Effects` category has not yet been fully tested except for Train Arrival Jingles. Additional vehicle types and sound categories will be added in future updates.
 
-## How to Apply Custom Audio
-
-Place your custom soundpacks in the following directory:
-
-`%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\Sound Tuner\Soundpacks\`
-
-### Example Soundpack Folder Structure
-
-Each soundpack must contain a `manifest.json` file that defines its sound mappings. You can create multiple soundpacks and organize their `.ogg` audio files into the supported category folders; each soundpack is discovered and loaded separately.
-
-```text
-Soundpacks/
-├── AssetOverrides.json/
-├── VVVFPatterns.json/
-└── Soundpack Name/
-    ├── Car/
-    ├── Subway/
-    ├── Train/
-    ├── Bullet Train/
-    ├── Tram/
-    ├── Flight/
-    ├── Building/
-    ├── AssetOverrides.json/
-    ├── VVVFPatterns.json/
-    └── manifest.json
-```
-VVVFPattern(s).json files are applied in both Soundpacks and SoundpackName folders.
-
-## How to Apply Custom Motor Patterns
-
-- Find the subscribed mod in `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\`.
-- Find the `VVVFPatterns.json` file in the `Soundpacks` folder, or create your own pattern inside each soundpack's folder.
-
-
-### Example Soundpack Folder Structure
-
-A soundpack should follow this folder structure:
-
-
-**Required File**
-
-*   manifest.json — Defines the sound mappings for the soundpack.
-
-*   manifest.json also defines name of customised .ogg files to apply. But the original .ogg files are defined. You can find them in readme.txt files.
-
-
-Modpack Subscription Structure:
-
-\-123456\_1
-
-\----------Soundpack Name
-
-\---------------------------Mod.cs and other stuffs
-
-\---------------------------------------------------Car
-
-\---------------------------------------------------Subway
-
-\---------------------------------------------------Train
-
-\---------------------------------------------------manifest.json
-
-**Important** Each soundpack must contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
-
-Each soundpack must contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders.
-
-Each soundpack should contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders.
-
-### Important
-
-*   Soundpacks must contain valid mappings in their manifest.json file.
-*   Missing or invalid audio files are skipped.
-*   When a custom sound is unavailable, the game keeps using the original vanilla sound.
-*   Custom audio files must use the .ogg format.
-
-## 🔧 Soundpack Creators
+## 🔧 How to publish your own Soundpacks?
 
 Sound Tuner is designed to make custom audio content easier to create and share.
 
@@ -169,8 +88,83 @@ Each soundpack should contain a manifest.json file that defines its sound mappin
 
 You can create multiple soundpacks and organize their audio files into the supported category folders.
 
+## How to Apply Custom Audio
 
-Here is short example of manifest.json code..
+Place your custom soundpacks in the following directory:
+
+`%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\Sound Tuner\Soundpacks\`
+
+### Example Soundpack Folder Structure
+
+Each soundpack must contain a `manifest.json` file that defines its sound mappings. You can create multiple soundpacks and organize their `.ogg` audio files into the supported category folders; each soundpack is discovered and loaded separately.
+
+```text
+Soundpacks/
+├── AssetOverrides.json/
+├── VVVFPatterns.json/
+└── Soundpack Name/
+    ├── Car/
+    ├── Subway/
+    ├── Train/
+    ├── Bullet Train/
+    ├── Tram/
+    ├── Flight/
+    ├── Building/
+    ├── AssetOverrides.json/
+    ├── VVVFPatterns.json/
+    └── manifest.json
+```
+VVVFPattern(s).json files are applied in both Soundpacks and SoundpackName folders.
+
+## How to Apply Custom Motor Patterns
+
+- Find the subscribed mod in `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\`.
+- Find the `VVVFPatterns.json` file in the `Soundpacks` folder, or create your own pattern inside each soundpack's folder.
+
+
+**How to use manifest.json**
+
+*   manifest.json — Defines the sound mappings for the soundpack.
+
+*   manifest.json also defines name of customised .ogg files to apply. But the original .ogg files are defined. You can find them in readme.txt files.
+
+
+**Modpack Subscription Structure**:
+
+\-123456\_1
+
+\----------Soundpack Name
+
+\---------------------------Mod.cs and other stuffs
+
+\---------------------------------------------------Car
+
+\---------------------------------------------------Subway
+
+\---------------------------------------------------Train
+
+\---------------------------------------------------manifest.json
+
+**Important** Each soundpack must contain a manifest.json file that defines its sound mappings.
+
+You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
+
+Each soundpack must contain a manifest.json file that defines its sound mappings.
+
+You can create multiple soundpacks and organize their audio files into the supported category folders.
+
+Each soundpack should contain a manifest.json file that defines its sound mappings.
+
+You can create multiple soundpacks and organize their audio files into the supported category folders.
+
+### Important
+
+*   Soundpacks must contain valid mappings in their manifest.json file.
+*   Missing or invalid audio files are skipped.
+*   When a custom sound is unavailable, the game keeps using the original vanilla sound.
+*   Custom audio files must use the .ogg format.
+
+## Short Example of manifest.json
 ```
 {
   "name": "Realistic Train Soundpack No.2",
@@ -216,7 +210,7 @@ Here is short example of manifest.json code..
 }
 ```
 
-##VVVFPatterns.json file example
+### VVVFPatterns.json codes example
 
 ```
 {
