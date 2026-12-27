@@ -68,7 +68,12 @@ Use these samples as a starting point for creating your own custom audio packs!
 
 ## manifest.json
 
-This mod reads manifest.json to apply sounds into game.
+*   manifest.json — Defines the sound mappings for the soundpack.
+
+*   manifest.json also defines name of customised .ogg files to apply. But the original .ogg files are defined. You can find them in readme.txt files.
+
+
+**This mod reads manifest.json to apply sounds into game.**
 
 Therefore, there's no any additional requirement to make code files except required file to upload on pdx mods platform.
 
@@ -77,6 +82,35 @@ The example of manifest.json is like this, and this will keep change after updat
 So, Please check the mod files in "C:\Users\Administrator\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\
 
 Each soundpack must contain a manifest.json file that defines its sound mappings.
+
+You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
+
+Each soundpack must contain a manifest.json file that defines its sound mappings.
+
+You can create multiple soundpacks and organize their audio files into the supported category folders.
+
+Each soundpack should contain a manifest.json file that defines its sound mappings.
+
+You can create multiple soundpacks and organize their audio files into the supported category folders.
+
+
+**Modpack Subscription Structure**:
+
+\-123456\_1
+
+\----------Soundpack Name
+
+\---------------------------Mod.cs and other stuffs
+
+\---------------------------------------------------Car
+
+\---------------------------------------------------Subway
+
+\---------------------------------------------------Train
+
+\---------------------------------------------------manifest.json
+
+**Important** Each soundpack must contain a manifest.json file that defines its sound mappings.
 
 You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
 
@@ -120,42 +154,6 @@ VVVFPattern(s).json files are applied in both Soundpacks and SoundpackName folde
 
 - Find the subscribed mod in `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\`.
 - Find the `VVVFPatterns.json` file in the `Soundpacks` folder, or create your own pattern inside each soundpack's folder.
-
-
-**How to use manifest.json**
-
-*   manifest.json — Defines the sound mappings for the soundpack.
-
-*   manifest.json also defines name of customised .ogg files to apply. But the original .ogg files are defined. You can find them in readme.txt files.
-
-
-**Modpack Subscription Structure**:
-
-\-123456\_1
-
-\----------Soundpack Name
-
-\---------------------------Mod.cs and other stuffs
-
-\---------------------------------------------------Car
-
-\---------------------------------------------------Subway
-
-\---------------------------------------------------Train
-
-\---------------------------------------------------manifest.json
-
-**Important** Each soundpack must contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
-
-Each soundpack must contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders.
-
-Each soundpack should contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders.
 
 ### Important
 
