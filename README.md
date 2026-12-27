@@ -1,53 +1,83 @@
 # Sound Tuner (BETA)
 
-**Sound Tuner** allows you to customize and replace the buildings, Train Arrival and vehicle sounds in Cities Skylines II with external .ogg audio files.
+**Sound Tuner** allows you to customize and replace building, train arrival, and vehicle sounds in Cities: Skylines II with external `.ogg` audio files.
 
-Create your own soundpacks, replace individual sounds, and bring a richer audio experience to your city!
+Create your own soundpacks, replace individual sounds, and bring a richer audio experience to your city.
 
-## ⚠️ BETA Version Notice
+### Example Video
+
+- [Sound Tuner Mod changes Transportation Sounds like this!](https://youtu.be/4PqfGdQRTN8)
+
+## BETA Version Notice
 
 Sound Tuner is currently in **BETA (v0.9+)**.
 
-Core audio interception and custom audio clip loading have been implemented and tested. Some features may still have edge cases or unexpected audio behavior.
+Core audio interception and custom audio clip loading have been implemented and tested, though some features may still have edge cases or unexpected audio behavior.
 
-Especially muted sounds can be found in some vehicle assets. Please try to allocate them manually in manifest.json. (You can refer to AssetOverrides.json)
+**Note:** Muted sounds may occur on certain vehicle assets. Please allocate them manually in `manifest.json` (refer to `AssetOverrides.json`).
 
 Feedback and bug reports are welcome, especially regarding missing sounds, incorrect mappings, or audio clipping.
 
+## What's New?
 
-## ⚙️ Features
+- Added Flight Category including plane and helicopter.
+- Added electric motor patterns so users can customize vehicles' motor effects. Two patterns are included in this mod.
+- Updated basic customized vehicle sounds: electric train, subway, bullet train motor and rolling sounds.
+- **Major Change — Building Category:** You can now assign your audio files to buildings according to their categories (police, low residential, high office, etc.) or to original loop files!
 
-*   **Runtime Audio Interception:** Hooks into the game's AudioManager to replace selected vanilla audio clips without modifying savegames.
-*   **Custom Soundpacks:** Load external soundpacks through manifest-based audio mapping.
-*   **In-Game Settings:** Adjust volume and pitch multipliers for supported sound categories in **Options > Mod Settings > Sound Tuner**.
-*   **Automatic Soundpack Discovery:** Detect and load available soundpacks from the designated directory.
-*   **Soundpack Framework:** Other creators can develop and distribute their own soundpacks using Sound Tuner as a framework.
-*   **Vanilla Sound Fallback:** Missing custom audio files are ignored, allowing the original game sounds to remain in use.
+## Features
+
+- **Runtime Audio Interception:** Hooks into the game's `AudioManager` to replace selected vanilla audio clips without modifying savegames.
+- **Custom Soundpacks:** Load external soundpacks through manifest-based audio mapping.
+- **In-Game Settings:** Adjust volume and pitch multipliers for supported sound categories in **Options > Mod Settings > Sound Tuner**.
+- **Automatic Soundpack Discovery:** Detect and load available soundpacks from the designated directory.
+- **Soundpack Framework:** Other creators can develop and distribute their own soundpacks using Sound Tuner as a framework.
+- **Vanilla Sound Fallback:** Missing custom audio files are ignored, allowing original game sounds to remain in use.
+- **Electric Motor Patterns Customization:** Customize vehicles' motor effects (pitch change by vehicle speed).
 
 ### Supported Sound Categories
 
-Sound Tuner currently supports sound replacement in these three categories:
+Sound Tuner supports sound replacement in eight categories.
 
-*   **Subway**
-*   **Train**
-*   **Bullet Train**
-*   **Tram**
-*   **Car**
-*   **Effects**
+- **Subway**
+- **Train**
+- **Bullet Train**
+- **Tram**
+- **Car**
+- **Flight**
+- **Building**
+- **Effects**
 
-Here, the Bullet Train main category works specifically only when user writes mapping codes in manifest.json by allocating specific assets to bullet train category. This is for realistic sound visualization as bullet trains in real world makes different wheel track sounds.
+The **Bullet Train** category works specifically when you write mapping rules in `manifest.json` that assign specific assets to the Bullet Train category, reflecting distinct wheel-track sounds.
 
+**Attention:** The `Effects` category has not yet been fully tested except for Train Arrival Jingles. Additional vehicle types and sound categories will be added in future updates.
 
-Attention: Effects Category is not yet tested except Train Arrival Jingles.
-
-More vehicle types and sound categories could be added in future updates.
-
-
-## 📁 How to Install Custom Audio
+## How to Apply Custom Audio
 
 Place your custom soundpacks in the following directory:
 
-%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II.cache\\Mods\\pdx\_mods\\Sound Tuner\\Soundpacks\\
+`%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\Sound Tuner\Soundpacks\`
+
+### Example Soundpack Folder Structure
+
+Each soundpack must contain a `manifest.json` file that defines its sound mappings. You can create multiple soundpacks and organize their `.ogg` audio files into the supported category folders; each soundpack is discovered and loaded separately.
+
+```text
+Soundpacks/
+└── Soundpack Name/
+    ├── Car/
+    ├── Subway/
+    ├── Train/
+    ├── Bullet Train/
+    ├── Tram/
+    ├── Flight/
+    └── manifest.json
+```
+
+## How to Apply Custom Motor Patterns
+
+- Find the subscribed mod in `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\`.
+- Find the `VVVFPatterns.json` file in the `Soundpacks` folder, or create your own pattern inside each soundpack's folder.
 
 
 ### Example Soundpack Folder Structure
@@ -195,6 +225,88 @@ Here is short example of manifest.json code..
   "sharedFiles": {}
 }
 ```
+
+##VVVFPatterns.json file example
+
+```
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "hyundai-rotem-igbt",
+      "displayName": "Hyundai Rotem IGBT",
+      "pitchBands": [
+        {
+          "startKmh": 0,
+          "endKmh": 45,
+          "startMultiplier": 1.0,
+          "endMultiplier": 1.0
+        },
+        {
+          "startKmh": 45,
+          "endKmh": 65,
+          "startMultiplier": 1.0,
+          "endMultiplier": 1.2
+        },
+        {
+          "startKmh": 65,
+          "endKmh": 85,
+          "startMultiplier": 1.2,
+          "endMultiplier": 1.2
+        },
+        {
+          "startKmh": 85,
+          "endKmh": 205,
+          "startMultiplier": 1.0,
+          "endMultiplier": 1.7
+        },
+        {
+          "startKmh": 205,
+          "startMultiplier": 1.7,
+          "endMultiplier": 1.7
+        }
+      ]
+    },
+    {
+      "id": "toshiba-igbt",
+      "displayName": "Toshiba IGBT",
+      "pitchBands": [
+        {
+          "startKmh": 0,
+          "endKmh": 35,
+          "startMultiplier": 0.4,
+          "endMultiplier": 0.4
+        },
+        {
+          "startKmh": 35,
+          "endKmh": 65,
+          "startMultiplier": 0.4,
+          "endMultiplier": 0.7
+        },
+        {
+          "startKmh": 65,
+          "endKmh": 125,
+          "startMultiplier": 0.65,
+          "endMultiplier": 1.2
+        },
+        {
+          "startKmh": 125,
+          "endKmh": 205,
+          "startMultiplier": 1.2,
+          "endMultiplier": 1.7
+        },
+        {
+          "startKmh": 205,
+          "startMultiplier": 1.7,
+          "endMultiplier": 1.7
+        }
+      ]
+    }
+  ]
+}
+```
+
+Attention: Kmh should be doubled as the in-game km/h is actually halved.
 
 ## ❤️ Support Development
 
