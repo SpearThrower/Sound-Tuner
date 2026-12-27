@@ -64,6 +64,8 @@ Each soundpack must contain a `manifest.json` file that defines its sound mappin
 
 ```text
 Soundpacks/
+├── AssetOverrides.json/
+├── VVVFPatterns.json/
 └── Soundpack Name/
     ├── Car/
     ├── Subway/
@@ -71,8 +73,12 @@ Soundpacks/
     ├── Bullet Train/
     ├── Tram/
     ├── Flight/
+    ├── Building/
+    ├── AssetOverrides.json/
+    ├── VVVFPatterns.json/
     └── manifest.json
 ```
+VVVFPattern(s).json files are applied in both Soundpacks and SoundpackName folders.
 
 ## How to Apply Custom Motor Patterns
 
@@ -89,23 +95,7 @@ A soundpack should follow this folder structure:
 
 *   manifest.json — Defines the sound mappings for the soundpack.
 
-Local Folder Structure:
-
-\----------Soundpacks
-
-\---------------------------Soundpack Name
-
-\---------------------------------------------------Car
-
-\---------------------------------------------------Subway
-
-\---------------------------------------------------Train
-
-\---------------------------------------------------Bullet Train
-
-\---------------------------------------------------Tram
-
-\---------------------------------------------------manifest.json
+*   manifest.json also defines name of customised .ogg files to apply. But the original .ogg files are defined. You can find them in readme.txt files.
 
 
 Modpack Subscription Structure:
