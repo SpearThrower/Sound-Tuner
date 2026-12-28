@@ -66,7 +66,7 @@ The mod also includes demonstration audios including manifest mappings for speci
 Use these samples as a starting point for creating your own custom audio packs!
 
 
-## manifest.json
+## For Soundpack Developers
 
 *   manifest.json — Defines the sound mappings for the soundpack.
 
