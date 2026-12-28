@@ -85,14 +85,6 @@ Each soundpack must contain a manifest.json file that defines its sound mappings
 
 You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
 
-Each soundpack must contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders.
-
-Each soundpack should contain a manifest.json file that defines its sound mappings.
-
-You can create multiple soundpacks and organize their audio files into the supported category folders.
-
 
 **Modpack Subscription Structure**:
 
