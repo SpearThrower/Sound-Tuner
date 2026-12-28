@@ -68,6 +68,8 @@ Use these samples as a starting point for creating your own custom audio packs!
 
 ## For Soundpack Developers
 
+*Please read readme.txt attached on this project.
+
 *   manifest.json — Defines the sound mappings for the soundpack.
 
 *   manifest.json also defines name of customised .ogg files to apply. But the original .ogg files are defined. You can find them in readme.txt files.
