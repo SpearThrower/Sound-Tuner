@@ -50,7 +50,7 @@ Sound Tuner supports sound replacement in eight categories.
 
 The **Bullet Train** category works specifically when you write mapping rules in `manifest.json` that assign specific assets to the Bullet Train category, reflecting distinct wheel-track sounds.
 
-**Attention:** The `Effects` category has not yet been fully tested except for Train Arrival Jingles. Additional vehicle types and sound categories will be added in future updates.
+Building Category uses connectionlist.txt to keep user's audio connection and make user easier to manage the connection by themselves. You can open the file by clicking the button below the building tab, and edit. Mod will read the file, so keep the format.
 
 ## 🔧 How to publish your own Soundpacks?
 
