@@ -36,25 +36,27 @@ The **Bullet Train** category works specifically when you write mapping rules in
 
 Building Category uses connectionlist.txt to keep user's audio connection and make user easier to manage the connection by themselves. You can open the file by clicking the button below the building tab, and edit. Mod will read the file, so keep the format.
 
-## 🔧 How to publish your own Soundpacks?
+### How to Apply Custom Motor Patterns
+
+- Find the subscribed mod in `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\`.
+- Find the `VVVFPatterns.json` file in the `Soundpacks` folder, or create your own pattern inside each soundpack's folder.
+
+## 🔧 How to publish your own Soundpack?
 
 Sound Tuner is designed to make custom audio content easier to create and share.
 
 The mod can identify audio-related prefabs and loaded AudioClip names, then generate a file named Available\_Sound\_Keys.txt after the required prefab data has been prepared.
 
-This file is saved in the mod installation directory and on your desktop, making it easier to identify available vanilla sound identifiers when creating soundpacks.
+This file is saved in the mod installation directory and on your desktop, making it easier to identify available vanilla sound identifiers when creating soundpack.
 
 The mod also includes demonstration audios including manifest mappings for specific assets:
-
 
 Use these samples as a starting point for creating your own custom audio packs!
 
 
-## For Soundpack Developers
+- Sound Tuner supports third-party soundpacks distributed independently through Paradox Mods. Subscribed soundpacks are automatically discovered without requiring users to manually move or copy files.
 
-Sound Tuner supports third-party soundpacks distributed independently through Paradox Mods. Subscribed soundpacks are automatically discovered without requiring users to manually move or copy files.
-
-Please read readme.txt attached on this project.
+- Please read readme.txt attached on this project.
 
 *   manifest.json — Defines the sound mappings for the soundpack.
 
@@ -105,11 +107,6 @@ YourMod/
 ```
 Only include the categories and optional files your soundpack supports.
 VVVFPattern(s).json files are applied in both Soundpacks and SoundpackName folders.
-
-## How to Apply Custom Motor Patterns
-
-- Find the subscribed mod in `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\`.
-- Find the `VVVFPatterns.json` file in the `Soundpacks` folder, or create your own pattern inside each soundpack's folder.
 
 ### Publishing Guidelines
 
