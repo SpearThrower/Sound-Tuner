@@ -8,22 +8,6 @@ Create your own soundpacks, replace individual sounds, and bring a richer audio 
 
 - [Sound Tuner Mod changes Transportation Sounds like this!](https://youtu.be/4PqfGdQRTN8)
 
-## BETA Version Notice
-
-Sound Tuner is currently in **BETA (v0.9+)**.
-
-Core audio interception and custom audio clip loading have been implemented and tested, though some features may still have edge cases or unexpected audio behavior.
-
-**Note:** Muted sounds may occur on certain vehicle assets. Please allocate them manually in `manifest.json` (refer to `AssetOverrides.json`).
-
-Feedback and bug reports are welcome, especially regarding missing sounds, incorrect mappings, or audio clipping.
-
-## What's New?
-
-- Added Flight Category including plane and helicopter.
-- Added electric motor patterns so users can customize vehicles' motor effects. Two patterns are included in this mod.
-- Updated basic customized vehicle sounds: electric train, subway, bullet train motor and rolling sounds.
-- **Major Change — Building Category:** You can now assign your audio files to buildings according to their categories (police, low residential, high office, etc.) or to original loop files!
 
 ## Features
 
