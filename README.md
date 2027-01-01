@@ -68,7 +68,9 @@ Use these samples as a starting point for creating your own custom audio packs!
 
 ## For Soundpack Developers
 
-*Please read readme.txt attached on this project.
+Sound Tuner supports third-party soundpacks distributed independently through Paradox Mods. Subscribed soundpacks are automatically discovered without requiring users to manually move or copy files.
+
+Please read readme.txt attached on this project.
 
 *   manifest.json — Defines the sound mappings for the soundpack.
 
@@ -87,53 +89,37 @@ Each soundpack must contain a manifest.json file that defines its sound mappings
 
 You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
 
-
-**Modpack Subscription Structure**:
-
-\-123456\_1
-
-\----------Soundpack Name
-
-\---------------------------Mod.cs and other stuffs
-
-\---------------------------------------------------Car
-
-\---------------------------------------------------Subway
-
-\---------------------------------------------------Train
-
-\---------------------------------------------------manifest.json
-
 **Important** Each soundpack must contain a manifest.json file that defines its sound mappings.
 
 You can create multiple soundpacks and organize their audio files into the supported category folders. Each soundpack is discovered and loaded separately by Sound Tuner.
 
-## How to Apply Custom Audio
+### How to Apply Custom Audio
 
 Place your custom soundpacks in the following directory:
 
 `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\Sound Tuner\Soundpacks\`
 
-### Example Soundpack Folder Structure
+**Recommended Soundpack Folder Structure**
 
 Each soundpack must contain a `manifest.json` file that defines its sound mappings. You can create multiple soundpacks and organize their `.ogg` audio files into the supported category folders; each soundpack is discovered and loaded separately.
 
 ```text
-Soundpacks/
-├── AssetOverrides.json/
-├── VVVFPatterns.json/
-└── Soundpack Name/
-    ├── Car/
-    ├── Subway/
-    ├── Train/
-    ├── Bullet Train/
-    ├── Tram/
-    ├── Flight/
-    ├── Building/
-    ├── AssetOverrides.json/
-    ├── VVVFPatterns.json/
-    └── manifest.json
+YourMod/
+├── YourMod.dll
+└── Soundpacks/
+    └── Your Soundpack/
+        ├── manifest.json
+        ├── VVVFPattern.json
+        ├── Car/
+        ├── Train/
+        ├── Subway/
+        ├── Tram/
+        ├── BulletTrain/
+        ├── Flight/
+        └── Building/
+            └── connection list.txt
 ```
+Only include the categories and optional files your soundpack supports.
 VVVFPattern(s).json files are applied in both Soundpacks and SoundpackName folders.
 
 ## How to Apply Custom Motor Patterns
@@ -141,12 +127,19 @@ VVVFPattern(s).json files are applied in both Soundpacks and SoundpackName folde
 - Find the subscribed mod in `%USERPROFILE%\AppData\LocalLow\Colossal Order\Cities Skylines II\.cache\Mods\pdx_mods\`.
 - Find the `VVVFPatterns.json` file in the `Soundpacks` folder, or create your own pattern inside each soundpack's folder.
 
-### Important
+### Publishing Guidelines
 
-*   Soundpacks must contain valid mappings in their manifest.json file.
-*   Missing or invalid audio files are skipped.
-*   When a custom sound is unavailable, the game keeps using the original vanilla sound.
-*   Custom audio files must use the .ogg format.
+- Add **Sound Tuner** as a dependency on Paradox Mods.
+- Include `manifest.json` and all required OGG files in your published mod.
+- Keep your soundpack folder name consistent across updates to preserve user selections.
+- Do not redistribute Sound Tuner DLLs or personal configuration files.
+- Multiple soundpacks can be distributed within a single mod.
+
+### Automatic Detection
+
+Sound Tuner scans subscribed mod directories (`pdx_mods`) during initialization and when the **Refresh** button is pressed.
+
+Once detected, compatible soundpacks appear in the corresponding in-game category dropdowns. Users can select them independently without modifying the original Sound Tuner installation.
 
 ## Short Example of manifest.json
 ```
